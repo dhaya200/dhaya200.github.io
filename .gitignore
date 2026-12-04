@@ -1,0 +1,6 @@
+_site/
+push.sh
+.DS_Store
+EVIDENCE-CHECKLIST.md
+.jekyll-cache/
+Gemfile.lock.bak
