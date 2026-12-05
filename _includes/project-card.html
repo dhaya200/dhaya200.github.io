@@ -1,0 +1,23 @@
+<a class="project-card" href="{{ include.project.url | relative_url }}" data-dialog="proj-{{ include.project.slug }}">
+  {% if include.project.image %}
+  <img class="project-card__media"
+       src="{{ include.project.image | relative_url }}"
+       alt="{{ include.project.title | escape }}"
+       loading="lazy">
+  {% else %}
+  <div class="project-card__media project-card__media--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  {% endif %}
+  <div class="project-card__body">
+    <h3 class="project-card__title">{{ include.project.title }}</h3>
+    <p class="project-card__desc">{{ include.project.description }}</p>
+    {% if include.project.tools %}
+    <div class="project-tools">
+      {% for tool in include.project.tools %}
+      <span class="project-tool">{{ tool }}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</a>

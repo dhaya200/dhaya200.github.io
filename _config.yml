@@ -67,6 +67,7 @@ include:
   - _pages
   - files
 exclude:
+  - VISUALS-TODO.md
   - docs
   - google_scholar_crawler
   - "*.sublime-project"
@@ -119,6 +120,12 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 # Defaults
 defaults:
   # _pages
@@ -128,6 +135,13 @@ defaults:
     values:
       layout: default
       author_profile: true
+  # _projects
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+      author_profile: false
 
 
 # Sass/SCSS

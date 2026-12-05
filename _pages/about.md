@@ -10,9 +10,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a final-year **B.Tech Mechatronics** student at **Vellore Institute of Technology (VIT), Chennai**, working at the intersection of **power electronics, embedded systems, and robotics**. My main focus is power electronics for **EV charging** — I have designed and simulated isolated bidirectional converters, prototyped a **7.4 kW AC EV charger**, and co-developed a **published patent application** for a motorcycle safe-cornering system.
+Final-year **B.Tech Mechatronics** student at **VIT Chennai**, working across **power electronics, embedded systems, and robotics** — focused on power electronics for **EV charging**. I've simulated isolated bidirectional converters, prototyped a **7.4 kW AC EV charger**, and co-developed a **published patent application** for a motorcycle safe-cornering system.
 
-I am seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor devices, and robotics**, where I can take hardware from converter topology and simulation through PCB, firmware, and a working prototype.
+Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor devices, and robotics** — taking hardware from converter topology and simulation through PCB, firmware, and a working prototype.
 
 <span class='anchor' id='news'></span>
 
@@ -25,7 +25,7 @@ I am seeking **MS / direct-PhD** opportunities in **power electronics, semicondu
 
 # 📝 Publications & Patents
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Patent · Published 2026</div><img src='images/500x300.png' alt="Motorcycle safe-cornering system" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Patent · Published 2026</div>{% include figure.html kind="Diagram" caption="Motorcycle safe-cornering system — sensing and control overview" %}</div></div>
 <div class='paper-box-text' markdown="1">
 
 [A System to Safely Corner a Motorcycle on Road Curves](https://www.quickcompany.in/patents/202541123666-351c)
@@ -42,26 +42,77 @@ Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; publishe
 **Adaptive Hydraulic Suspension for Uneven Terrain**, International Conference on Innovations in Fluid Power (**IFP 2026**), IIT (ISM) Dhanbad, Jan 2026 *(presented)*.
 - Adaptive hydraulic suspension that adjusts damping to road roughness for improved ride stability over uneven terrain.
 
+{% include figure.html kind="Simulink" caption="Adaptive hydraulic suspension — Simulink damping-control model" %}
+
 <span class='anchor' id='experience'></span>
 
 # 💼 Experience
-- *2026.05 - 2026.07*, **Research Intern**, Dept. of Electrical Engineering, **IIT Madras**.
-  - Worked on **EV DC fast-charging** and power-conversion applications; designed and simulated an **isolated bidirectional converter** for EV charging.
-  - Studied **flyback** and **LLC resonant** topologies; the LLC converter reached **96% efficiency** in simulation.
-  - Explored **solar-integrated EV charging** with converter-based power conversion between PV and charger.
-- *2025.06 - 2025.07*, **Intern**, **EVtron**, Chennai.
-  - Designed and prototyped a **7.4 kW AC charger** (32 A, 230 V) for electric cars.
-  - Contributed to **electronics design, PCB design, and prototype development** for EV charging.
-- *2024.06*, **Intern**, **NLC India Limited**.
-  - Worked on **protection circuits**; troubleshot and repaired faulty relay modules.
+
+**Research Intern** · Dept. of Electrical Engineering, IIT Madras · *2026.05 – 2026.07*
+- Designed and simulated an **isolated bidirectional converter** for EV DC fast-charging.
+- Studied **flyback** and **LLC resonant** topologies; the LLC reached **96% efficiency** in simulation.
+- Explored **solar-integrated EV charging** with converter-based PV-to-charger conversion.
+
+{% include figure.html kind="Schematic" caption="Isolated bidirectional converter topology" %}
+
+{% include figure.html kind="Waveform" caption="LLC resonant converter — simulated switching waveform at 96% efficiency" %}
+
+**Intern** · EVtron, Chennai · *2025.06 – 2025.07*
+- Designed and prototyped a **7.4 kW AC charger** (32 A, 230 V) for electric cars.
+- Contributed to **electronics design, PCB design, and prototype development**.
+
+{% include figure.html kind="Prototype" caption="7.4 kW AC EV charger prototype" %}
+
+{% include figure.html kind="PCB" caption="Charger power and control board layout" %}
+
+**Intern** · NLC India Limited · *2024.06*
+- Worked on **protection circuits**; troubleshot and repaired faulty relay modules.
+
+{% include figure.html kind="Prototype" caption="Relay protection module under repair" %}
 
 <span class='anchor' id='projects'></span>
 
 # 🔧 Projects
-- **Parkinson's Tremor Suppression Device** *(final-year project)* — IMU-based tremor sensing driving a **voice-coil actuator** through an **H-bridge** to suppress tremor; spans mechanical design, sensing, drive electronics, and firmware.
-- **Defect-Area Spraying for Bimetal Strips** *(industrial project, Bimetal Bearings Ltd., Chennai)* — camera-based inspection with **ML defect detection** on an **NVIDIA Jetson Xavier** and **LabVIEW**, triggering a **solenoid-controlled spray** on detected defect areas.
-- **Six-Axis Aristo Manipulator Repair** — restored the **encoder feedback path** using **STM32-based signal filtering** and a generated square-wave signal for the motor driver.
-- **Earlier projects** — low-cost toxic gas detector, bike skid-prevention system, driver-drowsiness detection, and a Gaussian-plume model of industrial emission dispersion.
+
+<div class="project-grid">
+{% assign projects = site.projects | sort: "order" %}
+{% for project in projects %}
+  {% include project-card.html project=project %}
+{% endfor %}
+</div>
+
+{% comment %} One modal per project — full detail stays on this page (no redirect). {% endcomment %}
+{% for project in projects %}
+<dialog id="proj-{{ project.slug }}" class="project-modal">
+  <form method="dialog" class="project-modal__close-form">
+    <button class="project-modal__close" aria-label="Close">&times;</button>
+  </form>
+  <div class="project-modal__content">
+    {% include project-detail.html project=project %}
+  </div>
+</dialog>
+{% endfor %}
+
+<script>
+(function () {
+  // Open a project's detail in a modal instead of navigating away.
+  // Progressive enhancement: with JS off, the card's href still opens the page.
+  document.querySelectorAll('.project-card[data-dialog]').forEach(function (card) {
+    card.addEventListener('click', function (e) {
+      var dlg = document.getElementById(card.getAttribute('data-dialog'));
+      if (!dlg || typeof dlg.showModal !== 'function') return; // fall back to href
+      e.preventDefault();
+      dlg.showModal();
+    });
+  });
+  // Click on the backdrop (outside the content) closes the modal.
+  document.querySelectorAll('dialog.project-modal').forEach(function (dlg) {
+    dlg.addEventListener('click', function (e) {
+      if (e.target === dlg) dlg.close();
+    });
+  });
+})();
+</script>
 
 <span class='anchor' id='education'></span>
 

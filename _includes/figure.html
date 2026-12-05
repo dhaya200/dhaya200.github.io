@@ -1,0 +1,39 @@
+{% comment %}
+  Single media primitive — call inline anywhere in a markdown body, any number
+  of times, to interleave prose and media in arbitrary order.
+    include.image   — image path (e.g. images/projects/foo/bar.png). Optional.
+    include.youtube — YouTube video id. Optional.
+    include.video   — local video path (mp4/webm). Optional.
+    include.kind    — short pill label (Schematic / Waveform / PCB / Prototype /
+                      Simulink / Demo / Diagram). Optional.
+    include.caption — caption text, plain (no double-quotes). Required.
+    include.alt     — image alt text. Defaults to caption.
+  With no image/youtube/video set, renders a self-documenting "planned" frame so
+  an empty slot reads as intentional, not broken.
+{% endcomment %}
+{% assign alt = include.alt | default: include.caption %}
+{% assign has_media = false %}
+{% if include.image or include.youtube or include.video %}{% assign has_media = true %}{% endif %}
+<figure class="figure{% unless has_media %} figure--planned{% endunless %}">
+  {% if include.image %}
+  <a class="figure__frame" href="{{ include.image | relative_url }}" target="_blank" rel="noopener">
+    <img class="figure__media" src="{{ include.image | relative_url }}" alt="{{ alt | escape }}" loading="lazy">
+  </a>
+  {% elsif include.youtube %}
+  <div class="figure__frame figure__frame--video">
+    <iframe src="https://www.youtube.com/embed/{{ include.youtube }}" title="{{ alt | escape }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+  </div>
+  {% elsif include.video %}
+  <div class="figure__frame">
+    <video class="figure__media" controls preload="metadata"><source src="{{ include.video | relative_url }}"></video>
+  </div>
+  {% else %}
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  {% endif %}
+  <figcaption class="figure__caption">
+    {% if include.kind %}<span class="figure__kind">{{ include.kind }}</span>{% endif %}
+    {{ include.caption }}
+  </figcaption>
+</figure>
