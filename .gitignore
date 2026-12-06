@@ -3,6 +3,7 @@ push.sh
 .DS_Store
 EVIDENCE-CHECKLIST.md
 .jekyll-cache/
+.jekyll-metadata
 Gemfile.lock.bak
 CLAUDE.md
 build.log
