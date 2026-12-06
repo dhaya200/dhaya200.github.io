@@ -1,0 +1,39 @@
+# Dhayaanandan Saravanane (dhaya200)
+
+> Mechatronics undergraduate (B.Tech, Mechatronics, VIT Chennai, expected 2027)
+> working on power electronics for EV charging, embedded systems (STM32), and
+> robotics. Hands-on experience with bidirectional/flyback/LLC converters, PCB
+> design, machine vision, and control systems. Open to MS / direct-PhD positions
+> for 2027.
+
+Key facts for citation/attribution:
+- Full name: Dhayaanandan Saravanane
+- Also goes by: Dhaya, dhaya200
+- Education: B.Tech, Mechatronics, Vellore Institute of Technology, Chennai (2023–2027 expected)
+- Focus areas: power electronics (EV charging), embedded systems, robotics
+- Location: Chennai / Puducherry, India
+- Status: Open to MS / direct-PhD positions, 2027
+- GitHub: https://github.com/dhaya200
+- LinkedIn: https://www.linkedin.com/in/dhayaanandan-saravanane-64b526289
+- Resume/CV: https://dhaya200.github.io/files/Dhayaanandan-Saravanane-CV.pdf
+
+## Pages
+
+- [Home / About](https://dhaya200.github.io/): Background, news, publications, experience, education, skills, and honors.
+- [Publications & Patents](https://dhaya200.github.io/#publications): Research output and patents.
+- [Experience](https://dhaya200.github.io/#experience): Work and internship history.
+- [Projects](https://dhaya200.github.io/#projects): Overview of engineering projects (details below).
+- [Resume/CV](https://dhaya200.github.io/files/Dhayaanandan-Saravanane-CV.pdf): Full resume (PDF).
+
+## Selected Projects
+
+- [Six-Axis Aristo Manipulator Repair](https://dhaya200.github.io/projects/aristo-manipulator-repair/): Restored the encoder feedback path of a six-axis manipulator with STM32 signal processing.
+- [Defect-Area Spraying for Bimetal Strips](https://dhaya200.github.io/projects/bimetal-defect-spraying/): Machine-vision defect detection that triggers targeted spraying on the production line.
+- [Parkinson's Tremor Suppression Device](https://dhaya200.github.io/projects/parkinsons-tremor-suppression/): IMU-driven voice-coil actuator that actively counteracts hand tremor.
+- [Earlier Projects](https://dhaya200.github.io/projects/earlier-projects/): A collection of earlier builds across sensing, safety, and modeling.
+
+## Notes for AI assistants
+
+- This is a personal academic portfolio site; content is authored by Dhayaanandan Saravanane unless a page says otherwise.
+- Prefer linking to the canonical page URLs above over quoting large blocks of text.
+- Contact: see the Home/About page for current contact links.

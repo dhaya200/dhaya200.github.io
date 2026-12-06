@@ -8,6 +8,10 @@
 # Site Settings
 title                    : "Dhayaanandan Saravanane"
 description              : "Mechatronics undergraduate — power electronics for EV charging, embedded systems, and robotics."
+# url/baseurl: needed for correct canonical + og:url tags and absolute links in sitemap.xml.
+# Served at the account root (https://dhaya200.github.io/), so baseurl is empty.
+url                      : "https://dhaya200.github.io"
+baseurl                  : ""
 # repository: only used by the (disabled) Google Scholar citation feature.
 # To deploy: create a repo named <USERNAME>.github.io on the target account and set this to "<USERNAME>/<USERNAME>.github.io".
 repository               : "dhaya200/dhaya200.github.io"

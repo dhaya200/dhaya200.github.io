@@ -137,7 +137,7 @@ Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor 
 <span class='anchor' id='education'></span>
 
 # Education
-- *2023 - 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai — **CGPA 7.6 / 10**.
+- *2023 - 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai.
   - Relevant coursework: Power Electronics, Control Systems, Embedded Systems, Sensors & Instrumentation, Robotics, Hydraulics & Pneumatics.
 
 <span class='anchor' id='skills'></span>

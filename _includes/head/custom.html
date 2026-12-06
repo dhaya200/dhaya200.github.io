@@ -7,6 +7,36 @@
 <meta name="msapplication-TileImage" content="images/mstile-144x144.png?v=M44lzPylqQ">
 <meta name="msapplication-config" content="images/browserconfig.xml?v=M44lzPylqQ">
 <meta name="theme-color" content="#ffffff">
+
+<!-- Social share preview (Open Graph + Twitter) — the theme's seo.html omits an
+     image, so links shared to LinkedIn/Twitter/Slack render with no thumbnail.
+     Points at the profile photo as an absolute URL (requires site.url in _config). -->
+{% assign og_image = site.url | append: site.baseurl | append: "/" | append: site.author.avatar %}
+<meta property="og:image" content="{{ og_image }}">
+<meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ og_image }}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Explicit Person schema (schema.org JSON-LD) for a single, authoritative
+     definition of this entity, reused site-wide — helps search/AI attribution. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "{{ site.author.name }}",
+  "url": "{{ site.url }}{{ site.baseurl }}/",
+  "image": "{{ og_image }}",
+  "jobTitle": "Mechatronics Engineer",
+  "description": {{ site.description | jsonify }},
+  "alumniOf": "Vellore Institute of Technology, Chennai",
+  "sameAs": [
+    "https://github.com/dhaya200",
+    "https://www.linkedin.com/in/{{ site.author.linkedin }}"
+  ]
+}
+</script>
+
 <link rel="stylesheet" href="assets/css/academicons.css"/>
 
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
