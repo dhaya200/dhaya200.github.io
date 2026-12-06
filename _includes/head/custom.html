@@ -39,6 +39,9 @@
 
 <link rel="stylesheet" href="assets/css/academicons.css"/>
 
+{% if page.mathjax %}
+<!-- MathJax loaded only on pages with `mathjax: true` in front matter (avoids a
+     render-blocking CDN fetch on pages that render no equations). -->
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
@@ -49,5 +52,6 @@
   });
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+{% endif %}
 
 <!-- end custom head snippets -->
