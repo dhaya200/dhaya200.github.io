@@ -27,12 +27,23 @@ That's it — no content, links, or layout need to change.
 Current working name: **dhaya200** (`dhaya200` was available; `dhaya2005` was taken).
 
 ## Preview locally
-- **Docker (no Ruby install needed):**
+- **Docker (no Ruby install needed) — verified working command:**
   ```
   docker run --rm -p 4000:4000 -v "$PWD:/srv/jekyll" jekyll/jekyll:4.2.2 \
-    sh -c "bundle install && bundle exec jekyll serve --host 0.0.0.0"
+    jekyll serve --host 0.0.0.0 --no-watch
   ```
   Then open http://localhost:4000
+
+  Three things matter here — change any of them and `serve` breaks:
+  1. Pin image `jekyll/jekyll:4.2.2`. `:latest` / `:pages` ship newer Ruby/bundler
+     that clash with this repo's `Gemfile.lock` (bundler 2.2.19, github-pages 215)
+     → `GemNotFound` / `DidYouMean::SPELL_CHECKERS` crashes.
+  2. `--no-watch` is required. The image runs Ruby 3.1 and `--watch` crashes with
+     `pathutil … no implicit conversion of Hash into Integer`. Trade-off: edits do
+     NOT auto-rebuild — re-run the command (or `docker restart`) to see changes.
+  3. `webrick` must be in the Gemfile (it is — removed from Ruby 3 stdlib but
+     needed by `jekyll serve`). Do NOT wrap in `sh -c "bundle install && …"`; let
+     the image's default entrypoint run bundle install.
 - **Native:** install Ruby + `bundle install`, then `bash run_server.sh`.
 
 ## Things to personalise

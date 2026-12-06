@@ -1,0 +1,47 @@
+{% comment %}
+  Renders a project's full detail — title, tool pills, prose body, gallery, videos.
+  Used by BOTH _layouts/project.html (standalone page) and the homepage modal, so
+  the rendering lives in exactly one place.
+    include.project  — the project document
+    include.content  — optional rendered body override (passed by the layout, where
+                       the body is the special `content` var rather than page.content)
+{% endcomment %}
+{% assign body = include.content | default: include.project.content %}
+
+<h2 class="project-detail__title">{{ include.project.title }}</h2>
+
+{% if include.project.tools %}
+<div class="project-tools">
+  {% for tool in include.project.tools %}
+  <span class="project-tool">{{ tool }}</span>
+  {% endfor %}
+</div>
+{% endif %}
+
+<div class="project-detail__body">
+  {{ body }}
+</div>
+
+{% if include.project.gallery %}
+<div class="project-gallery">
+  {% for item in include.project.gallery %}
+  <a href="{{ item.src | relative_url }}" class="project-gallery__item" target="_blank" rel="noopener">
+    <img src="{{ item.src | relative_url }}" alt="{{ item.caption | default: include.project.title | escape }}" loading="lazy">
+    {% if item.caption %}<span class="project-gallery__caption">{{ item.caption }}</span>{% endif %}
+  </a>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if include.project.youtube %}
+{% for id in include.project.youtube %}
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/{{ id }}"
+          title="{{ include.project.title | escape }} video"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"></iframe>
+</div>
+{% endfor %}
+{% endif %}

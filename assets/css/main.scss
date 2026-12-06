@@ -107,3 +107,210 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/*
+ *  Projects feature — cards, detail page, gallery, video embed
+ */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5em;
+    margin: 1.5em 0;
+}
+
+.project-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background-color: #fff;
+    border: 1px solid #efefef;
+    border-radius: 6px;
+    box-shadow: 3px 3px 6px #888;
+    overflow: hidden;
+    transition: transform .15s ease, box-shadow .15s ease;
+
+    &:hover,
+    &:focus {
+        transform: translateY(-4px);
+        box-shadow: 5px 5px 12px #888;
+        text-decoration: none;
+        color: inherit;
+    }
+}
+
+.project-card__media {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.project-card__body {
+    padding: 1em;
+}
+
+.project-card__title {
+    margin: 0 0 .3em 0;
+    font-size: 1.1em;
+}
+
+.project-card__desc {
+    margin: 0 0 .6em 0;
+    font-size: .9em;
+    color: #494e52;
+}
+
+.project-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4em;
+    margin: .5em 0;
+    padding: 0;
+    list-style: none;
+}
+
+.project-tool {
+    display: inline-block;
+    border: 1px solid #00369f;
+    color: #00369f;
+    background-color: #fff;
+    border-radius: 1em;
+    padding: .1em .7em;
+    font-size: .75em;
+    line-height: 1.6;
+    white-space: nowrap;
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5em;
+    margin: 1.5em 0;
+
+    &__item {
+        display: block;
+        text-decoration: none;
+
+        img {
+            display: block;
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            box-shadow: 3px 3px 6px #888;
+            border-radius: 4px;
+        }
+    }
+
+    &__caption {
+        display: block;
+        margin-top: .4em;
+        font-size: .8em;
+        font-style: italic;
+        color: #888;
+        text-align: center;
+    }
+}
+
+.video-embed {
+    position: relative;
+    padding-top: 56.25%;
+    height: 0;
+    max-width: 720px;
+    margin: 1.5em auto;
+
+    iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+    }
+}
+
+/* Modal viewer — project detail opens in place, no navigation away */
+.project-modal {
+    width: min(760px, 92vw);
+    max-height: 88vh;
+    padding: 0;
+    border: 1px solid #efefef;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .35);
+    overflow: hidden;
+
+    &::backdrop {
+        background: rgba(0, 0, 0, .55);
+    }
+
+    &__close-form {
+        margin: 0;
+        position: sticky;
+        top: 0;
+        text-align: right;
+        background: #fff;
+        z-index: 1;
+    }
+
+    &__close {
+        border: 0;
+        background: transparent;
+        font-size: 1.8em;
+        line-height: 1;
+        padding: .3em .55em;
+        cursor: pointer;
+        color: #494e52;
+
+        &:hover { color: #00369f; }
+    }
+
+    &__content {
+        padding: 0 1.8em 1.8em 1.8em;
+        overflow-y: auto;
+        max-height: calc(88vh - 2.4em);
+    }
+}
+
+.project-detail__title {
+    margin-top: 0;
+}
+
+/*
+ *  Section hierarchy
+ *  Replaces the removed emoji section icons with a quiet, academic
+ *  delineation: a hairline rule across each section title plus a short
+ *  brand-blue accent tick. Turns a flat wall of headings into scannable
+ *  sections without adding anything "fancy".
+ *  Scoped to .page__content so the masthead/site title is untouched.
+ *  (h1:before is reserved by the theme for scroll-anchor offset, so we
+ *  use ::after here and never override :before.)
+ */
+.page__content {
+
+    h1 {
+        position: relative;
+        font-size: 1.55em;
+        margin-top: 2.2em;
+        margin-bottom: 0.9em;
+        padding-bottom: 0.32em;
+        color: #1a1a1a;
+        letter-spacing: -0.01em;
+        border-bottom: 1px solid #e6e6e6;
+
+        &::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -1px;            // sit on top of the hairline rule
+            width: 2.4em;
+            height: 3px;
+            background-color: #00369f; // brand accent, matches badges/tags
+        }
+    }
+
+    // The first section ("News") follows the intro — pull it a little tighter.
+    > p:first-of-type + .anchor + h1,
+    .anchor:first-of-type + h1 {
+        margin-top: 1.6em;
+    }
+}

@@ -16,14 +16,14 @@ I am seeking **MS / direct-PhD** opportunities in **power electronics, semicondu
 
 <span class='anchor' id='news'></span>
 
-# 🔥 News
+# News
 - *2026.05*: &nbsp;Started a research internship at **IIT Madras**, Dept. of Electrical Engineering, on EV DC fast-charging and power conversion.
 - *2026.01*: &nbsp;🎉 Patent application **"A System to Safely Corner a Motorcycle on Road Curves"** (No. 202541123666 A) was **published** by the Indian Patent Office.
 - *2026.01*: &nbsp;Presented **"Adaptive Hydraulic Suspension for Uneven Terrain"** at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad.
 
 <span class='anchor' id='publications'></span>
 
-# 📝 Publications & Patents
+# Publications & Patents
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Patent · Published 2026</div><img src='images/500x300.png' alt="Motorcycle safe-cornering system" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -44,7 +44,7 @@ Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; publishe
 
 <span class='anchor' id='experience'></span>
 
-# 💼 Experience
+# Experience
 - *2026.05 - 2026.07*, **Research Intern**, Dept. of Electrical Engineering, **IIT Madras**.
   - Worked on **EV DC fast-charging** and power-conversion applications; designed and simulated an **isolated bidirectional converter** for EV charging.
   - Studied **flyback** and **LLC resonant** topologies; the LLC converter reached **96% efficiency** in simulation.
@@ -57,21 +57,57 @@ Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; publishe
 
 <span class='anchor' id='projects'></span>
 
-# 🔧 Projects
-- **Parkinson's Tremor Suppression Device** *(final-year project)* — IMU-based tremor sensing driving a **voice-coil actuator** through an **H-bridge** to suppress tremor; spans mechanical design, sensing, drive electronics, and firmware.
-- **Defect-Area Spraying for Bimetal Strips** *(industrial project, Bimetal Bearings Ltd., Chennai)* — camera-based inspection with **ML defect detection** on an **NVIDIA Jetson Xavier** and **LabVIEW**, triggering a **solenoid-controlled spray** on detected defect areas.
-- **Six-Axis Aristo Manipulator Repair** — restored the **encoder feedback path** using **STM32-based signal filtering** and a generated square-wave signal for the motor driver.
-- **Earlier projects** — low-cost toxic gas detector, bike skid-prevention system, driver-drowsiness detection, and a Gaussian-plume model of industrial emission dispersion.
+# Projects
+
+<div class="project-grid">
+{% assign projects = site.projects | sort: "order" %}
+{% for project in projects %}
+  {% include project-card.html project=project %}
+{% endfor %}
+</div>
+
+{% comment %} One modal per project — full detail stays on this page (no redirect). {% endcomment %}
+{% for project in projects %}
+<dialog id="proj-{{ project.slug }}" class="project-modal">
+  <form method="dialog" class="project-modal__close-form">
+    <button class="project-modal__close" aria-label="Close">&times;</button>
+  </form>
+  <div class="project-modal__content">
+    {% include project-detail.html project=project %}
+  </div>
+</dialog>
+{% endfor %}
+
+<script>
+(function () {
+  // Open a project's detail in a modal instead of navigating away.
+  // Progressive enhancement: with JS off, the card's href still opens the page.
+  document.querySelectorAll('.project-card[data-dialog]').forEach(function (card) {
+    card.addEventListener('click', function (e) {
+      var dlg = document.getElementById(card.getAttribute('data-dialog'));
+      if (!dlg || typeof dlg.showModal !== 'function') return; // fall back to href
+      e.preventDefault();
+      dlg.showModal();
+    });
+  });
+  // Click on the backdrop (outside the content) closes the modal.
+  document.querySelectorAll('dialog.project-modal').forEach(function (dlg) {
+    dlg.addEventListener('click', function (e) {
+      if (e.target === dlg) dlg.close();
+    });
+  });
+})();
+</script>
 
 <span class='anchor' id='education'></span>
 
-# 📖 Education
+# Education
 - *2023 - 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai — **CGPA 7.6 / 10**.
   - Relevant coursework: Power Electronics, Control Systems, Embedded Systems, Sensors & Instrumentation, Robotics, Hydraulics & Pneumatics.
 
 <span class='anchor' id='skills'></span>
 
-# 🛠 Skills
+# Skills
 - **Embedded**: STM32 (STM32CubeIDE), Arduino, VS Code.
 - **Power electronics**: bidirectional, flyback, and LLC converters; EV charging.
 - **PCB design**: Altium Designer, KiCad, EasyEDA.
@@ -81,6 +117,6 @@ Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; publishe
 
 <span class='anchor' id='honors'></span>
 
-# 🎖 Honors & Activities
+# Honors & Activities
 - **Dreadnought Robotics — Meshmerize (IIT Bombay Techfest Zonal, Bengaluru), 2025**: handled the team's electrical/electronics subsystem and designed its PCB for a maze-solving line-following robot.
 - **Exor Robotics (pre-college)**: built a drone on an APM flight controller, completed Arduino projects, and repaired legacy electronics.

@@ -4,3 +4,5 @@ push.sh
 EVIDENCE-CHECKLIST.md
 .jekyll-cache/
 Gemfile.lock.bak
+CLAUDE.md
+build.log

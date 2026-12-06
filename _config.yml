@@ -29,7 +29,12 @@ author:
   location         : "Chennai / Puducherry, India"
   employer         :
   pubmed           :
-  googlescholar    :   # add Google Scholar URL once a profile exists
+  # --- Academic / profile links (shown in the sidebar) ---
+  # A link only appears once you paste a value here. Fill these in as you create them.
+  googlescholar    :   # FILL: full URL, e.g. "https://scholar.google.com/citations?user=XXXX"
+  orcid            :   # FILL: full URL, e.g. "https://orcid.org/0000-0000-0000-0000"
+  github           :   # FILL: username only, e.g. "dhayaanandan"
+  cv               :   # FILL: upload your CV PDF to /files, then set e.g. "/files/Dhayaanandan-Saravanane-CV.pdf"
   email            : "dhayaanandansaravanane@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -39,15 +44,13 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : # e.g., "linkedin username"
+  linkedin         : "dhayaanandan-saravanane-64b526289"  # LinkedIn vanity handle (goes after /in/)
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
@@ -119,6 +122,12 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 # Defaults
 defaults:
   # _pages
@@ -128,6 +137,13 @@ defaults:
     values:
       layout: default
       author_profile: true
+  # _projects
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+      author_profile: false
 
 
 # Sass/SCSS
