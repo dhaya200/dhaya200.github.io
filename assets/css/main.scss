@@ -360,3 +360,37 @@ h1:before, .anchor:before {
     background: repeating-linear-gradient(45deg, #f6f7f9, #f6f7f9 12px, #f1f2f5 12px, #f1f2f5 24px);
     border-bottom: 1px solid #efefef;
 }
+
+/*
+ *  Section hierarchy
+ *  Replaces the removed emoji section icons with a quiet, academic
+ *  delineation: a hairline rule across each section title plus a short
+ *  brand-blue accent tick. Turns a flat wall of headings into scannable
+ *  sections without adding anything "fancy".
+ *  Scoped to .page__content so the masthead/site title is untouched.
+ *  (h1:before is reserved by the theme for scroll-anchor offset, so we
+ *  use ::after here and never override :before.)
+ */
+.page__content {
+
+    h1 {
+        position: relative;
+        font-size: 1.55em;
+        margin-top: 2.2em;
+        margin-bottom: 0.9em;
+        padding-bottom: 0.32em;
+        color: #1a1a1a;
+        letter-spacing: -0.01em;
+        border-bottom: 1px solid #e6e6e6;
+
+        &::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -1px;            // sit on top of the hairline rule
+            width: 2.4em;
+            height: 3px;
+            background-color: #00369f; // brand accent, matches badges/tags
+        }
+    }
+}

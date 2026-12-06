@@ -16,14 +16,14 @@ Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor 
 
 <span class='anchor' id='news'></span>
 
-# 🔥 News
+# News
 - *2026.05*: &nbsp;Started a research internship at **IIT Madras**, Dept. of Electrical Engineering, on EV DC fast-charging and power conversion.
 - *2026.01*: &nbsp;🎉 Patent application **"A System to Safely Corner a Motorcycle on Road Curves"** (No. 202541123666 A) was **published** by the Indian Patent Office.
 - *2026.01*: &nbsp;Presented **"Adaptive Hydraulic Suspension for Uneven Terrain"** at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad.
 
 <span class='anchor' id='publications'></span>
 
-# 📝 Publications & Patents
+# Publications & Patents
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Patent · Published 2026</div>{% include figure.html kind="Diagram" caption="Motorcycle safe-cornering system — sensing and control overview" %}</div></div>
 <div class='paper-box-text' markdown="1">
@@ -46,7 +46,7 @@ Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; publishe
 
 <span class='anchor' id='experience'></span>
 
-# 💼 Experience
+# Experience
 
 **Research Intern** · Dept. of Electrical Engineering, IIT Madras · *2026.05 – 2026.07*
 - Designed and simulated an **isolated bidirectional converter** for EV DC fast-charging.
@@ -72,7 +72,7 @@ Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; publishe
 
 <span class='anchor' id='projects'></span>
 
-# 🔧 Projects
+# Projects
 
 <div class="project-grid">
 {% assign projects = site.projects | sort: "order" %}
@@ -116,13 +116,13 @@ Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; publishe
 
 <span class='anchor' id='education'></span>
 
-# 📖 Education
+# Education
 - *2023 - 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai — **CGPA 7.6 / 10**.
   - Relevant coursework: Power Electronics, Control Systems, Embedded Systems, Sensors & Instrumentation, Robotics, Hydraulics & Pneumatics.
 
 <span class='anchor' id='skills'></span>
 
-# 🛠 Skills
+# Skills
 - **Embedded**: STM32 (STM32CubeIDE), Arduino, VS Code.
 - **Power electronics**: bidirectional, flyback, and LLC converters; EV charging.
 - **PCB design**: Altium Designer, KiCad, EasyEDA.
@@ -132,6 +132,6 @@ Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; publishe
 
 <span class='anchor' id='honors'></span>
 
-# 🎖 Honors & Activities
+# Honors & Activities
 - **Dreadnought Robotics — Meshmerize (IIT Bombay Techfest Zonal, Bengaluru), 2025**: handled the team's electrical/electronics subsystem and designed its PCB for a maze-solving line-following robot.
 - **Exor Robotics (pre-college)**: built a drone on an APM flight controller, completed Arduino projects, and repaired legacy electronics.
