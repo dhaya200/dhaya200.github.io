@@ -26,6 +26,7 @@ author:
   name             : "Dhayaanandan Saravanane"
   avatar           : "images/profile.jpg"
   bio              : "B.Tech Mechatronics, VIT Chennai"
+  status           : "Open to MS / direct-PhD · 2027"   # availability pill shown at the top of the sidebar
   location         : "Chennai / Puducherry, India"
   employer         :
   pubmed           :
@@ -34,7 +35,7 @@ author:
   googlescholar    :   # FILL: full URL, e.g. "https://scholar.google.com/citations?user=XXXX"
   orcid            :   # FILL: full URL, e.g. "https://orcid.org/0000-0000-0000-0000"
   github           :   # FILL: username only, e.g. "dhayaanandan"
-  cv               :   # FILL: upload your CV PDF to /files, then set e.g. "/files/Dhayaanandan-Saravanane-CV.pdf"
+  cv               : "/files/Dhayaanandan-Saravanane-CV.pdf"
   email            : "dhayaanandansaravanane@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :

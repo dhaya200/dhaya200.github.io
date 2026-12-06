@@ -394,3 +394,106 @@ h1:before, .anchor:before {
         }
     }
 }
+
+/*
+ *  Entry cards — Publications & Experience.
+ *  Reuse the Projects visual language (hairline border, soft shadow, blue
+ *  pill tags) so the whole page reads as one designed system instead of a
+ *  template with differently-styled sections. Full-width stacked cards
+ *  (these carry bullets + figures), not the Projects grid.
+ *  One deliberate type scale keeps text sizes consistent across sections.
+ */
+.entry-card {
+    background-color: #fff;
+    border: 1px solid #efefef;
+    border-radius: 6px;
+    box-shadow: 3px 3px 6px #888;
+    padding: 1.2em 1.4em 1.4em;
+    margin: 1.2em 0;
+
+    .figure {            // figures sit snug inside the card, not floating in whitespace
+        margin: 1.1em auto .2em;
+        max-width: 460px;
+    }
+}
+
+.entry-card__title {
+    margin: 0 0 .15em 0;
+    font-size: 1.1em;        // matches .project-card__title — one title size everywhere
+    line-height: 1.4;
+    color: #1a1a1a;
+
+    a {
+        color: #00369f;
+        text-decoration: none;
+        &:hover { text-decoration: underline; }
+    }
+}
+
+.entry-card__meta {
+    margin: 0 0 .5em 0;
+    font-size: .85em;        // one muted meta size; no italic serif date clash
+    font-style: normal;
+    color: #6b7177;
+    line-height: 1.5;
+}
+
+.entry-card__text {
+    font-size: .95em;        // one body size across all entry cards
+
+    ul { margin: .4em 0 .2em; }
+    li { margin-bottom: .25em; }
+    p  { margin: .3em 0; }
+    > :first-child { margin-top: 0; }
+    > :last-child  { margin-bottom: 0; }
+}
+
+/* Filled badge for a status marker (e.g. "Published 2026") — distinct from the
+   hollow topic pills so it reads as a state, not a tag. */
+.entry-card__badge {
+    display: inline-block;
+    background-color: #00369f;
+    color: #fff;
+    border-radius: 1em;
+    padding: .05em .7em;
+    font-size: .68em;
+    font-weight: 600;
+    letter-spacing: .02em;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.entry-card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4em;
+    margin: .7em 0 0;
+}
+
+/*
+ *  Sidebar availability status — a quiet "open to work" pill under the bio.
+ *  Fills the otherwise-dead sidebar column with the single most useful signal
+ *  for an admissions reader, without shouting.
+ */
+.author__status {
+    display: inline-flex;
+    align-items: center;
+    gap: .45em;
+    margin: .4em 0 0;
+    padding: .25em .7em;
+    font-size: .78em;
+    line-height: 1.3;
+    color: #0a5c2e;
+    background-color: #e9f6ee;
+    border: 1px solid #bfe3cc;
+    border-radius: 1em;
+}
+
+.author__status-dot {
+    display: inline-block;
+    width: .5em;
+    height: .5em;
+    border-radius: 50%;
+    background-color: #1a9e57;
+    flex-shrink: 0;
+}

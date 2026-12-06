@@ -25,50 +25,70 @@ Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor 
 
 # Publications & Patents
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Patent · Published 2026</div>{% include figure.html kind="Diagram" caption="Motorcycle safe-cornering system — sensing and control overview" %}</div></div>
-<div class='paper-box-text' markdown="1">
+<div class="entry-card">
+<h3 class="entry-card__title"><a href="https://www.quickcompany.in/patents/202541123666-351c">A System to Safely Corner a Motorcycle on Road Curves</a> <span class="entry-card__badge">Patent · Published 2026</span></h3>
+<p class="entry-card__meta">Dhayaanandan Saravanane, Annamalai K, Sugumaran V · Indian Patent Application No. 202541123666 A · filed Dec 8, 2025 · published Jan 2026 (awaiting examination) · Applicant: VIT Chennai</p>
+<div class="entry-card__text" markdown="1">
 
-[A System to Safely Corner a Motorcycle on Road Curves](https://www.quickcompany.in/patents/202541123666-351c)
-
-Dhayaanandan Saravanane, Annamalai K, Sugumaran V
-
-Indian Patent Application **No. 202541123666 A** — filed Dec 8, 2025; published Jan 2026 (awaiting examination). Applicant: VIT Chennai.
-
-[**Patent record**](https://www.quickcompany.in/patents/202541123666-351c)
 - Co-developed a system that fuses **wheel-speed, IMU, GPS, and road-curvature** data to estimate a safe cornering speed and **initiate preventive throttle/brake control** before a curve.
+- [**Patent record →**](https://www.quickcompany.in/patents/202541123666-351c)
 </div>
+<div class="entry-card__tags"><span class="project-tool">Sensor Fusion</span><span class="project-tool">IMU</span><span class="project-tool">GPS</span><span class="project-tool">Vehicle Safety</span><span class="project-tool">Patent</span></div>
+{% include figure.html kind="Diagram" caption="Motorcycle safe-cornering system — sensing and control overview" %}
 </div>
 
-**Adaptive Hydraulic Suspension for Uneven Terrain**, International Conference on Innovations in Fluid Power (**IFP 2026**), IIT (ISM) Dhanbad, Jan 2026 *(presented)*.
+<div class="entry-card">
+<h3 class="entry-card__title">Adaptive Hydraulic Suspension for Uneven Terrain</h3>
+<p class="entry-card__meta">International Conference on Innovations in Fluid Power (IFP 2026), IIT (ISM) Dhanbad · Jan 2026 · presented</p>
+<div class="entry-card__text" markdown="1">
+
 - Adaptive hydraulic suspension that adjusts damping to road roughness for improved ride stability over uneven terrain.
-
+</div>
+<div class="entry-card__tags"><span class="project-tool">Hydraulics</span><span class="project-tool">Adaptive Damping</span><span class="project-tool">Simulink</span><span class="project-tool">Control</span></div>
 {% include figure.html kind="Simulink" caption="Adaptive hydraulic suspension — Simulink damping-control model" %}
+</div>
 
 <span class='anchor' id='experience'></span>
 
 # Experience
 
-**Research Intern** · Dept. of Electrical Engineering, IIT Madras · *2026.05 – 2026.07*
+<div class="entry-card">
+<h3 class="entry-card__title">Research Intern</h3>
+<p class="entry-card__meta">Dept. of Electrical Engineering, IIT Madras · 2026.05 – 2026.07</p>
+<div class="entry-card__text" markdown="1">
+
 - Designed and simulated an **isolated bidirectional converter** for EV DC fast-charging.
 - Studied **flyback** and **LLC resonant** topologies; the LLC reached **96% efficiency** in simulation.
 - Explored **solar-integrated EV charging** with converter-based PV-to-charger conversion.
-
+</div>
+<div class="entry-card__tags"><span class="project-tool">Bidirectional Converter</span><span class="project-tool">LLC Resonant</span><span class="project-tool">Flyback</span><span class="project-tool">EV Charging</span><span class="project-tool">Simulation</span></div>
 {% include figure.html kind="Schematic" caption="Isolated bidirectional converter topology" %}
-
 {% include figure.html kind="Waveform" caption="LLC resonant converter — simulated switching waveform at 96% efficiency" %}
+</div>
 
-**Intern** · EVtron, Chennai · *2025.06 – 2025.07*
+<div class="entry-card">
+<h3 class="entry-card__title">Intern</h3>
+<p class="entry-card__meta">EVtron, Chennai · 2025.06 – 2025.07</p>
+<div class="entry-card__text" markdown="1">
+
 - Designed and prototyped a **7.4 kW AC charger** (32 A, 230 V) for electric cars.
 - Contributed to **electronics design, PCB design, and prototype development**.
-
+</div>
+<div class="entry-card__tags"><span class="project-tool">7.4 kW Charger</span><span class="project-tool">PCB Design</span><span class="project-tool">Prototype</span><span class="project-tool">Power Electronics</span></div>
 {% include figure.html kind="Prototype" caption="7.4 kW AC EV charger prototype" %}
-
 {% include figure.html kind="PCB" caption="Charger power and control board layout" %}
+</div>
 
-**Intern** · NLC India Limited · *2024.06*
+<div class="entry-card">
+<h3 class="entry-card__title">Intern</h3>
+<p class="entry-card__meta">NLC India Limited · 2024.06</p>
+<div class="entry-card__text" markdown="1">
+
 - Worked on **protection circuits**; troubleshot and repaired faulty relay modules.
-
+</div>
+<div class="entry-card__tags"><span class="project-tool">Protection Circuits</span><span class="project-tool">Relays</span><span class="project-tool">Troubleshooting</span></div>
 {% include figure.html kind="Prototype" caption="Relay protection module under repair" %}
+</div>
 
 <span class='anchor' id='projects'></span>
 

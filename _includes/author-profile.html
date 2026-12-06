@@ -11,6 +11,7 @@
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if author.status %}<p class="author__status"><span class="author__status-dot"></span>{{ author.status }}</p>{% endif %}
   </div>
 
   <div class="author__urls-wrapper">
