@@ -30,7 +30,7 @@ For a video slot, use `youtube="VIDEO_ID"` or `video="images/.../clip.mp4"` inst
 
 - [ ] `images/experience/iitm-converter-schematic.png` — Isolated bidirectional converter topology
 - [ ] `images/experience/iitm-llc-waveform.png` — LLC resonant converter — simulated switching waveform at 96% efficiency
-- [ ] `images/experience/evtron-charger-prototype.png` — 7.4 kW AC EV charger prototype
+- [ ] `images/experience/evtron-charger-prototype.png` — AC EV charger prototype
 - [ ] `images/experience/evtron-charger-pcb.png` — Charger power and control board layout
 - [ ] `images/experience/nlc-relay-module.png` — Relay protection module under repair
 

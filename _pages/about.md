@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Final-year **B.Tech Mechatronics** student at **VIT Chennai**, working across **power electronics, embedded systems, and robotics** — focused on power electronics for **EV charging**. I've simulated isolated bidirectional converters, prototyped a **7.4 kW AC EV charger**, and co-developed a **published patent application** for a motorcycle safe-cornering system.
+Final-year **B.Tech Mechatronics** student at **VIT Chennai**, working across **power electronics, embedded systems, and robotics** — focused on power electronics for **EV charging**. I've simulated isolated bidirectional converters, prototyped an **AC EV charger**, and co-developed a **published patent application** for a motorcycle safe-cornering system.
 
 Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor devices, and robotics** — taking hardware from converter topology and simulation through PCB, firmware, and a working prototype.
 
@@ -71,11 +71,11 @@ Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor 
 <p class="entry-card__meta">EVtron, Chennai · 2025.06 – 2025.07</p>
 <div class="entry-card__text" markdown="1">
 
-- Designed and prototyped a **7.4 kW AC charger** (32 A, 230 V) for electric cars.
+- Designed and prototyped an **AC charger** (32 A, 230 V) for electric cars.
 - Contributed to **electronics design, PCB design, and prototype development**.
 </div>
-<div class="entry-card__tags"><span class="project-tool">7.4 kW Charger</span><span class="project-tool">PCB Design</span><span class="project-tool">Prototype</span><span class="project-tool">Power Electronics</span></div>
-{% include figure.html kind="Prototype" caption="7.4 kW AC EV charger prototype" %}
+<div class="entry-card__tags"><span class="project-tool">AC Charger</span><span class="project-tool">PCB Design</span><span class="project-tool">Prototype</span><span class="project-tool">Power Electronics</span></div>
+{% include figure.html kind="Prototype" caption="AC EV charger prototype" %}
 {% include figure.html kind="PCB" caption="Charger power and control board layout" %}
 </div>
 
