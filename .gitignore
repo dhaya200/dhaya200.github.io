@@ -6,3 +6,4 @@ EVIDENCE-CHECKLIST.md
 Gemfile.lock.bak
 CLAUDE.md
 build.log
+scripts/dev.ps1
