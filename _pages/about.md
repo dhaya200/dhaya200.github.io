@@ -27,7 +27,7 @@ Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor 
 
 <div class="entry-card">
 <h3 class="entry-card__title"><a href="https://www.quickcompany.in/patents/202541123666-351c">A System to Safely Corner a Motorcycle on Road Curves</a> <span class="entry-card__badge">Patent · Published 2026</span></h3>
-<p class="entry-card__meta">Dhayaanandan Saravanane, Annamalai K, Sugumaran V · Indian Patent Application No. 202541123666 A · filed Dec 8, 2025 · published Jan 2026 (awaiting examination) · Applicant: VIT Chennai</p>
+<p class="entry-card__meta">Dhayaanandan Saravanane, Annamalai K, Sugumaran V · Indian Patent Application No. 202541123666 A · filed Dec 8, 2025 · published Jan 2, 2026 (awaiting examination) · Applicant: VIT Chennai</p>
 <div class="entry-card__text" markdown="1">
 
 - Co-developed a system that fuses **wheel-speed, IMU, GPS, and road-curvature** data to estimate a safe cornering speed and **initiate preventive throttle/brake control** before a curve.
