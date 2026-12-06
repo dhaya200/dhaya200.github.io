@@ -1,38 +1,19 @@
-# dhaya200.github.io
+<h1 align="center">Portfolio • dhaya200</h1>
 
-Personal academic homepage for **Dhayaanandan Saravanane** — B.Tech Mechatronics
-(VIT Chennai), focused on power electronics for EV charging, embedded systems, and
-robotics.
+<p align="center">
+  <em>Personal academic homepage of Dhayaanandan Saravanane — power electronics<br>
+  for EV charging, embedded systems, and robotics.</em>
+</p>
 
-Live at **https://dhaya200.github.io/**. Built with Jekyll on the
-[AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) template.
+<p align="center">
+  <a href="https://dhaya200.github.io/">Live Site</a>
+</p>
 
-## Run locally
+<p align="center">
+  Built with <a href="https://jekyllrb.com/">Jekyll</a> on the
+  <a href="https://github.com/RayeRen/acad-homepage.github.io">AcadHomepage</a> template.
+</p>
 
-No Ruby is required — preview via Docker (start Docker first):
-
-```bash
-docker run --rm -p 4000:4000 -v "$PWD:/srv/jekyll" jekyll/jekyll:4.2.2 \
-  jekyll serve --host 0.0.0.0 --no-watch
-```
-
-Then open http://localhost:4000 . Edits don't auto-rebuild (`--no-watch` is
-required on this image); re-run the container to see changes. See `CLAUDE.md` for
-why the image/flags are pinned, and `DEPLOY.md` for deploy/rename steps.
-
-## Layout
-
-- `_pages/about.md` — the single-page content (About, News, Publications,
-  Experience, Projects, Education, Skills, Honors).
-- `_projects/*.md` — individual project detail pages (`/projects/<slug>/`).
-- `_config.yml` — site + author config (links, SEO, collections).
-- `_includes/`, `_layouts/`, `_sass/` — template, partials, and styles.
-- `files/` — CV / downloadable assets. `images/` — figures and favicons.
-
-## Credits
-
-Based on [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) by
-RayeRen, which draws on
-[minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) and
-[academicpages](https://github.com/academicpages/academicpages.github.io).
-Distributed under the MIT License (see `LICENSE`).
+<p align="center">
+  © 2026 Dhayaanandan Saravanane · <a href="./LICENSE">MIT License</a>
+</p>

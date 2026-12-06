@@ -54,4 +54,18 @@
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
 {% endif %}
 
+<!-- Open external links in a new tab, but leave same-origin links and in-page
+     anchors alone. Replaces the old global <base target="_blank">, which wrongly
+     forced the same-page nav anchors to open new tabs too. (Pattern from naren200.) -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (a.hostname && a.hostname !== location.hostname) {
+        a.target = '_blank';
+        a.rel = 'noopener';
+      }
+    });
+  });
+</script>
+
 <!-- end custom head snippets -->
