@@ -2,7 +2,7 @@
 title: "Earlier Projects"
 description: "A collection of earlier builds across sensing, safety, and modeling."
 tools: [Sensors, Embedded, Safety Systems, Modeling]
-order: 4
+order: 5
 image:
 gallery:
 #  - { src: images/projects/earlier-projects/example.jpg, caption: "Caption here" }
