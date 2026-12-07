@@ -3,6 +3,9 @@ title: "Research Intern"
 badge:
 meta: "Dept. of Electrical Engineering, IIT Madras · 2026.05 – 2026.07"
 link:
+summary:
+  - "Designed & simulated an isolated bidirectional converter for EV DC fast-charging"
+  - "LLC resonant topology reached 96% efficiency in simulation"
 tools: [Bidirectional Converter, LLC Resonant, Flyback, EV Charging, Simulation]
 order: 1
 image:
@@ -11,7 +14,7 @@ youtube:
 ---
 
 - Designed and simulated an **isolated bidirectional converter** for EV DC fast-charging.
-- Studied **flyback** and **LLC resonant** topologies; the LLC reached **96% efficiency** in simulation.
+- Compared **flyback** and **LLC resonant** topologies; the **LLC reached 96% efficiency** in simulation.
 - Explored **solar-integrated EV charging** with converter-based PV-to-charger conversion.
 
 <figure class="figure figure--planned">

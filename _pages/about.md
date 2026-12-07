@@ -10,9 +10,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Final-year **B.Tech Mechatronics** student at **VIT Chennai**, working across **power electronics, embedded systems, and robotics** — focused on power electronics for **EV charging**. I've simulated isolated bidirectional converters, prototyped an **AC EV charger**, and co-developed a **published patent application** for a motorcycle safe-cornering system.
+I build **EV-charging power electronics** end to end — from converter topology and simulation through PCB, firmware, and a working prototype. Recent work: a **published patent** for a motorcycle safe-cornering system, an **LLC converter at 96% efficiency** (research intern, IIT Madras), and a prototype **32 A / 230 V AC EV charger**.
 
-Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor devices, and robotics** — taking hardware from converter topology and simulation through PCB, firmware, and a working prototype.
+Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor devices, and robotics**.
 
 <span class='anchor' id='news'></span>
 

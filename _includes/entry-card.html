@@ -11,6 +11,13 @@
   {% if include.entry.meta %}
   <p class="entry-card__meta">{{ include.entry.meta }}</p>
   {% endif %}
+  {% if include.entry.summary %}
+  <ul class="entry-card__points">
+    {% for point in include.entry.summary %}
+    <li>{{ point }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
   {% if include.entry.tools %}
   <div class="entry-card__tags">
     {% for tool in include.entry.tools %}

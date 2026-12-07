@@ -440,6 +440,17 @@ h1:before, .anchor:before {
     line-height: 1.5;
 }
 
+/* Two crisp summary bullets on the compact card; the modal carries the fuller detail. */
+.entry-card__points {
+    margin: .1em 0 .2em;
+    padding-left: 1.15em;
+    font-size: .9em;
+    color: #3a3f44;
+    line-height: 1.45;
+
+    li { margin-bottom: .2em; }
+}
+
 .entry-card__text {
     font-size: .95em;        // one body size across all entry cards
 

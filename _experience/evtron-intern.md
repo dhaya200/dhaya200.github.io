@@ -3,6 +3,9 @@ title: "Intern"
 badge:
 meta: "EVtron, Chennai · 2025.06 – 2025.07"
 link:
+summary:
+  - "Designed & prototyped a 32 A / 230 V AC charger for electric cars"
+  - "Led electronics, PCB design & prototype development"
 tools: [AC Charger, PCB Design, Prototype, Power Electronics]
 order: 2
 image:
@@ -11,7 +14,8 @@ youtube:
 ---
 
 - Designed and prototyped an **AC charger** (32 A, 230 V) for electric cars.
-- Contributed to **electronics design, PCB design, and prototype development**.
+- Owned **electronics design and PCB design** for the charger.
+- Took the board through to a **working prototype**.
 
 <figure class="figure figure--planned">
   <div class="figure__frame figure__frame--empty">
