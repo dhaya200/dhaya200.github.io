@@ -134,6 +134,12 @@ Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor 
 })();
 </script>
 
+<span class='anchor' id='honors'></span>
+
+## Honors & Activities
+- **Dreadnought Robotics — Meshmerize (IIT Bombay Techfest Zonal, Bengaluru), 2025**: handled the team's electrical/electronics subsystem and designed its PCB for a maze-solving line-following robot.
+- **Exor Robotics (pre-college)**: built a drone on an APM flight controller, completed Arduino projects, and repaired legacy electronics.
+
 <span class='anchor' id='education'></span>
 
 # Education
@@ -149,9 +155,3 @@ Seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor 
 - **Simulation**: MATLAB/Simulink, LabVIEW, Gazebo.
 - **Robotics & vision**: APM/Mission Planner, machine vision, machine learning.
 - **Other**: hydraulic systems, sensor integration.
-
-<span class='anchor' id='honors'></span>
-
-# Honors & Activities
-- **Dreadnought Robotics — Meshmerize (IIT Bombay Techfest Zonal, Bengaluru), 2025**: handled the team's electrical/electronics subsystem and designed its PCB for a maze-solving line-following robot.
-- **Exor Robotics (pre-college)**: built a drone on an APM flight controller, completed Arduino projects, and repaired legacy electronics.

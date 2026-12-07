@@ -119,7 +119,9 @@ h1:before, .anchor:before {
     margin: 1.5em 0;
 }
 
-.project-card {
+// Scoped to beat `.page__content a { text-decoration: underline }`, which would
+// otherwise underline the whole card (title + description) since the card is an <a>.
+.page__content a.project-card {
     display: block;
     text-decoration: none;
     color: inherit;
