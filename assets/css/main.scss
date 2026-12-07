@@ -472,6 +472,24 @@ h1:before, .anchor:before {
     margin: .7em 0 0;
 }
 
+/* A whole entry card is a link that opens its detail modal (JS) or falls back to the
+   href. Beat `.page__content a { text-decoration: underline }` + the inline default so
+   the card reads as a card, and give it the same hover lift as a project card. */
+.page__content a.entry-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease;
+
+    &:hover,
+    &:focus {
+        transform: translateY(-3px);
+        box-shadow: 5px 5px 12px #888;
+        text-decoration: none;
+    }
+}
+
 /*
  *  Sidebar availability status — a quiet "open to work" pill under the bio.
  *  Fills the otherwise-dead sidebar column with the single most useful signal

@@ -1,0 +1,10 @@
+---
+layout: default
+---
+
+{% capture back_anchor %}/#{{ page.collection }}{% endcapture %}
+<p><a href="{{ back_anchor | relative_url }}">← Back</a></p>
+
+<article class="project-detail">
+  {% include entry-detail.html entry=page content=content %}
+</article>

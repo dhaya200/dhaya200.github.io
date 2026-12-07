@@ -1,0 +1,21 @@
+{% comment %}
+  Compact, clickable card for a publication/experience entry. The whole card is a link:
+  JS opens the detail in a modal; with JS off the href falls back to the entry's external
+  link (if any) or its standalone page.
+    include.entry  — the entry document
+    include.prefix — dialog id namespace ("pub" / "exp")
+{% endcomment %}
+{% if include.entry.link %}{% assign href = include.entry.link %}{% else %}{% assign href = include.entry.url | relative_url %}{% endif %}
+<a class="entry-card entry-card--link" href="{{ href }}" data-dialog="{{ include.prefix }}-{{ include.entry.slug }}">
+  <h3 class="entry-card__title">{{ include.entry.title }}{% if include.entry.badge %} <span class="entry-card__badge">{{ include.entry.badge }}</span>{% endif %}</h3>
+  {% if include.entry.meta %}
+  <p class="entry-card__meta">{{ include.entry.meta }}</p>
+  {% endif %}
+  {% if include.entry.tools %}
+  <div class="entry-card__tags">
+    {% for tool in include.entry.tools %}
+    <span class="project-tool">{{ tool }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+</a>

@@ -133,6 +133,12 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+  publications:
+    output: true
+    permalink: /publications/:name/
+  experience:
+    output: true
+    permalink: /experience/:name/
 
 # Defaults
 defaults:
@@ -149,6 +155,20 @@ defaults:
       type: projects
     values:
       layout: project
+      author_profile: false
+  # _publications
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: entry
+      author_profile: false
+  # _experience
+  - scope:
+      path: ""
+      type: experience
+    values:
+      layout: entry
       author_profile: false
 
 
