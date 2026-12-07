@@ -22,4 +22,11 @@ With Dreadnought Robotics, I handled the electrical/electronics subsystem of a m
 - Built the electronics for a maze-solving line follower under competition constraints.
 - Delivered a custom PCB for the sensing and motor-drive path.
 
-{% include figure.html kind="PCB" caption="Sensing and motor-drive board for the line-following robot" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">PCB</span> Sensing and motor-drive board for the line-following robot
+  </figcaption>
+</figure>

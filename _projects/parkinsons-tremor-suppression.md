@@ -24,9 +24,23 @@ Parkinsonian tremor degrades fine motor control and everyday independence. The g
 
 The system integrates the mechanical mount, the sensing front end, the power drive stage, and the control firmware into a single device.
 
-{% include figure.html kind="Schematic" caption="H-bridge voice-coil drive stage" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Schematic</span> H-bridge voice-coil drive stage
+  </figcaption>
+</figure>
 
-{% include figure.html kind="Waveform" caption="IMU-sensed tremor signal against the actuator counter-drive command" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Waveform</span> IMU-sensed tremor signal against the actuator counter-drive command
+  </figcaption>
+</figure>
 
 ## Highlights
 
@@ -34,4 +48,11 @@ The system integrates the mechanical mount, the sensing front end, the power dri
 - Real-time closed loop from IMU sensing to voice-coil actuation.
 - H-bridge drive stage sized to power the voice-coil actuator from embedded control.
 
-{% include figure.html kind="Prototype" caption="Wearable tremor-suppression device — assembled prototype" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Prototype</span> Wearable tremor-suppression device — assembled prototype
+  </figcaption>
+</figure>

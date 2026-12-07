@@ -6,7 +6,17 @@
     include.content  — optional rendered body override (passed by the layout, where
                        the body is the special `content` var rather than page.content)
 {% endcomment %}
-{% assign body = include.content | default: include.project.content %}
+{% comment %}
+  Standalone layout passes `content` already rendered (Liquid + Markdown). The homepage
+  modal passes only the project, whose `.content` is the RAW source when read from another
+  page's loop — so markdownify it there. Figure placeholders are static HTML in the body
+  (no Liquid), so they survive markdownify and render the same in both places.
+{% endcomment %}
+{% if include.content %}
+  {% assign body = include.content %}
+{% else %}
+  {% assign body = include.project.content | markdownify %}
+{% endif %}
 
 <h2 class="project-detail__title">{{ include.project.title }}</h2>
 

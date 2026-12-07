@@ -19,8 +19,29 @@ A collection of earlier builds spanning sensing, safety systems, embedded electr
 - **Driver-drowsiness detection** — a system to detect signs of driver drowsiness.
 - **Gaussian-plume emission model** — a model of industrial emission dispersion using the Gaussian-plume approach.
 
-{% include figure.html kind="Prototype" caption="Low-cost toxic gas detector — sensor board and enclosure" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Prototype</span> Low-cost toxic gas detector — sensor board and enclosure
+  </figcaption>
+</figure>
 
-{% include figure.html kind="Schematic" caption="Bike skid-prevention system — sensing and braking-control layout" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Schematic</span> Bike skid-prevention system — sensing and braking-control layout
+  </figcaption>
+</figure>
 
-{% include figure.html kind="Plot" caption="Gaussian-plume model — predicted downwind concentration contours" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Plot</span> Gaussian-plume model — predicted downwind concentration contours
+  </figcaption>
+</figure>

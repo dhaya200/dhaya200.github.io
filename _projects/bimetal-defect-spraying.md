@@ -22,9 +22,23 @@ Bimetal strips need defect areas treated during production. Identifying those ar
 - A machine-learning defect-detection model runs on an NVIDIA Jetson Xavier, with LabVIEW coordinating the inspection workflow.
 - When a defect is detected, the system triggers a solenoid-controlled spray targeted at the defect area.
 
-{% include figure.html kind="Machine Vision" caption="Inspection frame with ML-detected defect regions highlighted on a bimetal strip" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Machine Vision</span> Inspection frame with ML-detected defect regions highlighted on a bimetal strip
+  </figcaption>
+</figure>
 
-{% include figure.html kind="Block Diagram" caption="Inspection-to-spray pipeline — camera, Jetson inference, LabVIEW, solenoid trigger" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Block Diagram</span> Inspection-to-spray pipeline — camera, Jetson inference, LabVIEW, solenoid trigger
+  </figcaption>
+</figure>
 
 ## Highlights
 
@@ -33,4 +47,11 @@ Bimetal strips need defect areas treated during production. Identifying those ar
 - Closed loop from detection to solenoid-controlled, defect-area spraying.
 - Deployed in an industrial setting at Bimetal Bearings Ltd., Chennai.
 
-{% include figure.html kind="Demo" caption="Line demo — defect detected and the targeted spray firing on the strip" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Demo</span> Line demo — defect detected and the targeted spray firing on the strip
+  </figcaption>
+</figure>

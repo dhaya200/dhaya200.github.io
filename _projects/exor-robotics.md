@@ -18,4 +18,11 @@ A set of pre-college builds at Exor Robotics that first drew me into embedded el
 - Completed a range of Arduino projects.
 - Repaired legacy electronics to get older hardware working again.
 
-{% include figure.html kind="Prototype" caption="APM-based drone build" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Prototype</span> APM-based drone build
+  </figcaption>
+</figure>

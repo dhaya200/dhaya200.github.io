@@ -21,7 +21,14 @@ The manipulator's encoder feedback path was no longer delivering a reliable sign
 - Used STM32-based signal filtering to clean up the encoder feedback.
 - Generated a square-wave signal suitable for the motor driver, restoring the feedback path.
 
-{% include figure.html kind="Waveform" caption="Noisy encoder feedback against the reconstructed square-wave output" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Waveform</span> Noisy encoder feedback against the reconstructed square-wave output
+  </figcaption>
+</figure>
 
 ## Highlights
 
@@ -29,4 +36,11 @@ The manipulator's encoder feedback path was no longer delivering a reliable sign
 - Applied STM32-based signal processing and filtering to recover a usable feedback signal.
 - Regenerated a square-wave drive signal to interface correctly with the motor driver.
 
-{% include figure.html kind="Schematic" caption="STM32 signal-filtering and square-wave regeneration stage" %}
+<figure class="figure figure--planned">
+  <div class="figure__frame figure__frame--empty">
+    <span class="figure__note">visual coming</span>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Schematic</span> STM32 signal-filtering and square-wave regeneration stage
+  </figcaption>
+</figure>
