@@ -1,0 +1,41 @@
+---
+title: "Handheld Flame-Effect Device"
+description: "A two-stage personal build integrating butane fuel delivery, actuation and hot-wire electrical ignition."
+tools: [Fuel Systems, Nichrome Ignition, Fabrication]
+order: 12
+image: images/projects/flamethrower/flamethrower-01-flame.webp
+gallery:
+youtube:
+---
+
+A personal build exploring how to integrate a fuel-delivery path, user actuation and electrical ignition into a compact handheld device that produces a visible flame — developed in two iterations.
+
+## Approach
+
+- **Version 1** — a red-glow proof-of-concept that established the visual direction.
+- **Version 2** — a handheld, gun-shaped form with a manually actuated butane fuel system and an electrically heated nichrome hot-wire igniter.
+
+<figure class="figure figure--photo">
+  <a class="figure__frame" href="/images/projects/flamethrower/flamethrower-01-flame.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/flamethrower/flamethrower-01-flame.webp" alt="Handheld device producing a visible flame outdoors" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Demo</span> Version 2 producing a visible flame outdoors
+  </figcaption>
+</figure>
+
+<figure class="figure figure--photo">
+  <a class="figure__frame" href="/images/projects/flamethrower/flamethrower-02-device.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/flamethrower/flamethrower-02-device.webp" alt="Holding the handheld flame-effect device" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Prototype</span> The handheld gun-shaped build
+  </figcaption>
+</figure>
+
+## Highlights
+
+- Integrated fuel delivery, manual actuation and electrical hot-wire ignition into one handheld device.
+- Iterated from a red-glow concept to a working gun-shaped version.
+
+> A deliberately dangerous device built as a one-off experiment — not a guide, and not intended for operation.

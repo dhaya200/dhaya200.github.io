@@ -61,7 +61,10 @@ $(document).ready(function(){
   $("a").smoothScroll({offset: -20});
 
   // add lightbox class to all image links
-  $("a[href$='.jpg'],a[href$='.jpeg'],a[href$='.JPG'],a[href$='.png'],a[href$='.gif']").addClass("image-popup");
+  // Exclude links inside project/experience/publication modals: those are native
+  // <dialog> top-layer elements, so a magnific lightbox would render *behind* them.
+  // The links carry target="_blank", so they fall through to opening full-size in a new tab.
+  $("a[href$='.jpg'],a[href$='.jpeg'],a[href$='.JPG'],a[href$='.png'],a[href$='.gif']").not(".project-modal a").addClass("image-popup");
 
   // Magnific-Popup options
   $(".image-popup").magnificPopup({

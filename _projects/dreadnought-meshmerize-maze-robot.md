@@ -1,32 +1,32 @@
 ---
 title: "Maze-Solving Line-Following Robot"
-description: "Team electronics subsystem and PCB for a maze-solving line follower — Meshmerize, IIT Bombay Techfest Zonal (Bengaluru), 2025."
-tools: [PCB Design, Electronics, Robotics, Line Following]
+description: "Zero-PCB control board and IR line sensing for a maze-solving line follower — Meshmerize, Techfest IIT Bombay, Oct 2024."
+tools: [Arduino Mega, ESP32, Perfboard, IR Sensors, Line Following]
 order: 4
-image:
+image: images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-01-robots.webp
 gallery:
-#  - { src: images/projects/dreadnought-meshmerize-maze-robot/example.jpg, caption: "Caption here" }
+  - { src: images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-02-team.webp, caption: "The team at Meshmerize, Techfest IIT Bombay" }
+demo: soon
 youtube:
-#  - dQw4w9WgXcQ
 ---
 
-With Dreadnought Robotics, I handled the electrical/electronics subsystem of a maze-solving line-following robot entered in Meshmerize at the IIT Bombay Techfest Zonal (Bengaluru), 2025.
+A team maze-solving line-following robot entered in Meshmerize at Techfest, IIT Bombay (Oct 2024), for the explore-then-replay maze challenge.
 
 ## Role
 
-- Owned the team's electrical/electronics subsystem for the robot.
-- Designed the PCB that carried the sensing and drive electronics.
+- Designed the team's first control board on zero-PCB (perfboard) around an Arduino Mega, then moved to an ESP32 build.
+- Integrated IR line sensors on a 3D-printed chassis for the explore-then-replay maze challenge.
 
 ## Highlights
 
-- Built the electronics for a maze-solving line follower under competition constraints.
-- Delivered a custom PCB for the sensing and motor-drive path.
+- Competed in Meshmerize at Techfest, IIT Bombay (Oct 2024).
+- Perfboard Arduino Mega control board, later moved to an ESP32 build.
 
-<figure class="figure figure--planned">
-  <div class="figure__frame figure__frame--empty">
-    <span class="figure__note">visual coming</span>
-  </div>
+<figure class="figure figure--photo">
+  <a class="figure__frame" href="/images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-01-robots.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-01-robots.webp" alt="Maze-solving line-follower robots built for the competition" loading="lazy">
+  </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">PCB</span> Sensing and motor-drive board for the line-following robot
+    <span class="figure__kind">Prototype</span> Maze-solving line-follower robots built for the competition
   </figcaption>
 </figure>

@@ -2,12 +2,11 @@
 title: "Earlier Projects"
 description: "A collection of earlier builds across sensing, safety, and modeling."
 tools: [Sensors, Embedded, Safety Systems, Modeling]
-order: 5
-image:
+order: 13
+image: images/projects/earlier-projects/earlier-projects-02-gas-poster.webp
 gallery:
-#  - { src: images/projects/earlier-projects/example.jpg, caption: "Caption here" }
+  - { src: images/projects/earlier-projects/earlier-projects-02-gas-poster.webp, caption: "ToxiGuard gas-monitoring project poster" }
 youtube:
-#  - dQw4w9WgXcQ
 ---
 
 A collection of earlier builds spanning sensing, safety systems, embedded electronics, and modeling. Each explored a different problem and together they shaped my interest in mechatronics.
@@ -19,12 +18,12 @@ A collection of earlier builds spanning sensing, safety systems, embedded electr
 - **Driver-drowsiness detection** — a system to detect signs of driver drowsiness.
 - **Gaussian-plume emission model** — a model of industrial emission dispersion using the Gaussian-plume approach.
 
-<figure class="figure figure--planned">
-  <div class="figure__frame figure__frame--empty">
-    <span class="figure__note">visual coming</span>
-  </div>
+<figure class="figure figure--photo">
+  <a class="figure__frame" href="/images/projects/earlier-projects/earlier-projects-01-gas-detector.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/earlier-projects/earlier-projects-01-gas-detector.webp" alt="ToxiGuard low-cost gas detector breadboard prototype" loading="lazy">
+  </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Prototype</span> Low-cost toxic gas detector — sensor board and enclosure
+    <span class="figure__kind">Prototype</span> ToxiGuard low-cost gas detector — breadboard prototype with sensor, display and LED warning
   </figcaption>
 </figure>
 
@@ -37,11 +36,11 @@ A collection of earlier builds spanning sensing, safety systems, embedded electr
   </figcaption>
 </figure>
 
-<figure class="figure figure--planned">
-  <div class="figure__frame figure__frame--empty">
-    <span class="figure__note">visual coming</span>
-  </div>
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/earlier-projects/earlier-projects-03-plume-geometry.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/earlier-projects/earlier-projects-03-plume-geometry.webp" alt="Gaussian-plume geometry diagram" loading="lazy">
+  </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Plot</span> Gaussian-plume model — predicted downwind concentration contours
+    <span class="figure__kind">Diagram</span> Gaussian-plume geometry — effective stack height, plume centre-line and downwind dispersion
   </figcaption>
 </figure>

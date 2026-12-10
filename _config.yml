@@ -76,6 +76,7 @@ include:
   - files
 exclude:
   - VISUALS-TODO.md
+  - SLIDES-TODO.md
   - docs
   - google_scholar_crawler
   - "*.sublime-project"

@@ -1,57 +1,55 @@
 ---
-title: "Defect-Area Spraying for Bimetal Strips"
-description: "Machine-vision defect detection that triggers targeted spraying on the production line."
-tools: [Machine Vision, ML, NVIDIA Jetson Xavier, LabVIEW, Solenoid Control]
+title: "Camera-Based Defect-Marking Line Restoration"
+description: "Restored a non-working camera-based defect-marking system on a bimetal-sheet production line in Chennai."
+tools: [NVIDIA Jetson Xavier, LabVIEW, Arduino UNO R4, Relays, Solenoid Valves]
 order: 2
-image:
+image: images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-station.webp
 gallery:
-#  - { src: images/projects/bimetal-defect-spraying/example.jpg, caption: "Caption here" }
+  - { src: images/projects/bimetal-defect-spraying/bimetal-defect-spraying-04-line.webp, caption: "The bimetal-sheet production line, Chennai" }
+demo: soon
 youtube:
-#  - dQw4w9WgXcQ
 ---
 
-An industrial project carried out at Bimetal Bearings Ltd., Chennai. The system inspects bimetal strips with a camera, detects defects using machine learning, and sprays only the affected areas — moving quality control from manual inspection toward an automated, on-line process.
+An industrial team project at a bimetal manufacturer in Chennai: restoring a non-working camera-based defect-marking system on a bimetal-sheet production line, in about 1–2 weeks. The system inspects the sheet with a camera and fires a spray valve to mark each detected defect.
 
 ## Problem
 
-Bimetal strips need defect areas treated during production. Identifying those areas reliably and spraying only where needed requires inspection and actuation that keep pace with the line.
+The line's camera-based defect-marking system had stopped working, and its MOSFET drive path to the spray valves was unreliable.
 
 ## Approach
 
-- A camera captures the strip surface for inspection.
-- A machine-learning defect-detection model runs on an NVIDIA Jetson Xavier, with LabVIEW coordinating the inspection workflow.
-- When a defect is detected, the system triggers a solenoid-controlled spray targeted at the defect area.
+- Rebuilt the output stage with relays switching 4 solenoid spray valves, replacing the unreliable MOSFET drive path.
+- Linked Jetson Xavier → LabVIEW → Arduino UNO R4 so each detected defect fires its spray valve.
 
-<figure class="figure figure--planned">
-  <div class="figure__frame figure__frame--empty">
-    <span class="figure__note">visual coming</span>
-  </div>
+<figure class="figure figure--photo">
+  <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-station.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-station.webp" alt="Inspection-and-spray station on the production line" loading="lazy">
+  </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Machine Vision</span> Inspection frame with ML-detected defect regions highlighted on a bimetal strip
+    <span class="figure__kind">Prototype</span> Inspection-and-spray station restored on the production line
   </figcaption>
 </figure>
 
-<figure class="figure figure--planned">
-  <div class="figure__frame figure__frame--empty">
-    <span class="figure__note">visual coming</span>
-  </div>
+<figure class="figure figure--photo">
+  <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" alt="Arduino driving relays wired to the spray-valve contactors" loading="lazy">
+  </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Block Diagram</span> Inspection-to-spray pipeline — camera, Jetson inference, LabVIEW, solenoid trigger
+    <span class="figure__kind">Control</span> Rebuilt control stage — Arduino UNO driving relays to the four solenoid spray valves
   </figcaption>
 </figure>
 
 ## Highlights
 
-- Camera-based inspection paired with an ML defect-detection model.
-- Edge inference on NVIDIA Jetson Xavier integrated with LabVIEW.
-- Closed loop from detection to solenoid-controlled, defect-area spraying.
-- Deployed in an industrial setting at Bimetal Bearings Ltd., Chennai.
+- Restored a non-working camera-based defect-marking system on a bimetal-sheet production line in about 1–2 weeks.
+- Relay output stage switching 4 solenoid spray valves in place of the unreliable MOSFET drive path.
+- Jetson Xavier → LabVIEW → Arduino UNO R4 link so each detected defect fires its spray valve.
 
-<figure class="figure figure--planned">
-  <div class="figure__frame figure__frame--empty">
-    <span class="figure__note">visual coming</span>
-  </div>
+<figure class="figure figure--photo">
+  <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-03-relay.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-03-relay.webp" alt="Solid-state relay driving a spray solenoid valve" loading="lazy">
+  </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Demo</span> Line demo — defect detected and the targeted spray firing on the strip
+    <span class="figure__kind">Hardware</span> Solid-state relay output stage switching a spray solenoid valve
   </figcaption>
 </figure>

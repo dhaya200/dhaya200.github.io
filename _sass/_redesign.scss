@@ -1,0 +1,196 @@
+/* ==========================================================================
+   REDESIGN LAYER — approved teal re-skin, @imported LAST in assets/css/main.scss
+   so its tokens + overrides win the cascade. Single concern: map the palette
+   tokens from _variables.scss to CSS custom properties (one light :root — the
+   theme is light-only by decision, so no dark CSS is emitted), then apply the
+   re-skin's own new components. All literal color values live in
+   _variables.scss; this file only references those SCSS vars. No raw hex below.
+   ========================================================================== */
+
+:root {
+  --bg:            #{$skin-bg};
+  --surface:       #{$skin-surface};
+  --surface-2:     #{$skin-surface-2};
+  --ink:           #{$skin-ink};
+  --ink-soft:      #{$skin-ink-soft};
+  --ink-faint:     #{$skin-ink-faint};
+  --line:          #{$skin-line};
+  --line-soft:     #{$skin-line-soft};
+
+  --accent:        #{$accent};
+  --accent-ink:    #{$accent-ink};
+  --accent-bg:     #{$accent-bg};
+  --accent-border: #{$accent-border};
+  --accent-ring:   #{$accent-ring};
+  --cv-ink:        #{$cv-ink};
+
+  --chip-bg:       #{$chip-bg};
+  --chip-ink:      #{$chip-ink};
+
+  --card-shadow:   0 1px 2px rgba(0, 0, 0, 0.05), 0 8px 24px rgba(0, 0, 0, 0.04);
+  --card-shadow-h: 0 2px 6px rgba(0, 0, 0, 0.08), 0 14px 32px rgba(0, 0, 0, 0.08);
+
+  /* Clean system-sans type from the mockup — replaces the template's
+     Trebuchet MS body + Georgia serif headings. */
+  --font:      ui-sans-serif, -apple-system, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  --font-head: ui-sans-serif, -apple-system, "Segoe UI Semibold", "Segoe UI", Inter, sans-serif;
+}
+
+/* Calm paper background + ink + system-sans body, applied site-wide
+   (intentionally also re-fonts the masthead, nav and footer for consistency). */
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+}
+.page__content a {
+  color: var(--accent-ink);
+}
+
+/* ==========================================================================
+   TYPOGRAPHY + SPACING — port the mockup's type scale and rhythm. Colours are
+   untouched (teal/chip system stays as-is); this block only governs fonts,
+   sizes, measure and whitespace.
+   ========================================================================== */
+
+/* Heading faces: override the theme's Georgia serif with the sans head stack. */
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.page__content h4,
+.entry-card__title,
+.author__name {
+  font-family: var(--font-head);
+}
+
+/* Comfortable reading body size + leading on the main column. */
+.page__content {
+  font-size: 1.05rem;
+  line-height: 1.62;
+}
+
+/* No per-paragraph reading cap: About/News prose and card text all span the
+   same main-column width as the Publications/Experience cards. */
+
+/* Big hero headline — the signature mockup element. Scoped as `> p.hero-lead`
+   so it cleanly beats the subtle-lead rule below. */
+.page__content > p.hero-lead {
+  font-family: var(--font-head);
+  font-size: clamp(1.9rem, 4.5vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: .2rem 0 1.25rem;
+}
+.hero-lead .hl {
+  color: var(--accent);   /* bright teal highlight on the light paper bg */
+}
+
+/* Subtle lead on the first intro paragraph — stays bold (markup untouched).
+   Excludes the hero <p> so the hero renders at display size, not 1.12rem. */
+.page__content > p:first-of-type:not(.hero-lead) {
+  font-size: 1.12rem;
+  color: var(--ink);
+}
+
+/* Section titles: larger, tighter, with generous top separation for rhythm. */
+.page__content h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-top: 2.6rem;
+  margin-bottom: 1.1rem;
+}
+
+/* Card titles keep their size but get the same tightened tracking. */
+.entry-card__title {
+  letter-spacing: -0.01em;
+}
+
+/* Roomier cards to match the mockup's airy surfaces. */
+.entry-card {
+  padding: 1.4rem 1.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar identity block — mockup visual language within the existing column.
+   -------------------------------------------------------------------------- */
+
+/* Availability status rendered as a teal pill (markup emits the dot). */
+.author__status {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  margin: .5em 0 0;
+  padding: .3em .8em;
+  font-size: .78em;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--accent-ink);
+  background-color: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+}
+
+.author__status-dot {
+  display: inline-block;
+  width: .5em;
+  height: .5em;
+  border-radius: 50%;
+  background-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+  flex-shrink: 0;
+}
+
+/* Full-width teal CV button (the one social link given a class hook). */
+.author__cv-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5em;
+  width: 100%;
+  padding: .6em .9em;
+  font-weight: 600;
+  color: var(--cv-ink) !important;   // beats the generic .author__urls a color
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  text-decoration: none;
+  margin: 1em 0 .6em;   /* a little breathing room below, above the contact rows */
+
+  &:hover,
+  &:focus {
+    color: var(--cv-ink) !important;
+    background-color: var(--accent-ink);
+    border-color: var(--accent-ink);
+    text-decoration: none;
+  }
+}
+
+/* Cleaner labeled link rows in the sidebar list. */
+.author__urls {
+  li { margin-bottom: .15em; }   /* modest row rhythm so links aren't cramped */
+
+  a:not(.author__cv-btn) {
+    display: block;
+    padding: .3em .4em;
+    border-radius: 8px;
+    color: var(--ink-soft);
+    transition: background-color .15s ease, color .15s ease;
+
+    &:hover {
+      color: var(--accent-ink);
+      text-decoration: none;
+    }
+  }
+
+  .fas,
+  .fab,
+  .far,
+  .fal,
+  .ai {
+    color: var(--ink-faint);
+  }
+}

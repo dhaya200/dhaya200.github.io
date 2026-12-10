@@ -1,30 +1,31 @@
 ---
-title: "A System to Safely Corner a Motorcycle on Road Curves"
-badge: "Patent · Published 2026"
-meta: "Dhayaanandan Saravanane, Annamalai K, Sugumaran V · Indian Patent Application No. 202541123666 A · filed Dec 8, 2025 · published Jan 2, 2026 (awaiting examination) · Applicant: VIT Chennai"
+title: "A System To Safe Corner A Motorcycle On Road Curves"
+badge: "Patent application · Published 2026"
+meta: "Dhayaanandan Saravanane, Annamalai K, Sugumaran V · Indian Patent Application No. 202541123666 A · filed Dec 8, 2025 · published Jan 2, 2026 · awaiting examination · Applicant: VIT Chennai"
 link: "https://www.quickcompany.in/patents/202541123666-351c"
 summary:
-  - "Fuses wheel-speed, IMU, GPS & road-curvature to estimate a safe cornering speed"
-  - "Initiates preventive throttle/brake before a curve — published Indian patent"
+  - "Fuses wheel-speed, IMU, GPS location & map road-curvature data to set a safe cornering speed"
+  - "First-named of 3 inventors — published Indian patent application, awaiting examination"
 tools: [Sensor Fusion, IMU, GPS, Vehicle Safety, Patent]
 order: 1
 image:
 gallery:
 #  - { src: images/publications/motorcycle-safe-cornering/example.jpg, caption: "Caption here" }
+demo: soon
 youtube:
 #  - dQw4w9WgXcQ
 ---
 
-- Estimates a safe cornering speed by fusing **wheel-speed, IMU, GPS, and road-curvature** data.
-- **Initiates preventive throttle/brake control** before the rider enters a curve.
-- Co-developed with Annamalai K and Sugumaran V; applicant VIT Chennai.
+- Co-invented as **first-named of 3 inventors** with Prof. Annamalai K and Prof. Sugumaran V; applicant VIT Chennai.
+- Proposes fusing **wheel-speed, IMU, GPS location and Google Maps road-curvature** data to set a safe cornering speed.
+- Specifies **automatic throttle reduction and braking** before curve entry, with rider override.
 - [**Patent record →**](https://www.quickcompany.in/patents/202541123666-351c)
 
-<figure class="figure figure--planned">
-  <div class="figure__frame figure__frame--empty">
-    <span class="figure__note">visual coming</span>
-  </div>
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/motorcycle-safe-cornering/motorcycle-safe-cornering-01-filing.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/motorcycle-safe-cornering/motorcycle-safe-cornering-01-filing.webp" alt="Form-1 inventor declaration for the filed patent" loading="lazy">
+  </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Diagram</span> Motorcycle safe-cornering system — sensing and control overview
+    <span class="figure__kind">Patent</span> Form-1 inventor declaration for the filed patent (applicant: VIT Chennai)
   </figcaption>
 </figure>

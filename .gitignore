@@ -8,3 +8,9 @@ Gemfile.lock.bak
 CLAUDE.md
 build.log
 scripts/dev.ps1
+
+# Private working notes / mockups — never publish
+REDESIGN-HANDOFF.md
+SLIDES-TODO.md
+redesign-preview*.html
+.claude/

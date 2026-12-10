@@ -10,15 +10,17 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I build **EV-charging power electronics** end to end — from converter topology and simulation through PCB, firmware, and a working prototype. Recent work: a **published patent** for a motorcycle safe-cornering system, an **LLC converter at 96% efficiency** (research intern, IIT Madras), and a prototype **32 A / 230 V AC EV charger**.
+<p class="hero-lead">I work on <span class="hl">power electronics for EV charging</span> — converter simulation, plus the drive electronics, sensing and firmware that make hardware run.</p>
+
+**IIT Madras Summer Fellow '26** (Dept. of Electrical Engineering), first-named inventor on a published Indian patent application, and IFP 2026 presenter.
 
 Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor devices, and robotics**.
 
 <span class='anchor' id='news'></span>
 
 # News
-- *2026.05*: &nbsp;Started a research internship at **IIT Madras**, Dept. of Electrical Engineering, on EV DC fast-charging and power conversion.
-- *2026.01*: &nbsp;🎉 Patent application **"A System to Safely Corner a Motorcycle on Road Curves"** (No. 202541123666 A) was **published** by the Indian Patent Office.
+- *2026.07*: &nbsp;Completed the **IIT Madras Summer Fellowship Programme 2026**, Dept. of Electrical Engineering, on DC-DC converters for EV charging stations.
+- *2026.01*: &nbsp;🎉 Patent application **"A System To Safe Corner A Motorcycle On Road Curves"** (No. 202541123666 A) was **published** by the Indian Patent Office.
 - *2026.01*: &nbsp;Presented **"Adaptive Hydraulic Suspension for Uneven Terrain"** at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad.
 
 <span class='anchor' id='publications'></span>
@@ -108,6 +110,65 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD
       if (e.target === dlg) dlg.close();
     });
   });
+
+  // Image lightbox: clicking a figure/gallery image inside a drawer enlarges it in
+  // place (stacked dialog above the drawer) instead of opening a new tab. The
+  // links keep target="_blank" as the no-JS fallback. Esc closes only the lightbox.
+  var lb = document.createElement('dialog');
+  if (typeof lb.showModal !== 'function') return;
+  lb.className = 'img-lightbox';
+  lb.setAttribute('aria-label', 'Enlarged image');
+  lb.innerHTML =
+    '<button type="button" class="img-lightbox__close" aria-label="Close">&times;</button>' +
+    '<button type="button" class="img-lightbox__nav img-lightbox__nav--prev" aria-label="Previous image">&lsaquo;</button>' +
+    '<figure class="img-lightbox__fig"><img class="img-lightbox__img" alt="">' +
+    '<figcaption class="img-lightbox__caption"></figcaption></figure>' +
+    '<button type="button" class="img-lightbox__nav img-lightbox__nav--next" aria-label="Next image">&rsaquo;</button>';
+  document.body.appendChild(lb);
+  var lbImg = lb.querySelector('.img-lightbox__img');
+  var lbCap = lb.querySelector('.img-lightbox__caption');
+  var navs = lb.querySelectorAll('.img-lightbox__nav');
+  var set = [], idx = 0;
+
+  function captionOf(a) {
+    var c = a.querySelector('.project-gallery__caption') ||
+            (a.closest('figure') && a.closest('figure').querySelector('figcaption'));
+    if (!c) return '';
+    c = c.cloneNode(true);
+    var kind = c.querySelector('.figure__kind'); // drop the "Plot"/"Schematic" pill text
+    if (kind) kind.remove();
+    return c.textContent.replace(/\s+/g, ' ').trim();
+  }
+  function show(i) {
+    idx = (i + set.length) % set.length;
+    var a = set[idx], img = a.querySelector('img');
+    lbImg.src = a.getAttribute('href');
+    lbImg.alt = img ? img.alt : '';
+    lbCap.textContent = captionOf(a);
+    navs.forEach(function (n) { n.hidden = set.length < 2; });
+  }
+
+  document.querySelectorAll('dialog.project-modal').forEach(function (dlg) {
+    var links = Array.prototype.slice.call(
+      dlg.querySelectorAll('a.figure__frame, a.project-gallery__item'));
+    links.forEach(function (a, i) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        set = links;
+        show(i);
+        lb.showModal();
+      });
+    });
+  });
+
+  navs[0].addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+  navs[1].addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+  lb.addEventListener('click', function () { lb.close(); }); // any other click closes
+  lb.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+  lb.addEventListener('close', function () { lbImg.removeAttribute('src'); });
 })();
 </script>
 
@@ -120,9 +181,9 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD
 <span class='anchor' id='skills'></span>
 
 # Skills
-- **Embedded**: STM32 (STM32CubeIDE), Arduino, VS Code.
-- **Power electronics**: bidirectional, flyback, and LLC converters; EV charging.
-- **PCB design**: Altium Designer, KiCad, EasyEDA.
-- **Simulation**: MATLAB/Simulink, LabVIEW, Gazebo.
-- **Robotics & vision**: APM/Mission Planner, machine vision, machine learning.
-- **Other**: hydraulic systems, sensor integration.
+- **Power electronics**: H-bridge and bootstrap gate-drive design; DC-DC converter simulation (EV charging).
+- **Simulation**: MATLAB/Simulink.
+- **PCB design**: KiCad, in-house PCB milling; Altium Designer, EasyEDA.
+- **Embedded**: STM32 (STM32F103), ESP32 / ESP32-C3, Arduino; NVIDIA Jetson Xavier, LabVIEW.
+- **CAD / fabrication**: SolidWorks, 3D printing.
+- **Instruments**: oscilloscope, LCR meter.

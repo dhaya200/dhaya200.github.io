@@ -32,6 +32,27 @@
   {{ body }}
 </div>
 
+{% comment %}
+  Pending media, from front matter (the next agent fills these in):
+    slides: soon            → "Presentation slides — coming soon" pill
+    slides: files/slides/x.pdf → "View presentation slides" link
+    demo: soon              → "Demo video — coming soon" pill (hidden once `youtube:` is set)
+{% endcomment %}
+{% assign demo_soon = false %}
+{% if include.project.demo == "soon" and include.project.youtube == nil %}{% assign demo_soon = true %}{% endif %}
+{% if include.project.slides or demo_soon %}
+<p class="project-slides">
+  {% if include.project.slides == "soon" %}
+  <span class="project-slides__soon">Presentation slides — coming soon</span>
+  {% elsif include.project.slides %}
+  <a class="project-slides__link" href="{{ include.project.slides | relative_url }}" target="_blank" rel="noopener">View presentation slides</a>
+  {% endif %}
+  {% if demo_soon %}
+  <span class="project-slides__soon">Demo video — coming soon</span>
+  {% endif %}
+</p>
+{% endif %}
+
 {% if include.project.gallery %}
 <div class="project-gallery">
   {% for item in include.project.gallery %}

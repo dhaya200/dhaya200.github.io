@@ -93,6 +93,38 @@ $youtube-color              : #bb0000;
 $xing-color                 : #006567;
 
 
+/* ---------------------------------------------------------------------------
+   REDESIGN PALETTE — single source of truth for the approved re-skin.
+   One serious teal accent + muted gray chips over calm neutral surfaces.
+   Light-only by decision (Minimal Mistakes is a light theme). These SCSS vars
+   hold every literal hex/rgba; _redesign.scss maps them to CSS custom
+   properties in one :root block so the whole page re-skins from here.
+   Component rules reference the vars — never raw hex.
+   --------------------------------------------------------------------------- */
+
+/* Accent (teal) */
+$accent                     : #0f766e;              // deep teal — used sparingly
+$accent-ink                 : #0b5a53;              // darker teal: text/links/hover
+$accent-bg                  : rgba(15, 118, 110, 0.07);  // #0f766e12 tinted accent fill
+$accent-border              : rgba(15, 118, 110, 0.28);  // pill/badge border
+$accent-ring                : rgba(15, 118, 110, 0.20);  // status-dot halo
+$cv-ink                     : #ffffff;              // text on a solid-accent button
+
+/* Muted gray chips */
+$chip-bg                    : #f1f3f5;
+$chip-ink                   : #5a616b;
+
+/* Neutral surfaces + ink */
+$skin-bg                    : #fbfbfa;
+$skin-surface               : #ffffff;
+$skin-surface-2             : #f4f5f7;
+$skin-ink                   : #1b1d21;
+$skin-ink-soft              : #4a4f58;
+$skin-ink-faint             : #767c86;
+$skin-line                  : #e6e8ec;
+$skin-line-soft             : #eef0f3;
+
+
 /* links */
 $link-color                 : $info-color;
 $link-color-hover           : mix(#000, $link-color, 25%);
