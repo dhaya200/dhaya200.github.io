@@ -18,7 +18,7 @@ youtube:
 
 - Co-invented as **first-named of 3 inventors** with Prof. Annamalai K and Prof. Sugumaran V; applicant VIT Chennai.
 - Proposes fusing **wheel-speed, IMU, GPS location and Google Maps road-curvature** data to set a safe cornering speed.
-- Specifies **automatic throttle reduction and braking** before curve entry, with rider override.
+- The disclosure proposes **automatic throttle reduction and progressive braking** before curve entry, with dashboard/HUD alerts and manual override; its worked example slows a rider from 80 to 60 km/h for a 50 m-radius curve.
 - [**Patent record →**](https://www.quickcompany.in/patents/202541123666-351c)
 
 <figure class="figure">

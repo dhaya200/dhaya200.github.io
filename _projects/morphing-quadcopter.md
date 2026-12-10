@@ -1,18 +1,19 @@
 ---
 title: "Morphing Quadcopter"
-description: "A 600 mm servo-morphing quadcopter whose arms fold to narrow its width 36% — design and simulation only, not flight-tested."
-tools: [SolidWorks, Arduino Mega, MPU6050, BLDC, Servos, Control]
+description: "A 600 mm servo-morphing quadcopter, recreated in SolidWorks and 3D-printed, with an ESP32 + GPS + IMU flight board. Simulation only, not flight-tested."
+tools: [SolidWorks, 3D Printing, ESP32, GPS, IMU, Servos, Buck Converters]
 order: 8
 image: images/projects/morphing-quadcopter/morphing-quadcopter-01-render.webp
 gallery:
   - { src: images/projects/morphing-quadcopter/morphing-quadcopter-05-top.webp, caption: "Top view in the wide O formation with propeller discs" }
   - { src: images/projects/morphing-quadcopter/morphing-quadcopter-03-arm.webp, caption: "Arm detail — C-bracket root coupled directly to the servo horn" }
+  - { src: images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board.webp, caption: "Flight-controller board: ESP32 with GPS and IMU, and buck converters for the servo rails" }
   - { src: images/projects/morphing-quadcopter/morphing-quadcopter-04-board.webp, caption: "Custom flight-controller and power board" }
   - { src: images/projects/morphing-quadcopter/morphing-quadcopter-06-compact.webp, caption: "Built frame — servo-driven arm joints around the flight board" }
 youtube:
 ---
 
-A "Team Alpha" design project: a servo-morphing quadcopter whose four arms rotate in the horizontal plane to switch between a wide O/X formation and a narrow H formation from two transmitter switches. Design and simulation only — it has not been flight-tested.
+A "Team Alpha" design project: a servo-morphing quadcopter whose four arms rotate in the horizontal plane to switch between a wide O/X formation and a narrow H formation from two transmitter switches. I recreated the existing design in SolidWorks, printed it, and built the flight-controller board. Flight behaviour has been tested in simulation only; it has not flown.
 
 ## Problem
 
@@ -22,7 +23,7 @@ A fixed-geometry quadcopter trades stability against size — a wide frame is st
 
 - Direct-drive mechanism: each arm bolts straight to its MG996R servo horn via a C-bracket root — chosen over spur-gear, helical-gear and telescopic concepts through a weighted decision matrix.
 - SolidWorks assembly with a 26 mm vertical stagger between alternate arms so the propeller discs can overlap in the full H fold.
-- Architected a 250 Hz attitude PID and a 50 Hz morph supervisor on an Arduino Mega + MPU6050, with ESP32 telemetry.
+- Built the flight-controller board on perfboard: an ESP32 with GPS and an MPU IMU, with the three servos each powered from a separate 7.4 V buck converter.
 - Python time-domain yaw simulation and a SolidWorks structural study backed the design before the build.
 
 <figure class="figure">
@@ -46,6 +47,5 @@ A fixed-geometry quadcopter trades stability against size — a wide frame is st
 ## Highlights
 
 - Servo-folded arms narrow the width from 678 mm (O) to 432 mm (H) — −36% (calc).
-- Simulated a 1.0 s morph ramp holding yaw disturbance to 0.04° (vs 1.6°) (sim).
 - Built for ₹11,400.
-- Not flight-tested — design and simulation only.
+- Not flight-tested: simulation only.

@@ -14,7 +14,7 @@ redirect_from:
 
 **IIT Madras Summer Fellow '26** (Dept. of Electrical Engineering), first-named inventor on a published Indian patent application, and IFP 2026 presenter.
 
-Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD** opportunities in **power electronics, semiconductor devices, and robotics**.
+Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD** opportunities in **power electronics and robotics**.
 
 <span class='anchor' id='news'></span>
 
@@ -181,9 +181,9 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD
 <span class='anchor' id='skills'></span>
 
 # Skills
-- **Power electronics**: H-bridge and bootstrap gate-drive design; DC-DC converter simulation (EV charging).
-- **Simulation**: MATLAB/Simulink.
-- **PCB design**: KiCad, in-house PCB milling; Altium Designer, EasyEDA.
+- **Power electronics**: H-bridge design; LLC and flyback converter simulation; DC-DC converters for EV charging.
+- **Simulation / code**: MATLAB/Simulink, Python.
+- **PCB design**: Altium Designer, EasyEDA, KiCad; in-house PCB milling and hand soldering.
 - **Embedded**: STM32 (STM32F103), ESP32 / ESP32-C3, Arduino; NVIDIA Jetson Xavier, LabVIEW.
 - **CAD / fabrication**: SolidWorks, 3D printing.
 - **Instruments**: oscilloscope, LCR meter.

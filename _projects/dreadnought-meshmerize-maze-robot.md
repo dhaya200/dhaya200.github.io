@@ -1,16 +1,16 @@
 ---
 title: "Maze-Solving Line-Following Robot"
-description: "Zero-PCB control board and IR line sensing for a maze-solving line follower — Meshmerize, Techfest IIT Bombay, Oct 2024."
+description: "Team Dreadnought Robotics: zero-PCB control board and IR line sensing for a maze-solving line follower at Meshmerize (Techfest IIT Bombay, Bengaluru zonal), Oct 2024."
 tools: [Arduino Mega, ESP32, Perfboard, IR Sensors, Line Following]
 order: 4
 image: images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-01-robots.webp
 gallery:
-  - { src: images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-02-team.webp, caption: "The team at Meshmerize, Techfest IIT Bombay" }
+  - { src: images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-02-team.webp, caption: "Team Dreadnought Robotics at Meshmerize, Techfest IIT Bombay (Bengaluru zonal)" }
 demo: soon
 youtube:
 ---
 
-A team maze-solving line-following robot entered in Meshmerize at Techfest, IIT Bombay (Oct 2024), for the explore-then-replay maze challenge.
+Team Dreadnought Robotics' maze-solving line-following robot, entered in the Meshmerize Bengaluru zonal of Techfest, IIT Bombay (Oct 2024), for the explore-then-replay maze challenge.
 
 ## Role
 
@@ -19,7 +19,7 @@ A team maze-solving line-following robot entered in Meshmerize at Techfest, IIT 
 
 ## Highlights
 
-- Competed in Meshmerize at Techfest, IIT Bombay (Oct 2024).
+- Competed among 30+ teams at the Meshmerize Bengaluru zonal (Oct 2024); the robot shut down during a round and the team was not selected for the next stage.
 - Perfboard Arduino Mega control board, later moved to an ESP32 build.
 
 <figure class="figure figure--photo">

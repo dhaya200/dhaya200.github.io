@@ -18,9 +18,9 @@ youtube:
 slides: soon
 ---
 
-- Presented the paper at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad, as one of 4 VIT student co-authors.
+- Presented the paper at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad, as second of 4 VIT student authors.
 - Co-developed an **adaptive asymmetric fuzzy-PID controller** for a hydraulic quarter-car active suspension.
-- Simulated the closed loop in **MATLAB/Simulink** against a fixed-gain PID under a bump road input.
+- Built the **MATLAB/Simulink** comparison of fuzzy-PID against a fixed-gain PID under a bump road input.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-05-simulink.webp" target="_blank" rel="noopener">

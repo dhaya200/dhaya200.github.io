@@ -21,9 +21,9 @@ The inauguration needed an event-ready rover that an operator could drive and tr
 
 ## Approach
 
-- An Arduino Mega coordinates everything, with two motor drivers running the left and right drive sides.
+- I designed the full control PCB around an Arduino Mega: two motor drivers for the left and right drive sides, a stepper driver for the flower, plus servo, humidifier and RGB-LED outputs.
 - A stepper motor and driver actuate the flower-opening mechanism; a servo swings the logo from 0° to 90°.
-- A FlySky 10-channel transmitter/receiver gives the operator control; a custom PCB organises the control electronics.
+- A FlySky 10-channel transmitter/receiver gives the operator control.
 - RGB lighting and a humidifier add presentation effects, while a thermal sensor watches battery temperature.
 
 <figure class="figure figure--photo">

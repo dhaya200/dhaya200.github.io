@@ -23,7 +23,7 @@ Two of the robot's encoder channels had failed, along with a gate driver and a g
 ## Approach
 
 - Measured the substitute encoder signal at 469 mVpp / 38.16 kHz (50.43% duty) on a handheld oscilloscope.
-- Built a 74HC14 Schmitt → STM32F103 → 74AHCT125 chain that delivers clean 5 V logic to the motor gate driver.
+- Replaced a failed encoder and conditioned its mismatched signal: an op-amp gain stage to lift the low-amplitude waveform and cut noise, a 74HC14 Schmitt trigger, then an STM32F103 driving 5 V logic (via a 74AHCT125) to the gate driver.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-02-waveform.webp" target="_blank" rel="noopener">
@@ -36,7 +36,7 @@ Two of the robot's encoder channels had failed, along with a gate driver and a g
 
 ## Highlights
 
-- Recommissioned a legacy six-axis ABB Aristo robot: 2 failed encoder channels, a gate driver and a gear.
+- Recommissioned a legacy six-axis ABB Aristo robot (2 failed encoder channels, a gate driver and a gear); all six axes ran again, the repaired axis less smoothly than the original.
 - Schmitt-trigger cleanup on the 74HC14, an STM32F103 in between, and a 74AHCT125 buffer driving 5 V logic into the gate driver.
 
 <figure class="figure">

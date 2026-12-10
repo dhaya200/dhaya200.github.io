@@ -4,7 +4,7 @@ badge:
 meta: "Protection & MRT Lab, NLC India Limited, Neyveli · 2024.06"
 link:
 summary:
-  - "Restored a non-working protection relay module during power-system protection training"
+  - "Repaired a non-working Siemens SIPROTEC protection relay by replacing two failed MOSFETs"
   - "Observed secondary-injection relay testing on a Megger MRCT test set"
 tools: [Power-System Protection, Relays, Troubleshooting]
 order: 3
@@ -20,7 +20,7 @@ gallery:
 youtube:
 ---
 
-- Restored a **non-working protection relay module** during power-system protection training.
+- Repaired a **non-working Siemens SIPROTEC protection relay** by replacing two failed MOSFETs with parts from a scrap board; bench-checked, not field-tested.
 - Observed **secondary-injection relay testing** on a Megger MRCT relay/CT test set.
 - Trained alongside field engineers under Chief Manager P. Murugan in the protection and MRT lab.
 

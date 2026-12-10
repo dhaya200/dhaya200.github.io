@@ -4,16 +4,16 @@ badge:
 meta: "EVTron, Chennai · 2025.06 – 2025.07"
 link:
 summary:
-  - "Designed and prototyped a 7.4 kW AC charger for electric cars"
+  - "Designed and delivered a circuit board for a 7.4 kW-rated AC EV charger"
   - "Contributed to electronics design, PCB design and prototype development for EV charging"
-tools: [AC Charger, PCB Design, Prototype, EV Charging]
+tools: [AC Charger, PCB Design, EV Charging]
 order: 2
 image:
 gallery:
 youtube:
 ---
 
-- Designed and prototyped a **7.4 kW AC charger** for electric cars.
+- Designed and delivered a **circuit board for a 7.4 kW-rated AC EV charger**.
 - Contributed to **electronics design, PCB design and prototype development** for EV charging.
 
 <figure class="figure figure--planned">

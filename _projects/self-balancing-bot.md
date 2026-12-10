@@ -1,7 +1,7 @@
 ---
 title: "Self-Balancing Robot"
 description: "A two-wheeled self-balancing robot on an Arduino Uno that stays upright and drives on its wheels."
-tools: [Arduino Uno, Robotics, Balance Control]
+tools: [Arduino Uno, MPU6050, L298N, Balance Control]
 order: 11
 image: images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp
 gallery:
@@ -26,4 +26,4 @@ Left alone, a two-wheeled body falls over. Keeping it balanced means sensing the
 
 ## Highlights
 
-- Built a two-wheeled self-balancing robot on an Arduino Uno that stays upright and drives on its wheels.
+- Built a two-wheeled self-balancing robot on an Arduino Uno with an MPU6050 IMU and an L298N motor driver; it stays upright and drives on its wheels.
