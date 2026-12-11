@@ -16,9 +16,9 @@ A team project for the Agricultural Automation course (Oct 2025): a handheld met
 
 ## My part
 
-- Designed, soldered and checked the ESP32 sensor board, milled in the VIT lab.
-- The build pairs the ESP32 with a TSL2561 light sensor and an OLED readout on the milled board.
-- The enclosure was designed by teammates.
+- Designed and milled a single-sided ESP32-WROOM-32E sensor board on an EP-42AUTO PCB prototyping machine.
+- Hand-soldered and brought up the board: ESP32 module, I²C light-sensor breakout, OLED display and regulator.
+- Built the controller board for a team meter estimating leaf chlorophyll from red, blue and 940 nm NIR transmittance.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/chloro-gauge/chloro-gauge-12-milled-pcb.webp" target="_blank" rel="noopener">
