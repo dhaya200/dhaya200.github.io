@@ -4,15 +4,19 @@ badge:
 meta: "EVTron, Chennai · 2025.06 – 2025.07"
 link:
 summary:
-  - "Designed and delivered a circuit board for a 7.4 kW (32 A-rated) AC EVSE charger prototype"
-tools: [AC EVSE, PCB Design, EV Charging]
+  - "Architected the controller for a 7.4 kW (32 A) AC EVSE prototype across ESP32 and STM32F407 revisions"
+  - "Engineered 230 VAC sensing and protection: 35 A current transformer, op-amp voltage sensing, thermal sensing, MOV/TVS surge"
+  - "Prototyped the ESP32 control board with opto-isolated relay switching, on-board AC-DC supplies and buzzer/LED alerts"
+tools: [AC EVSE, ESP32, STM32F407, EasyEDA, EV Charging]
 order: 2
 image:
 gallery:
 youtube:
 ---
 
-- Designed and delivered a **circuit board for a 7.4 kW (32 A-rated) AC EVSE charger prototype**.
+- Architected the controller for a **7.4 kW (32 A) AC EVSE** prototype across **ESP32** and **STM32F407** revisions.
+- Engineered 230 VAC sensing and protection: **35 A current transformer**, op-amp voltage sensing, thermal sensing, **MOV/TVS** surge.
+- Prototyped the ESP32 control board with **opto-isolated relay switching**, on-board AC-DC supplies and buzzer/LED alerts.
 
 <figure class="figure figure--planned">
   <div class="figure__frame figure__frame--empty">
