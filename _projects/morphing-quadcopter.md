@@ -17,7 +17,7 @@ A "Team Alpha" design project: a servo-morphing quadcopter whose four arms rotat
 
 ## Problem
 
-A fixed-geometry quadcopter trades stability against size — a wide frame is stable but bulky, a narrow one agile but twitchy. The goal was a backlash-free morphing mechanism that would let one low-cost, hobby-grade quadcopter change its width without losing stable control.
+A fixed-geometry quadcopter trades stability against size: a wide frame is stable but bulky, a narrow one agile but twitchy. The goal was a backlash-free morphing mechanism that would let one low-cost, hobby-grade quadcopter change its width without losing stable control.
 
 ## Approach
 

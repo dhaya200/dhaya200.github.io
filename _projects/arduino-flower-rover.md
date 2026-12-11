@@ -1,6 +1,6 @@
 ---
-title: "Blooming-Flower Event Rover"
-description: "A remote-operated Arduino rover with a motorised blooming flower, built for a college inauguration."
+title: "Arduino Flower Rover"
+description: "Team build for a college inauguration: I designed the Arduino Mega control PCB for a remote-operated rover with a motorised blooming flower, run over a FlySky 10-channel RC link."
 tools: [Arduino Mega, Stepper, Servo, RC Control, Custom PCB]
 order: 9
 image: images/projects/arduino-flower-rover/arduino-flower-rover-01-rover.webp
@@ -13,22 +13,21 @@ demo: soon
 youtube:
 ---
 
-A wheeled, remotely operated display rover built for a college inauguration — combining drive, a mechanical blooming flower, a moving logo, lighting and atmospheric effects into one show piece.
+A team-built, remote-operated rover for a college inauguration: drive, a mechanical blooming flower, a moving logo, lighting and a humidifier effect on one platform.
 
 ## Problem
 
-The inauguration needed an event-ready rover that an operator could drive and trigger on cue, with a flower that opens on command as the centrepiece of the demonstration.
+The inauguration needed a rover an operator could drive and cue live, with a flower that opens on command as the centrepiece.
 
 ## Approach
 
-- I designed the full control PCB around an Arduino Mega: two motor drivers for the left and right drive sides, a stepper driver for the flower, plus servo, humidifier and RGB-LED outputs.
-- A stepper motor and driver actuate the flower-opening mechanism; a servo swings the logo from 0° to 90°.
-- A FlySky 10-channel transmitter/receiver gives the operator control.
-- RGB lighting and a humidifier add presentation effects, while a thermal sensor watches battery temperature.
+- Designed the control PCB around an Arduino Mega, with two drive-motor drivers and a stepper driver for the flower mechanism.
+- Integrated a logo servo (0° to 90°), RGB lighting, a humidifier and battery-temperature sensing.
+- Ran everything over a FlySky 10-channel RC link.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/arduino-flower-rover/arduino-flower-rover-01-rover.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/arduino-flower-rover/arduino-flower-rover-01-rover.webp" alt="Finished blooming-flower rover, lit, flower closed" loading="lazy">
+    <img class="figure__media" src="/images/projects/arduino-flower-rover/arduino-flower-rover-01-rover.webp" alt="Finished flower rover, lit, flower closed" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> The finished rover with the flower closed, lighting on
@@ -46,6 +45,6 @@ The inauguration needed an event-ready rover that an operator could drive and tr
 
 ## Highlights
 
-- One operator-controlled platform tying together drive, a blooming-flower mechanism, a moving logo and lighting effects.
-- Stepper, servo and dual motor-drive control sequenced from an Arduino Mega over a 10-channel RC link.
-- Performed its sequence reliably — a successful demonstration at the college inauguration.
+- Arduino Mega control PCB with two drive-motor drivers and a stepper driver for the flower.
+- Logo servo, RGB lighting, humidifier and battery-temperature sensing over a 10-channel RC link.
+- Performed its full routine live at the college inauguration.

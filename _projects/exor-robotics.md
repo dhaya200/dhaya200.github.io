@@ -9,7 +9,7 @@ gallery:
 youtube:
 ---
 
-A set of pre-college builds at Exor Robotics that first drew me into embedded electronics and robotics.
+Pre-college builds at Exor Robotics: my first hands-on work in embedded electronics and robotics.
 
 ## Highlights
 

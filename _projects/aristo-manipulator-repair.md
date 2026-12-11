@@ -1,11 +1,11 @@
 ---
 title: "Six-Axis ABB Aristo Robot Repair"
-description: "Recommissioned a legacy six-axis ABB Aristo robot — failed encoder channels, a gate driver and a gear — with a 74HC14 → STM32F103 → 74AHCT125 signal chain."
-tools: [STM32F103, 74HC14 Schmitt Trigger, 74AHCT125, Encoders, Gate Drivers]
+description: "Restored programmed motion on all six axes of a legacy ABB Aristo arm by fixing encoder channels, a shorted gate driver and a gear, with an op-amp → 74HC14 → STM32F103 → 74AHCT125 signal chain."
+tools: [STM32F103, Op-Amp Conditioning, 74HC14 Schmitt Trigger, 74AHCT125, Encoders, Gate Drivers]
 order: 3
 image: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-01-arm.webp
 gallery:
-  - { src: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-01-arm.webp, caption: "The recommissioned six-axis ABB Aristo manipulator back in operation" }
+  - { src: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-01-arm.webp, caption: "The six-axis ABB Aristo arm back in programmed motion" }
   - { src: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-04-encoder.webp, caption: "Encoder and gear assembly opened up during the repair" }
   - { src: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-05-cabinet.webp, caption: "Controller cabinet during fault diagnosis" }
   - { src: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-07-cro.webp, caption: "Cross-check of the regenerated square wave on an analog CRO" }
@@ -14,16 +14,17 @@ demo: soon
 youtube:
 ---
 
-A VIT lab team project (Dec 2025 – Feb 2026) to recommission a legacy six-axis ABB Aristo robot: two encoder channels, a gate driver and a gear had failed. The fix required tracing the fault back to the feedback signal and delivering clean logic to the motor gate driver.
+A VIT lab team project (Dec 2025 – Feb 2026) on a legacy six-axis ABB Aristo arm with failed encoder channels, a shorted gate driver and a damaged gear.
 
 ## Problem
 
-Two of the robot's encoder channels had failed, along with a gate driver and a gear, leaving the motor drive without the feedback it needed to operate correctly.
+The failed encoder channels left the motor drive without usable feedback, and the substitute encoder's signal did not match what the gate-driver logic expected.
 
 ## Approach
 
-- Measured the substitute encoder signal at 469 mVpp / 38.16 kHz (50.43% duty) on a handheld oscilloscope.
-- Replaced a failed encoder and conditioned its mismatched signal: an op-amp gain stage to lift the low-amplitude waveform and cut noise, a 74HC14 Schmitt trigger, then an STM32F103 driving 5 V logic (via a 74AHCT125) to the gate driver.
+- Characterised the substitute encoder (469 mVpp, ~38 kHz) against a working channel (5 Vpp, 20 kHz) on an oscilloscope.
+- Conditioned it through an op-amp stage, a 74HC14 Schmitt trigger, an STM32F103 and a 74AHCT125 buffer into 5 V gate-driver logic.
+- Fixed the shorted gate driver and the gear alongside the encoder channels.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-02-waveform.webp" target="_blank" rel="noopener">
@@ -36,8 +37,8 @@ Two of the robot's encoder channels had failed, along with a gate driver and a g
 
 ## Highlights
 
-- Recommissioned a legacy six-axis ABB Aristo robot (2 failed encoder channels, a gate driver and a gear); all six axes ran again, the repaired axis less smoothly than the original.
-- Schmitt-trigger cleanup on the 74HC14, an STM32F103 in between, and a 74AHCT125 buffer driving 5 V logic into the gate driver.
+- Restored programmed motion on all six axes; the repaired axis runs less smoothly than the original.
+- Op-amp → 74HC14 → STM32F103 → 74AHCT125 chain turns a 469 mVpp encoder signal into 5 V gate-driver logic.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-03-stm32.webp" target="_blank" rel="noopener">

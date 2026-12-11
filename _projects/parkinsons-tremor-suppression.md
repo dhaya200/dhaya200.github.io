@@ -1,7 +1,7 @@
 ---
-title: "Parkinson's Tremor Suppression Device"
-description: "A tremor-suppression glove: an ESP32-C3 streams live gyro data to a wireless dashboard and drives a hand-wound voice-coil actuator at the detected tremor frequency."
-tools: [ESP32-C3, MPU6050, Kalman Filter, Wi-Fi / Bluetooth, Voice-Coil Actuator, PCB Design]
+title: "Parkinson's Tremor-Suppression Glove"
+description: "Final-year capstone: an ESP32-C3 streams MPU6050 gyro data over Bluetooth (190 samples/s, 0 lost packets) to a live dashboard that sets the drive of a hand-wound moving-magnet voice coil."
+tools: [ESP32-C3, MPU6050, Bluetooth, Voice-Coil Actuator, IRF3205 H-Bridge, PCB Design]
 order: 1
 image: images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp
 gallery:
@@ -12,18 +12,18 @@ youtube:
 slides: soon
 ---
 
-Final-year capstone, team of 3 (guide: Dr. Karunamurthy K), Aug 2026 to now: a wearable glove that senses involuntary hand tremor and drives a voice-coil actuator against it. My part is the electrical and electronics side: PCB design, coil-inductance and control calculations, and the ESP32-C3 wireless link.
+Final-year capstone, team of 3 (guide: Dr. Karunamurthy K), Aug 2026 to present: a wearable glove that senses hand tremor and drives a voice-coil actuator against it. My part is the electronics: the ESP32-C3 Bluetooth link, the voice coil, the drive calculations and PCB design.
 
 ## Problem
 
-Parkinsonian tremor degrades fine motor control and everyday independence. The goal is a compact, self-contained system that detects tremor in real time and generates an opposing mechanical force to suppress it.
+Parkinsonian tremor degrades fine motor control. The goal is a compact glove that detects tremor in real time and drives an opposing force against it.
 
 ## Approach
 
-- An ESP32-C3 reads an MPU6050 gyro, Kalman-filters the noisy readings, and streams live tremor data over Wi-Fi or Bluetooth to a browser dashboard.
-- The dashboard finds the dominant tremor frequency and drives the hand-wound voice-coil actuator at it through a stepper-driver (step/direction) stage.
-- Measured a 0.35 ms coil response at 11.1 V.
-- An earlier 4× IRF3205 discrete H-bridge (1 kHz PWM) was built and bench-tested, then set aside as too large for the wrist.
+- Streams MPU6050 gyro data from an ESP32-C3 over Bluetooth (190 samples/s, 0 lost packets) to a live tremor dashboard.
+- The dashboard maps the dominant tremor frequency from a 5 s spectrum and sets the coil drive frequency, direction and stroke.
+- Hand-wound a moving-magnet voice coil (2.1 Ω, 0.65 mH, LCR-verified; ±6.5 mm stroke) with 0.35 ms response at 11.1 V.
+- Calculated 0.06 W vs ~3 W conduction loss at 2 A for a 4× IRF3205 H-bridge (ISL83202 driver) over the HR4988 driver (calc).
 
 <figure class="figure">
   <div class="figure__frame">
@@ -66,7 +66,7 @@ Parkinsonian tremor degrades fine motor control and everyday independence. The g
     <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-05-hbridge.webp" alt="Discrete full H-bridge schematic for the voice-coil actuator" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Schematic</span> The earlier discrete IRF3205 full H-bridge: built and bench-tested, then set aside as too large for the wrist
+    <span class="figure__kind">Schematic</span> Discrete 4× IRF3205 full H-bridge (ISL83202 driver): 0.06 W conduction loss at 2 A vs ~3 W for the HR4988 driver (calc)
   </figcaption>
 </figure>
 
@@ -81,9 +81,9 @@ Parkinsonian tremor degrades fine motor control and everyday independence. The g
 
 ## Highlights
 
-- ESP32-C3 + MPU6050 sensing with a Kalman filter and a live Wi-Fi/Bluetooth dashboard.
-- Hand-wound voice-coil actuator driven at the detected tremor frequency; 0.35 ms measured coil response at 11.1 V.
-- Ongoing semester project. Suppression on a wearer has not yet been measured.
+- ESP32-C3 + MPU6050 over Bluetooth: 190 samples/s with 0 lost packets to a live dashboard.
+- Hand-wound moving-magnet voice coil: 2.1 Ω, 0.65 mH, ±6.5 mm stroke, 0.35 ms response at 11.1 V.
+- Ongoing capstone. Suppression on a wearer has not yet been measured.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp" target="_blank" rel="noopener">

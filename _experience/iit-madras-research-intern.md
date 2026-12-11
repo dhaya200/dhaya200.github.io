@@ -1,12 +1,12 @@
 ---
 title: "Summer Fellow"
 badge:
-meta: "Dept. of Electrical Engineering, IIT Madras · 2026.05 – 2026.07"
+meta: "Dept. of Electrical Engineering, IIT Madras, Chennai · 2026.05 – 2026.07"
 link:
 summary:
-  - "Completed IIT Madras's Summer Fellowship Programme 2026, Dept. of Electrical Engineering"
-  - "Studied and simulated DC-DC converters for an EV charging station"
-tools: [DC-DC Converters, EV Charging, Simulation]
+  - "Studied PV-fed EV charging: a boost stage under incremental-conductance MPPT feeding the charger's DC link"
+  - "Studied a bidirectional buck-boost converter: buck mode charges the EV battery, boost mode returns power for V2G"
+tools: [DC-DC Converters, PV / MPPT, Bidirectional Buck-Boost, V2G, EV Charging]
 order: 1
 image:
 gallery:
@@ -14,5 +14,6 @@ gallery:
 youtube:
 ---
 
-- Completed IIT Madras's **Summer Fellowship Programme 2026**, Dept. of Electrical Engineering, mentored by Mahesh Kumar.
-- Studied and simulated **DC-DC converters for an EV charging station**, aimed at EV DC fast-charging.
+- Fellowship project **"Study and Simulation of DC-DC Converters for EV Charging Station,"** guided by Dr. Mahesh Kumar, Dept. of Electrical Engineering.
+- Studied **PV-fed EV charging**: a boost stage under incremental-conductance MPPT feeding the charger's DC link.
+- Studied a **bidirectional buck-boost converter**: buck mode charges the EV battery, boost mode returns power for V2G.

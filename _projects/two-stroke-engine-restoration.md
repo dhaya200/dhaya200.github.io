@@ -11,7 +11,7 @@ demo: soon
 youtube:
 ---
 
-An independent hands-on restoration of a non-running two-stroke gearless engine from an older TVS XL scooter — from full teardown to a running engine.
+An independent restoration of a non-running two-stroke gearless engine from an older TVS XL: full teardown to a running engine.
 
 ## Problem
 

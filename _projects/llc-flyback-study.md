@@ -1,7 +1,7 @@
 ---
-title: "LLC vs Flyback Converter Simulation Study"
-description: "An independent simulation study comparing a half-bridge LLC and a CCM flyback converter to one 400 V → 48 V, 300 W spec: 98.35% vs 94.81% full-load efficiency (sim)."
-tools: [MATLAB/Simulink, Python, LLC Resonant Converter, Flyback, ZVS, Loss Modelling]
+title: "LLC vs Flyback Isolated DC-DC Design Study"
+description: "Independent study: a half-bridge LLC and a CCM flyback designed to one 400 V → 48 V, 300 W spec and modelled in MATLAB/Simscape Electrical: 98.35% vs 94.81% full-load efficiency (sim)."
+tools: [MATLAB/Simscape Electrical, LLC Resonant Converter, Flyback, ZVS, Loss Modelling]
 order: 1.5
 image: images/projects/llc-flyback-study/llc-flyback-study-01-efficiency.webp
 gallery:
@@ -10,12 +10,12 @@ gallery:
 youtube:
 ---
 
-An independent simulation study: two isolated DC-DC converters designed to the same 400 V → 48 V, 300 W specification and compared on efficiency and losses. Simulation only; no hardware has been built.
+An independent design study (Dec 2026): two isolated DC-DC converters designed to the same 400 V → 48 V, 300 W specification and compared on efficiency and losses. Simulation only; no hardware has been built.
 
 ## Approach
 
-- Designed a half-bridge LLC (Lr 70 µH, Cr 36.2 nF, Lm 490 µH, Ln = 7, 33:8 transformer) and a CCM flyback to one 300 W spec.
-- Simulated both in MATLAB/Simulink and cross-checked them against a Python loss model.
+- Designed a half-bridge LLC (Ln = 7, 33:8, 100 kHz, IPP60R180P7) and a CCM flyback (ETD44, RCD clamp) for 300 W.
+- Modelled both in MATLAB/Simscape Electrical with loss post-processing: RDS(on) at 100 °C, switching overlap and iGSE core loss.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/llc-flyback-study/llc-flyback-study-02-model.webp" target="_blank" rel="noopener">
@@ -55,6 +55,6 @@ An independent simulation study: two isolated DC-DC converters designed to the s
 
 ## Highlights
 
-- 98.35% vs 94.81% full-load efficiency, with ZVS across the load range (sim).
-- Full-load loss cut 69%: 5.05 W vs 16.46 W (calc).
-- Simulink and the Python model agree within 0.2 points (sim).
+- 98.35% vs 94.81% efficiency at full load (sim).
+- 96.1% vs 89.0% efficiency at 20% load (sim).
+- ZVS held at a 56% current margin (sim).

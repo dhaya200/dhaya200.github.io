@@ -9,7 +9,7 @@ demo: soon
 youtube:
 ---
 
-A two-wheeled self-balancing robot — an inverted pendulum that keeps its body upright by driving the wheels in response to how it tilts.
+A two-wheeled self-balancing robot: an inverted pendulum that stays upright by driving its wheels against the measured tilt.
 
 ## Problem
 

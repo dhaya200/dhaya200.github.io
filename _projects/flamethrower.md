@@ -8,12 +8,12 @@ gallery:
 youtube:
 ---
 
-A personal build exploring how to integrate a fuel-delivery path, user actuation and electrical ignition into a compact handheld device that produces a visible flame — developed in two iterations.
+A personal build in two iterations: fuel delivery, manual actuation and electrical ignition integrated into one compact handheld device that produces a visible flame.
 
 ## Approach
 
-- **Version 1** — a red-glow proof-of-concept that established the visual direction.
-- **Version 2** — a handheld, gun-shaped form with a manually actuated butane fuel system and an electrically heated nichrome hot-wire igniter.
+- **Version 1**: a red-glow proof of concept that set the visual direction.
+- **Version 2**: a handheld, gun-shaped form with a manually actuated butane fuel system and an electrically heated nichrome hot-wire igniter.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/flamethrower/flamethrower-01-flame.webp" target="_blank" rel="noopener">

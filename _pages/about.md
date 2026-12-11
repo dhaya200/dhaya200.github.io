@@ -10,16 +10,16 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-<p class="hero-lead">I work on <span class="hl">power electronics for EV charging</span> — converter simulation, plus the drive electronics, sensing and firmware that make hardware run.</p>
+<p class="hero-lead">I work on <span class="hl">EV power electronics and control</span> — converter design and loss modelling, plus the drive electronics, sensing and firmware that make hardware run.</p>
 
-**IIT Madras Summer Fellow '26** (Dept. of Electrical Engineering), first-named inventor on a published Indian patent application, and IFP 2026 presenter.
+**IIT Madras Summer Fellow '26** (Dept. of Electrical Engineering), where I studied PV-fed bidirectional EV charging. I presented an IFP 2026 paper and am first-named inventor on a published Indian patent application.
 
-Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD** opportunities in **power electronics and robotics**.
+Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD research** positions.
 
 <span class='anchor' id='news'></span>
 
 # News
-- *2026.07*: &nbsp;Completed the **IIT Madras Summer Fellowship Programme 2026**, Dept. of Electrical Engineering, on DC-DC converters for EV charging stations.
+- *2026.07*: &nbsp;Completed the **IIT Madras Summer Fellowship Programme 2026**, Dept. of Electrical Engineering: studied PV-fed bidirectional EV charging, guided by Dr. Mahesh Kumar.
 - *2026.01*: &nbsp;🎉 Patent application **"A System To Safe Corner A Motorcycle On Road Curves"** (No. 202541123666 A) was **published** by the Indian Patent Office.
 - *2026.01*: &nbsp;Presented **"Adaptive Hydraulic Suspension for Uneven Terrain"** at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad.
 
@@ -175,15 +175,13 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / direct-PhD
 <span class='anchor' id='education'></span>
 
 # Education
-- *2023 - 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai.
-  - Relevant coursework: Power Electronics, Control Systems, Embedded Systems, Sensors & Instrumentation, Robotics, Hydraulics & Pneumatics.
+- *2023 - May 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai. CGPA: 7.6 / 10.
+  - Courses: Power Electronics, Control Systems, Embedded Systems, Sensors & Instrumentation, Robotics, Hydraulics & Pneumatics.
 
 <span class='anchor' id='skills'></span>
 
 # Skills
-- **Power electronics**: H-bridge design; LLC and flyback converter simulation; DC-DC converters for EV charging.
-- **Simulation / code**: MATLAB/Simulink, Python.
-- **PCB design**: Altium Designer, EasyEDA, KiCad; in-house PCB milling and hand soldering.
-- **Embedded**: STM32 (STM32F103), ESP32 / ESP32-C3, Arduino; NVIDIA Jetson Xavier, LabVIEW.
-- **CAD / fabrication**: SolidWorks, 3D printing.
+- **Power & analog**: LLC/flyback design and loss modelling; H-bridge gate drive; signal conditioning; PCB bring-up and repair.
+- **Embedded & code**: C/C++, Python, MATLAB/Simulink, Simscape; STM32F103, ESP32-C3, Arduino; NVIDIA Jetson Xavier, LabVIEW.
+- **PCB & CAD**: Altium Designer, KiCad, EasyEDA; PCB milling and hand soldering; SolidWorks, 3D printing.
 - **Instruments**: oscilloscope, LCR meter.
