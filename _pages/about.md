@@ -12,7 +12,7 @@ redirect_from:
 
 <p class="hero-lead">I work on <span class="hl">EV power electronics and control</span> — converter design and loss modelling, plus the drive electronics, sensing and firmware that make hardware run.</p>
 
-**IIT Madras Summer Fellow '26** (Dept. of Electrical Engineering), where I studied PV-fed bidirectional EV charging. I presented an IFP 2026 paper and am first-named inventor on a published Indian patent application.
+**IIT Madras Summer Research Fellow '26** (Dept. of Electrical Engineering), where I studied PV-fed bidirectional EV charging. I presented an IFP 2026 paper and am first-named inventor on a published Indian patent application.
 
 Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD research** positions.
 

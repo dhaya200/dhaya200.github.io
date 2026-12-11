@@ -1,5 +1,5 @@
 ---
-title: "Summer Fellow"
+title: "Summer Research Fellow"
 badge:
 meta: "Dept. of Electrical Engineering, IIT Madras, Chennai · 2026.05 – 2026.07"
 link:
