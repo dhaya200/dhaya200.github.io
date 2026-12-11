@@ -20,10 +20,9 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 
 ## Approach
 
-- Streams MPU6050 gyro data from an ESP32-C3 over Bluetooth (190 samples/s, 0 lost packets) to a live tremor dashboard.
-- The dashboard maps the dominant tremor frequency from a 5 s spectrum and sets the coil drive frequency, direction and stroke.
-- Hand-wound a moving-magnet voice coil (2.1 Ω, 0.65 mH, LCR-verified; ±6.5 mm stroke) with 0.35 ms response at 11.1 V.
-- Calculated 0.06 W vs ~3 W conduction loss at 2 A for a 4× IRF3205 H-bridge (ISL83202 driver) over the HR4988 driver (calc).
+- Engineered an active tremor-suppression glove: an ESP32-C3 samples an MPU6050 at 1 kHz and drives a voice-coil reaction mass.
+- Designed and hand-wound a moving-magnet voice-coil actuator (7.5 g N45 stack, ±6.5 mm stroke) that switches in 0.35 ms at 11.1 V.
+- Simulated 50.6% tremor reduction in a Simulink closed-loop wrist model while leaving voluntary hand motion untouched.
 
 <figure class="figure">
   <div class="figure__frame">
