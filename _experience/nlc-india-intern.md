@@ -4,9 +4,10 @@ badge:
 meta: "Electrical Systems Protection & MRT Lab, NLC India Ltd, Neyveli · 2024.06"
 link:
 summary:
-  - "Restored a non-working protection-relay module by tracing and replacing two failed MOSFETs with salvaged parts"
-  - "Joined field engineers replacing ageing switches and motor-protection circuit breakers on site"
-tools: [Power-System Protection, Relays, Troubleshooting]
+  - "Restored a failed protection-relay module to service through component-level fault tracing on its 24 VDC relay control circuit"
+  - "Analysed 2×500 MW generator and feeder protection schemes (SIPROTEC 7SJ66 50/51, Alstom MiCOM, 86 lockout) and supported Megger MRCT relay testing"
+  - "Partnered with field engineers to replace ageing switches and MPCBs in motor-control cabinets, verifying wiring and device ID before re-energising"
+tools: [Power-System Protection, Numerical Relays, SIPROTEC, MiCOM, Megger MRCT, Troubleshooting]
 order: 3
 image:
 gallery:
@@ -20,8 +21,9 @@ gallery:
 youtube:
 ---
 
-- Restored a **non-working protection-relay module** by tracing and replacing two failed MOSFETs with salvaged parts.
-- Joined field engineers **replacing ageing switches and motor-protection circuit breakers** on site.
+- Restored a failed **protection-relay module** to service through component-level fault tracing on its **24 VDC** relay control circuit.
+- Analysed **2×500 MW** generator and feeder **protection schemes** (SIPROTEC **7SJ66** 50/51, Alstom MiCOM, 86 lockout) and supported **Megger MRCT** relay testing.
+- Partnered with field engineers to replace ageing switches and **MPCBs** in motor-control cabinets, verifying wiring and device ID before re-energising.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/nlc-india-intern/nlc-india-intern-01-testset.webp" target="_blank" rel="noopener">
