@@ -4,9 +4,10 @@ badge:
 meta: "Dept. of Electrical Engineering, IIT Madras, Chennai · 2026.05 – 2026.07"
 link:
 summary:
-  - "Studied PV-fed EV charging: a boost stage under incremental-conductance MPPT feeding the charger's DC link"
-  - "Studied a bidirectional buck-boost converter: buck mode charges the EV battery, boost mode returns power for V2G"
-tools: [DC-DC Converters, PV / MPPT, Bidirectional Buck-Boost, V2G, EV Charging]
+  - "Modelled a 1 kW PV-fed EV charger in MATLAB/Simulink, using incremental-conductance MPPT and a boost stage to hold a 220 V DC bus"
+  - "Engineered a bidirectional buck-boost stage charging a Li-ion battery at ≈6 A, reversing to discharge (V2G mode) when PV output halved"
+  - "Simulated a 400 V interleaved boost-PFC front end with PI voltage control and inner current loops, feeding an isolated full-bridge DC-DC stage"
+tools: [MATLAB/Simulink, PV / MPPT, Bidirectional Buck-Boost, Interleaved PFC, V2G, EV Charging]
 order: 1
 image:
 gallery:
@@ -14,6 +15,6 @@ gallery:
 youtube:
 ---
 
-- Fellowship project **"Study and Simulation of DC-DC Converters for EV Charging Station,"** guided by Dr. Mahesh Kumar, Dept. of Electrical Engineering.
-- Studied **PV-fed EV charging**: a boost stage under incremental-conductance MPPT feeding the charger's DC link.
-- Studied a **bidirectional buck-boost converter**: buck mode charges the EV battery, boost mode returns power for V2G.
+- Modelled a **1 kW PV-fed EV charger** in MATLAB/Simulink, using **incremental-conductance MPPT** and a boost stage to hold a **220 V DC bus**.
+- Engineered a **bidirectional buck-boost** stage charging a Li-ion battery at **≈6 A**, reversing to discharge (V2G mode) when PV output halved.
+- Simulated a **400 V interleaved boost-PFC** front end with PI voltage control and inner current loops, feeding an **isolated full-bridge DC-DC** stage.
