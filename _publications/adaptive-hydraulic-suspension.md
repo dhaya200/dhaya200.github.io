@@ -4,9 +4,9 @@ badge:
 meta: "Paper presented at the International Conference on Innovations in Fluid Power (IFP 2026), IIT (ISM) Dhanbad · 24–25 Jan 2026"
 link:
 summary:
-  - "Adaptive asymmetric fuzzy-PID controller that tunes P and I gains online for an electro-hydraulic quarter car"
-  - "Simulated about 15% lower body acceleration than fixed-gain PID (sim); presented as second of four VIT authors"
-tools: [Hydraulics, Fuzzy-PID Control, MATLAB/Simulink, Active Suspension]
+  - "Engineered a 2-DOF quarter-car electro-hydraulic suspension model in Simulink (250/40 kg, ±5 kN actuator)"
+  - "Co-developed adaptive fuzzy-PID and skyhook controllers; presented ~15% lower body acceleration vs. PID"
+tools: [Hydraulics, Fuzzy-PID Control, Skyhook Control, MATLAB/Simulink, Active Suspension]
 order: 2
 image:
 gallery:
@@ -18,16 +18,16 @@ youtube:
 slides: soon
 ---
 
-- Co-developed an **adaptive asymmetric fuzzy-PID controller** that tunes P and I gains online for an electro-hydraulic quarter car.
-- Built the **Simulink comparison** against a fixed-gain PID controller under a bump road input.
-- Simulated **about 15% lower body acceleration** than fixed-gain PID (sim); presented the work at **IFP 2026**, IIT (ISM) Dhanbad, as second of four VIT authors.
+- Engineered a **2-DOF quarter-car electro-hydraulic suspension model** in Simulink (250/40 kg, τ = 10 ms, ±5 kN actuator).
+- Co-developed **adaptive fuzzy-PID and skyhook controllers** that retune gains online from body and suspension velocity.
+- Presented **~15% lower body acceleration** vs. fixed-gain PID at **IFP 2026**, after major peer-review revisions.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-05-simulink.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-05-simulink.webp" alt="Simulink model of the quarter-car with hydraulic actuator and adaptive control" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Simulink</span> Simulink model — electro-hydraulic quarter car with adaptive fuzzy-PID control
+    <span class="figure__kind">Simulink</span> Simulink model — electro-hydraulic quarter car with adaptive damping control
   </figcaption>
 </figure>
 
