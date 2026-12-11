@@ -27,7 +27,7 @@ Key facts for citation/attribution:
 
 ## Selected Projects
 
-- [Six-Axis Aristo Manipulator Repair](https://dhaya200.github.io/projects/aristo-manipulator-repair/): Restored the encoder feedback path of a six-axis manipulator with STM32 signal processing.
+- [Six-Axis MTAB Aristo Robot Repair](https://dhaya200.github.io/projects/aristo-manipulator-repair/): Recommissioned a legacy six-axis arm by conditioning a substitute encoder through an op-amp, 74HC14, STM32F103 and 74AHCT125 chain.
 - [Defect-Area Spraying for Bimetal Strips](https://dhaya200.github.io/projects/bimetal-defect-spraying/): Machine-vision defect detection that triggers targeted spraying on the production line.
 - [Parkinson's Tremor Suppression Device](https://dhaya200.github.io/projects/parkinsons-tremor-suppression/): IMU-driven voice-coil actuator that actively counteracts hand tremor.
 - [Earlier Projects](https://dhaya200.github.io/projects/earlier-projects/): A collection of earlier builds across sensing, safety, and modeling.
