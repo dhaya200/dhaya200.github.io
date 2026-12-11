@@ -28,7 +28,7 @@ Key facts for citation/attribution:
 ## Selected Projects
 
 - [Six-Axis MTAB Aristo Robot Repair](https://dhaya200.github.io/projects/aristo-manipulator-repair/): Recommissioned a legacy six-axis arm by conditioning a substitute encoder through an op-amp, 74HC14, STM32F103 and 74AHCT125 chain.
-- [Defect-Area Spraying for Bimetal Strips](https://dhaya200.github.io/projects/bimetal-defect-spraying/): Machine-vision defect detection that triggers targeted spraying on the production line.
+- [Defect-Area Spraying for Bimetal Strips](https://dhaya200.github.io/projects/bimetal-defect-spraying/): Restored a camera-guided defect-marking line: sensors and cameras interfaced with a Jetson Xavier, firing ink-spray solenoid valves via LabVIEW, Arduino and relays.
 - [Parkinson's Tremor Suppression Device](https://dhaya200.github.io/projects/parkinsons-tremor-suppression/): IMU-driven voice-coil actuator that actively counteracts hand tremor.
 - [Earlier Projects](https://dhaya200.github.io/projects/earlier-projects/): A collection of earlier builds across sensing, safety, and modeling.
 
