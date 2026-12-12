@@ -18,9 +18,9 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 
 ## Approach
 
-- Restored a non-working camera-guided defect-marking system on a live aluminium-tin bimetal strip line.
-- Assembled and wired the inspection sensors and interfaced the line cameras with an NVIDIA Jetson Xavier.
-- Brought online the Jetson → LabVIEW → Arduino UNO R4 → 8-channel relay chain firing 4 ink-spray solenoid valves.
+- Restored a failed camera-guided ink defect-marking station on a live aluminium-tin bimetal strip production line.
+- Wired and commissioned a 24 V DIN-rail control panel with an Arduino UNO R4 WiFi, an 8-channel relay/SSR stage and an SMPS.
+- Interfaced the inspection cameras with an NVIDIA Jetson Xavier, routing detections via LabVIEW to 4 solenoid spray valves.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-station.webp" target="_blank" rel="noopener">
