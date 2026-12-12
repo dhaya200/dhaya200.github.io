@@ -35,7 +35,8 @@ A personal build in two iterations: fuel delivery, manual actuation and electric
 
 ## Highlights
 
-- Integrated fuel delivery, manual actuation and electrical hot-wire ignition into one handheld device.
-- Iterated from a red-glow concept to a working gun-shaped version.
+- Engineered a handheld flame projector over two iterations, turning a proof of concept into a compact gun-shaped prototype.
+- Integrated a hand-operated butane fuel line with an electrically heated nichrome hot-wire igniter that lights the gas by resistive heating, not a spark.
+- Built and demonstrated both prototypes producing a visible flame, with an estimated reach of 2–3 m.
 
 > A deliberately dangerous device built as a one-off experiment — not a guide, and not intended for operation.
