@@ -1,6 +1,6 @@
 ---
 title: "Two-Stroke Engine Restoration"
-description: "Team project bringing a non-running two-stroke TVS XL engine back to a sustained run: full teardown, top-end rebuild and bench testing."
+description: "Independent project bringing a non-running two-stroke TVS XL engine back to a sustained run: full teardown, top-end rebuild and bench testing."
 tools: [IC Engines, Mechanical, Carburettor, Restoration]
 order: 10
 image: images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-03-rebuilt.webp
@@ -11,7 +11,7 @@ demo: soon
 youtube:
 ---
 
-A team project (Dec 2024) restoring a non-running two-stroke gearless engine from an older TVS XL: full teardown to a running engine.
+An independent project (Dec 2024) restoring a non-running two-stroke gearless engine from an older TVS XL: full teardown to a running engine.
 
 ## Problem
 
@@ -43,6 +43,6 @@ The engine would not run. Getting it back meant stripping it down, cleaning ever
 
 ## Highlights
 
-- Rebuilt a dead two-stroke engine end to end as part of a team.
+- Rebuilt a dead two-stroke engine end to end, solo.
 - Full strip, clean and reassembly of the top-end and fuelling.
 - Returned the engine to a sustained, throttle-responsive run on the bench.
