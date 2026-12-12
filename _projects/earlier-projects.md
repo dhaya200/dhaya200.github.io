@@ -13,8 +13,9 @@ ToxiGuard, a team project: a low-cost device that monitors for toxic gases and w
 
 ## Highlights
 
-- Built on an ATmega328P with a gas sensor, an LCD readout and a 7805 5 V supply.
-- Breadboard prototype with sensor, display and LED warning.
+- Engineered an ATmega328P (16 MHz) gas-leak alarm that samples MQ-series sensors via its 10-bit ADC against preset thresholds.
+- Integrated dual MQ sensors and a 16-pin character LCD into a real-time hazard-status display with threshold-triggered alerts.
+- Prototyped the full sensor-to-alarm chain on a breadboard, powered from a 12 V → 5 V rail regulated by a 7805.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/earlier-projects/earlier-projects-01-gas-detector.webp" target="_blank" rel="noopener">
