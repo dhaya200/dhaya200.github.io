@@ -1,6 +1,6 @@
 ---
 title: "Two-Stroke Engine Restoration"
-description: "Brought a dead two-stroke TVS XL engine back to running condition — full teardown, clean and rebuild."
+description: "Team project bringing a non-running two-stroke TVS XL engine back to a sustained run: full teardown, top-end rebuild and bench testing."
 tools: [IC Engines, Mechanical, Carburettor, Restoration]
 order: 10
 image: images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-03-rebuilt.webp
@@ -11,18 +11,17 @@ demo: soon
 youtube:
 ---
 
-An independent restoration of a non-running two-stroke gearless engine from an older TVS XL: full teardown to a running engine.
+A team project (Dec 2024) restoring a non-running two-stroke gearless engine from an older TVS XL: full teardown to a running engine.
 
 ## Problem
 
-The engine would not run. Getting it back meant stripping it down, finding what was wrong, cleaning everything up, and rebuilding it correctly.
+The engine would not run. Getting it back meant stripping it down, cleaning everything up, and rebuilding it correctly.
 
 ## Approach
 
-- Tore the engine down, including the cylinder and piston assembly, and laid the parts out for inspection.
-- Cleaned and washed the dismantled components to clear dirt and residue.
-- Serviced and reassembled the top-end and external systems.
-- Did an operational check with the carburettor, fuel line and wiring connected.
+- Restored a non-running gearless TVS XL two-stroke engine through full teardown, top-end rebuild and bench testing.
+- Decarbonised the piston and cylinder, reseated the ringed piston on a sealed base and repainted the entire engine.
+- Commissioned it on an off-frame rig with gravity-fed fuel and ignition wiring, achieving a 30 s+ throttle-responsive run.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown.webp" target="_blank" rel="noopener">
@@ -44,6 +43,6 @@ The engine would not run. Getting it back meant stripping it down, finding what 
 
 ## Highlights
 
-- Diagnosed and rebuilt a dead two-stroke engine end to end, solo.
+- Rebuilt a dead two-stroke engine end to end as part of a team.
 - Full strip, clean and reassembly of the top-end and fuelling.
-- Returned the engine to running condition.
+- Returned the engine to a sustained, throttle-responsive run on the bench.
