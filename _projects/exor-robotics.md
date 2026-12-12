@@ -1,27 +1,27 @@
 ---
-title: "Exor Robotics — Drone & Embedded Builds"
-description: "Built an APM-based drone, completed Arduino projects, and repaired legacy electronics (pre-college)."
-tools: [APM, Drone, Arduino, Electronics Repair]
+title: "Self-Built GPS Quadcopter"
+description: "Independent, self-taught project (2017–2018, age 12–13): a GPS quadcopter built from separately sourced parts that flew autonomous waypoint missions."
+tools: [ArduPilot, Mission Planner, GPS, Drone]
 order: 14
 image: images/projects/exor-robotics/exor-robotics-01-drone.webp
 gallery:
-  - { src: images/projects/exor-robotics/exor-robotics-02-drone-held.webp, caption: "The APM quadcopter frame during assembly" }
+  - { src: images/projects/exor-robotics/exor-robotics-02-drone-held.webp, caption: "With the quadcopter during the 2017–2018 build" }
 youtube:
 ---
 
-Pre-college builds at Exor Robotics: my first hands-on work in embedded electronics and robotics.
+An independent, self-taught project (2017–2018, age 12–13): a GPS quadcopter built from separately sourced parts and flown on autonomous waypoint missions.
 
 ## Highlights
 
-- Built a drone on an APM flight controller.
-- Completed a range of Arduino projects.
-- Repaired legacy electronics to get older hardware working again.
+- Built a GPS quadcopter from separately sourced parts: frame, brushless motors, ESCs, ArduPilot flight controller and mast GPS.
+- Calibrated the sensors and radio, then planned and previewed A-to-B waypoint missions in Mission Planner that the quad flew autonomously.
+- Upgraded it several times, diagnosing and fixing battery cut-outs and flight-controller faults without outside help.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/exor-robotics/exor-robotics-01-drone.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/exor-robotics/exor-robotics-01-drone.webp" alt="APM-based quadcopter build on the bench" loading="lazy">
+    <img class="figure__media" src="/images/projects/exor-robotics/exor-robotics-01-drone.webp" alt="The quadcopter on the bench, photographed in 2024" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Prototype</span> APM-based quadcopter build on the bench
+    <span class="figure__kind">Hardware</span> The quadcopter on the bench, photographed in 2024
   </figcaption>
 </figure>
