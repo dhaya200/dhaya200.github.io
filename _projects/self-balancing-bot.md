@@ -1,7 +1,7 @@
 ---
 title: "Self-Balancing Robot"
-description: "A two-wheeled self-balancing robot on an Arduino Uno that stays upright and drives on its wheels."
-tools: [Arduino Uno, MPU6050, L298N, Balance Control]
+description: "A two-wheel inverted-pendulum robot on an Arduino Uno: ADXL345 tilt sensing over I²C and a PID loop driving two DC gear motors to hold it upright."
+tools: [Arduino Uno, ADXL345, I²C, PID Control, PWM]
 order: 11
 image: images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp
 gallery:
@@ -26,4 +26,6 @@ Left alone, a two-wheeled body falls over. Keeping it balanced means sensing the
 
 ## Highlights
 
-- Built a two-wheeled self-balancing robot on an Arduino Uno with an MPU6050 IMU and an L298N motor driver; it stays upright and drives on its wheels.
+- Built a two-wheel inverted-pendulum robot on a 16 MHz ATmega328P (Arduino Uno), driving two DC gear motors to hold itself upright.
+- Derived body tilt from a 3-axis ADXL345 accelerometer over I²C and closed the loop with a PID controller commanding motor direction and PWM.
+- Hand-tuned Kp, Ki and Kd on the physical chassis until the robot balanced unassisted and recovered from tilt while driving.
