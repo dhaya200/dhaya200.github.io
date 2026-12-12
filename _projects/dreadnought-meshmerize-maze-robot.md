@@ -1,32 +1,28 @@
 ---
-title: "Maze-Solving Line-Following Robot"
-description: "Team Dreadnought Robotics: zero-PCB control board and IR line sensing for a maze-solving line follower at Meshmerize (Techfest IIT Bombay, Bengaluru zonal), Oct 2024."
-tools: [Arduino Mega, ESP32, Perfboard, IR Sensors, Line Following]
+title: "Meshmerize Line-Following Robot"
+description: "Team Dreadnought Robotics: an ESP32 line-follower with an IR sensor array and 3D-printed chassis for the Meshmerize maze challenge at Techfest, IIT Bombay (Bengaluru round), Oct 2024."
+tools: [ESP32, Arduino Mega, IR Sensor Array, Perfboard, 3D Printing, XT60]
 order: 4
 image: images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-01-robots.webp
 gallery:
-  - { src: images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-02-team.webp, caption: "Team Dreadnought Robotics at Meshmerize, Techfest IIT Bombay (Bengaluru zonal)" }
+  - { src: images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-02-team.webp, caption: "Team Dreadnought Robotics, Meshmerize, Techfest IIT Bombay (Oct 2024)" }
 demo: soon
 youtube:
 ---
 
-Team Dreadnought Robotics' maze-solving line-following robot, entered in the Meshmerize Bengaluru zonal of Techfest, IIT Bombay (Oct 2024), for the explore-then-replay maze challenge.
-
-## Role
-
-- Designed the team's first control board on zero-PCB (perfboard) around an Arduino Mega, then moved to an ESP32 build.
-- Integrated IR line sensors on a 3D-printed chassis for the explore-then-replay maze challenge.
+Team Dreadnought Robotics' autonomous line-following robot for Meshmerize, the Techfest, IIT Bombay maze challenge (Bengaluru round, Oct 2024). The robot shut down during a round and the team was not selected for the next stage.
 
 ## Highlights
 
-- Competed among 30+ teams at the Meshmerize Bengaluru zonal (Oct 2024); the robot shut down during a round and the team was not selected for the next stage.
-- Perfboard Arduino Mega control board, later moved to an ESP32 build.
+- Built an autonomous line-follower for the Meshmerize maze challenge at Techfest, IIT Bombay, on an ESP32 with an IR sensor array.
+- Migrated the controller across 2 hardware generations, from an Arduino Mega perfboard board to a compact ESP32 build.
+- Integrated the motor driver, XT60 battery feed and 3D-printed chassis and sensor bar; competed against 30+ teams.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-01-robots.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-01-robots.webp" alt="Maze-solving line-follower robots built for the competition" loading="lazy">
+    <img class="figure__media" src="/images/projects/dreadnought-meshmerize-maze-robot/dreadnought-meshmerize-maze-robot-01-robots.webp" alt="Two line-follower prototypes (centre) beside the team's two RC robots" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Prototype</span> Maze-solving line-follower robots built for the competition
+    <span class="figure__kind">Prototype</span> Two line-follower builds (centre) beside the team's RC robots
   </figcaption>
 </figure>
