@@ -4,10 +4,11 @@ badge:
 meta: "Dept. of Electrical Engineering, IIT Madras, Chennai · 2026.05 – 2026.07"
 link:
 summary:
-  - "Modelled a 1 kW PV-fed EV charger in MATLAB/Simulink, using incremental-conductance MPPT and a boost stage to hold a 220 V DC bus"
-  - "Engineered a bidirectional buck-boost stage charging a Li-ion battery at ≈6 A, reversing to discharge (V2G mode) when PV output halved"
-  - "Simulated a 400 V interleaved boost-PFC front end with PI voltage control and inner current loops, feeding an isolated full-bridge DC-DC stage"
-tools: [MATLAB/Simulink, PV / MPPT, Bidirectional Buck-Boost, Interleaved PFC, V2G, EV Charging]
+  - "Designed a 400 V→48 V, 300 W half-bridge LLC converter (Ln = 7, 33:8, 100 kHz) with synchronous rectification"
+  - "Benchmarked it against an RCD-clamped flyback in MATLAB/Simscape: 98.35% vs 94.81% full-load efficiency (sim)"
+  - "Built device and magnetics loss models (RDS(on) at 100 °C, switching overlap, iGSE core loss) in Python and MATLAB"
+  - "Held ZVS across 10–100% load and 380–410 V input; swept 14 flyback designs to trace 53% of its loss to the clamp"
+tools: [MATLAB/Simscape Electrical, Python, LLC Resonant Converter, Flyback, ZVS, Loss Modelling, EV Charging]
 order: 1
 image:
 gallery:
@@ -15,6 +16,7 @@ gallery:
 youtube:
 ---
 
-- Modelled a **1 kW PV-fed EV charger** in MATLAB/Simulink, using **incremental-conductance MPPT** and a boost stage to hold a **220 V DC bus**.
-- Engineered a **bidirectional buck-boost** stage charging a Li-ion battery at **≈6 A**, reversing to discharge (V2G mode) when PV output halved.
-- Simulated a **400 V interleaved boost-PFC** front end with PI voltage control and inner current loops, feeding an **isolated full-bridge DC-DC** stage.
+- Designed a **400 V→48 V, 300 W half-bridge LLC** converter (**Ln = 7**, 33:8, 100 kHz) with synchronous rectification.
+- Benchmarked it against an **RCD-clamped flyback** in MATLAB/Simscape: **98.35% vs 94.81%** full-load efficiency (sim).
+- Built device and magnetics **loss models** (RDS(on) at 100 °C, switching overlap, **iGSE core loss**) in Python and MATLAB.
+- Held **ZVS across 10–100% load** and 380–410 V input; swept **14 flyback designs** to trace **53%** of its loss to the clamp.
