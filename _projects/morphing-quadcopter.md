@@ -47,5 +47,5 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 ## Highlights
 
 - Servo-folded arms narrow the width from 678 mm (O) to 432 mm (H) — −36% (calc).
-- Built for ₹11,400.
+- Built for ₹11,400 (≈ US$123).
 - Not flight-tested: simulation only.
