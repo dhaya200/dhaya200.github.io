@@ -12,14 +12,14 @@ redirect_from:
 
 <p class="hero-lead">I work on <span class="hl">EV power electronics and control</span> — converter design and loss modelling, plus the drive electronics, sensing and firmware that make hardware run.</p>
 
-**IIT Madras Summer Research Fellow '26** (Dept. of Electrical Engineering), where I studied PV-fed bidirectional EV charging. I presented an IFP 2026 paper and am first-named inventor on a published Indian patent application.
+**IIT Madras Summer Research Fellow '26** (Dept. of Electrical Engineering), where I worked on isolated DC-DC converters for EV charging. I presented an IFP 2026 paper and am first-named inventor on a published Indian patent application.
 
 Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD research** positions.
 
 <span class='anchor' id='news'></span>
 
 # News
-- *2026.07*: &nbsp;Completed the **IIT Madras Summer Fellowship Programme 2026**, Dept. of Electrical Engineering: studied PV-fed bidirectional EV charging, guided by Dr. Mahesh Kumar.
+- *2026.07*: &nbsp;Completed the **IIT Madras Summer Fellowship Programme 2026**, Dept. of Electrical Engineering, mentored by Mahesh Kumar.
 - *2026.01*: &nbsp;🎉 Patent application **"A System To Safe Corner A Motorcycle On Road Curves"** (No. 202541123666 A) was **published** by the Indian Patent Office.
 - *2026.01*: &nbsp;Presented **"Adaptive Hydraulic Suspension for Uneven Terrain"** at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad.
 
