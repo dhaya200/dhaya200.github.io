@@ -1,7 +1,7 @@
 ---
 title: "Arduino Flower Rover"
-description: "Team build for a college inauguration: I designed the Arduino Mega control PCB for a remote-operated rover with a motorised blooming flower, run over a FlySky 10-channel RC link."
-tools: [Arduino Mega, Stepper, Servo, RC Control, Custom PCB]
+description: "Team build for a college inauguration: an Arduino Mega 2560 rover with encoder odometry, BTS7960 drive and a stepper-actuated blooming flower, run over a FlySky RC link."
+tools: [Arduino Mega 2560, BTS7960, Quadrature Encoders, Stepper, FlySky RC, 3D Printing]
 order: 9
 image: images/projects/arduino-flower-rover/arduino-flower-rover-01-rover.webp
 gallery:
@@ -18,12 +18,6 @@ A team-built, remote-operated rover for a college inauguration: drive, a mechani
 ## Problem
 
 The inauguration needed a rover an operator could drive and cue live, with a flower that opens on command as the centrepiece.
-
-## Approach
-
-- Designed the control PCB around an Arduino Mega, with two drive-motor drivers and a stepper driver for the flower mechanism.
-- Integrated a logo servo (0° to 90°), RGB lighting, a humidifier and battery-temperature sensing.
-- Ran everything over a FlySky 10-channel RC link.
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/arduino-flower-rover/arduino-flower-rover-01-rover.webp" target="_blank" rel="noopener">
@@ -45,6 +39,6 @@ The inauguration needed a rover an operator could drive and cue live, with a flo
 
 ## Highlights
 
-- Arduino Mega control PCB with two drive-motor drivers and a stepper driver for the flower.
-- Logo servo, RGB lighting, humidifier and battery-temperature sensing over a 10-channel RC link.
-- Performed its full routine live at the college inauguration.
+- Developed Arduino Mega 2560 firmware mapping 2 FlySky RC channels to differential drive via dual BTS7960 drivers.
+- Implemented dual quadrature-encoder odometry computing per-wheel RPM and distance; bench-verified at ~38 RPM.
+- Built a stepper-actuated, 3D-printed blooming flower with RGB and mist effects; ran it live at a VIT inauguration.
