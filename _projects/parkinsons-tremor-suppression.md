@@ -42,6 +42,7 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 </figure>
 </div>
 
+<div class="figure-pair figure-pair--stack">
 <figure class="figure figure--fit">
   <div class="figure__frame">
     <video class="figure__media" autoplay loop muted playsinline preload="auto"><source src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-10-demo-loop.mp4" type="video/mp4"></video>
@@ -52,13 +53,19 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 </figure>
 
 <figure class="figure">
-  <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-housing-cad.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-housing-cad.webp" alt="SolidWorks model of the 3D-printed actuator housing, transparent and solid views" loading="lazy">
-  </a>
+  <div class="figure__stack">
+    <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-transparent.webp" target="_blank" rel="noopener">
+      <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-transparent.webp" alt="SolidWorks actuator housing, transparent view showing the internal coil-and-magnet channel" loading="lazy">
+    </a>
+    <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-solid.webp" target="_blank" rel="noopener">
+      <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-solid.webp" alt="SolidWorks actuator housing, solid view with strap slots" loading="lazy">
+    </a>
+  </div>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Team CAD</span> Actuator housing in SolidWorks: transparent view of the internal coil-and-magnet channel (left) and the printed shell with strap slots (right)
+    <span class="figure__kind">Team CAD</span> Actuator housing in SolidWorks: transparent view of the internal coil-and-magnet channel (top) and the printed shell with strap slots (bottom)
   </figcaption>
 </figure>
+</div>
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-09-dashboard.webp" target="_blank" rel="noopener">
