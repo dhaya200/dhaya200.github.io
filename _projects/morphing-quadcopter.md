@@ -3,7 +3,7 @@ title: "Morphing Quadcopter"
 description: "A team-designed servo-morphing quadcopter, modelled in SolidWorks and 3D-printed, with an ESP32 + GPS + IMU flight board. Simulation only, not flight-tested."
 tools: [SolidWorks, 3D Printing, ESP32, GPS, IMU, Servos, Buck Converters]
 order: 8
-image: images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph.webp
+image: images/projects/morphing-quadcopter/morphing-quadcopter-10-card-cut.webp
 youtube:
 ---
 
@@ -21,18 +21,18 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 - A Python time-domain yaw simulation and hand calculations of arm stress backed the design before the build.
 
 <figure class="figure figure--fit">
-  <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph.webp" alt="3D-printed morphing quadcopter frame with servos, motors and the flight board" loading="lazy">
+  <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph-cut.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph-cut.webp" alt="3D-printed morphing quadcopter frame with servos, motors and the flight board" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> Printed frame, left arms folded toward H. Not yet flown.
   </figcaption>
 </figure>
 
-<div class="figure-pair" style="align-items: start">
+<div class="figure-pair" style="--cell: 5 / 3">
 <figure class="figure">
-  <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board.webp" alt="Flight-controller perfboard with ESP32, GPS module, IMU and buck converters" loading="lazy">
+  <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board-cut.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board-cut.webp" alt="Flight-controller perfboard with ESP32, GPS module, IMU and buck converters" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Hardware</span> Board front: ESP32, GPS module, IMU and Mini-360 buck converters for the servo supply
@@ -40,8 +40,8 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 </figure>
 
 <figure class="figure">
-  <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-09-board-back.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-09-board-back.webp" alt="Back of the flight-controller perfboard showing hand-routed solder traces" loading="lazy">
+  <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-09-board-back-cut.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-09-board-back-cut.webp" alt="Back of the flight-controller perfboard showing hand-routed solder traces" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Hardware</span> Board back: hand-routed solder traces

@@ -4,6 +4,7 @@ description: "Final-year capstone: an ESP32-C3 streams MPU6050 gyro data over Bl
 tools: [ESP32-C3, MPU6050, Bluetooth, Voice-Coil Actuator, Simulink, IRF3205 H-Bridge]
 order: 1
 image: images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp
+image_fit: contain
 youtube:
 slides:
 ---
@@ -22,7 +23,7 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 
 ## What works
 
-<div class="figure-pair" style="align-items: start">
+<div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp" alt="Tremor-suppression glove worn on the hand, with the actuator housing strapped to the forearm" loading="lazy">

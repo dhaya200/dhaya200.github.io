@@ -15,8 +15,8 @@ An independent, self-taught project (2017–2018, age 12–13): a GPS quadcopter
 - Calibrated the sensors and radio, then planned and previewed A-to-B waypoint missions in Mission Planner that the quad flew autonomously.
 - Upgraded it several times, diagnosing and fixing battery cut-outs and flight-controller faults without outside help.
 
-<div class="figure-pair figure-pair--fit">
-<figure class="figure figure--photo">
+<div class="figure-pair">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/exor-robotics/exor-robotics-01-drone.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/exor-robotics/exor-robotics-01-drone.webp" alt="The quadcopter on the bench, photographed in 2024" loading="lazy">
   </a>
@@ -25,7 +25,7 @@ An independent, self-taught project (2017–2018, age 12–13): a GPS quadcopter
   </figcaption>
 </figure>
 
-<figure class="figure figure--photo">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/exor-robotics/exor-robotics-02-drone-held.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/exor-robotics/exor-robotics-02-drone-held.webp" alt="Holding the quadcopter during the 2017–2018 build" loading="lazy">
   </a>

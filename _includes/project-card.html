@@ -1,6 +1,6 @@
 <a class="project-card" href="{{ include.project.url | relative_url }}" data-dialog="proj-{{ include.project.slug }}">
   {% if include.project.image %}
-  <img class="project-card__media"
+  <img class="project-card__media{% if include.project.image_fit == 'contain' %} project-card__media--contain{% endif %}"
        src="{{ include.project.image | relative_url }}"
        alt="{{ include.project.title | escape }}"
        loading="lazy">

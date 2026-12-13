@@ -15,8 +15,8 @@ A personal build in two iterations: fuel delivery, manual actuation and electric
 - **Version 1**: a red-glow proof of concept that set the visual direction.
 - **Version 2**: a handheld, gun-shaped form with a manually actuated butane fuel system and an electrically heated nichrome hot-wire igniter.
 
-<div class="figure-pair figure-pair--fit">
-<figure class="figure figure--photo">
+<div class="figure-pair">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/flamethrower/flamethrower-01-flame.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/flamethrower/flamethrower-01-flame.webp" alt="Handheld device producing a visible flame outdoors" loading="lazy">
   </a>
@@ -25,7 +25,7 @@ A personal build in two iterations: fuel delivery, manual actuation and electric
   </figcaption>
 </figure>
 
-<figure class="figure figure--photo">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/flamethrower/flamethrower-02-device.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/flamethrower/flamethrower-02-device.webp" alt="Holding the handheld flame-effect device" loading="lazy">
   </a>

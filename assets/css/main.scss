@@ -148,6 +148,14 @@ h1:before, .anchor:before {
     object-fit: cover;
 }
 
+// Front matter `image_fit: contain`: show the whole photo (e.g. the full gloved
+// hand) instead of a cover-crop that cuts it off.
+.project-card__media--contain {
+    object-fit: contain;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
 .project-card__body {
     padding: 1em;
 }
@@ -416,78 +424,63 @@ body:has(dialog[open]) {
     margin-top: 0;
 }
 
+// Phone layout cutoff, used by every phone rule below.
+$phone-max: 640px;
+
+// Equal-cell media row, shared by .figure-pair and .ba: --cols equal columns at
+// every screen size; each cell's box shape comes from --cell (aspect-ratio).
+@mixin equal-cells {
+    --cols: 2;
+    --cell: 1 / 1;
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    align-items: start;
+
+    @media (max-width: $phone-max) { gap: .6em; }
+}
+
 /*
- *  Two photos side by side (stacks on narrow screens). Wrap two .figure--photo blocks.
+ *  Media side by side, on every project page and at every screen size: equal
+ *  columns, identical boxes (media letterboxed with contain), captions on one line.
+ *  Per instance: style="--cell: 5 / 3" for the box shape, --cols for the count.
+ *  Variants only change those two values (--trio) or split a cell (--stack).
  */
 .figure-pair {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    @include equal-cells;
     gap: 1.2em;
-    align-items: end;
     margin: 1.6em auto;
 
     .figure { margin: 0; }
 
-    // Mixed landscape + portrait: columns shrink to each photo's width so the
-    // pair sits together at a shared height instead of floating in half-width cells.
-    &--fit {
-        grid-template-columns: auto auto;
-        justify-content: center;
+    > .figure > .figure__frame,
+    .figure__stack { aspect-ratio: var(--cell); }
+    > .figure > .figure__frame > .figure__media,
+    .figure__stack .figure__media {
+        width: 100%;
+        height: 100%;
+        max-height: none;
+        margin: 0;
+        object-fit: contain;
     }
 
-    // Larger pair: raises the 280px photo cap so detail shots read clearly.
-    &--tall .figure--photo .figure__media { max-height: 440px; }
+    // Three same-aspect photos (e.g. build stages): each box takes the photo's own shape.
+    &--trio { --cols: 3; --cell: auto; }
 
-    // Portrait video beside a photo: at the 280px photo cap a 9:16 clip is only
-    // ~158px wide, too small to watch. Raise the shared height for these rows.
-    // Top-aligned so a two-line caption or a width-capped photo can't push the
-    // media out of line with the video.
-    &--video {
-        align-items: start;
-        .figure--photo .figure__media { max-height: 380px; }
+    // Portrait clip beside two images stacked in one column (e.g. demo loop +
+    // two CAD views): the stack is the same box as the clip, split into two rows.
+    &--stack { --cell: 3 / 4; }
+    .figure__stack {
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        gap: 12px;
+
+        .figure__frame { height: 100%; min-height: 0; }
     }
 
-    // Three same-aspect photos in one row (e.g. build stages). Each fills its
-    // column instead of the 280px photo cap, which would shrink a 9:16 crop to ~157px.
-    // Stays three-up on phones: equal crops read as one sequence; tap opens the lightbox.
-    &--trio {
-        grid-template-columns: repeat(3, 1fr);
-        align-items: start;
-
-        .figure--photo .figure__frame { width: 100%; }
-        .figure--photo .figure__media { width: 100%; max-height: none; }
-
-        @media (max-width: 640px) {
-            grid-template-columns: repeat(3, 1fr);
-            gap: .5em;
-            .figure__caption { font-size: .75em; }
-        }
+    @media (max-width: $phone-max) {
+        .figure__caption { font-size: .75em; }
+        .figure__stack { gap: 6px; }
     }
-
-    // Portrait clip beside two images stacked in one column (e.g. a demo loop
-    // + two CAD views). Each stacked image gets half the clip's height so the
-    // right column ends level with the video.
-    &--stack {
-        grid-template-columns: auto auto;
-        justify-content: center;
-        align-items: start;
-
-        > .figure .figure__media { max-height: 520px; }
-        // Long captions would size the column and push the pair apart.
-        > .figure .figure__caption { max-width: 320px; margin-left: auto; margin-right: auto; }
-
-        .figure__stack {
-            display: grid;
-            gap: 12px;
-
-            .figure__frame { width: fit-content; max-width: 100%; margin: 0 auto; }
-            // (520 - 12) / 2: the two rows end level with the clip. margin: 0 drops
-            // the theme's bottom margin on <img>, which made each frame 16px taller.
-            .figure__media { width: auto; max-width: 100%; max-height: 254px; margin: 0; }
-        }
-    }
-
-    @media (max-width: 640px) { grid-template-columns: 1fr; }
 }
 
 /*
@@ -787,16 +780,14 @@ body:has(dialog[open]) {
  *  button. Behaviour lives in assets/js/before-after.js.
  */
 .ba {
-    display: grid;
-    grid-template-columns: 1.75fr 1fr;
+    @include equal-cells;
     gap: 1em;
     margin: 1.4em 0 1.6em;
-    align-items: start;
 
     &__panel { margin: 0; display: block; }
     &__frame {
         position: relative;
-        height: 400px;
+        aspect-ratio: var(--cell);
         border-radius: 10px;
         overflow: hidden;
         background: #000;
@@ -812,14 +803,16 @@ body:has(dialog[open]) {
     }
     &__panel--before &__tag { background: #e5533d; }
     &__panel--after &__tag { background: #2f9e5e; }
-    &__live {
-        position: absolute; top: 10px; right: 10px;
-        font: 600 .7em system-ui, sans-serif; color: #fff;
-        background: rgba(0, 0, 0, .6); padding: 3px 8px; border-radius: 4px;
-        opacity: 0; transition: opacity .2s, background .2s;
+    // Plain-number countdown while "Hear the difference" runs (set by before-after.js).
+    &__count {
+        position: absolute; top: 6px; right: 12px;
+        font: 700 1.7em/1 system-ui, sans-serif; color: #fff;
+        text-shadow: 0 1px 4px rgba(0, 0, 0, .85);
+        display: none;
+        &.is-on { display: block; }
     }
-    &__panel.is-live &__live { opacity: 1; }
-    &__panel.is-quiet &__live { background: rgba(90, 90, 90, .85); color: #ddd; }
+    // Clip queued to play next: frozen on its first frame and dimmed.
+    &__panel.is-waiting video { opacity: .4; transition: opacity .3s; }
     &__panel--before.is-live &__frame { outline-color: #e5533d; }
     &__panel--after.is-live &__frame { outline-color: #2f9e5e; }
     &__panel figcaption { font-size: .8em; margin-top: .45em; opacity: .85; }
@@ -831,14 +824,7 @@ body:has(dialog[open]) {
     }
     &__hint { font-size: .75em; opacity: .7; }
 
-    @media (max-width: 640px) {
-        grid-template-columns: 1fr;
-        &__frame { height: auto; }
-    }
 }
-
-// Two portrait/square clips: equal columns instead of the wide-before split.
-@media (min-width: 641px) { .ba--even { grid-template-columns: 1fr 1fr; } }
 
 // In-page image zoom (assets/js/image-zoom.js)
 .zoom {
@@ -846,6 +832,61 @@ body:has(dialog[open]) {
     &::backdrop { background: rgba(0, 0, 0, .85); }
     img { display: block; max-width: 96vw; max-height: 90vh; width: auto; height: auto; border-radius: 6px; cursor: zoom-out; }
     p { color: #eee; text-align: center; font-size: .8em; margin: .6em 0 0; }
+}
+
+/*
+ *  Signal chain: one left-to-right row of stages joined by arrows; on phones
+ *  it becomes a vertical column with down arrows.
+ */
+.chain {
+    list-style: none;
+    margin: 1.4em 0;
+    padding: 0;
+    display: flex;
+    gap: 1.4em;
+
+    &__stage {
+        position: relative;
+        margin: 0;
+        flex: 1 1 0;
+        min-width: 0;
+        padding: .55em .7em;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        text-align: center;
+        line-height: 1.3;
+
+        b { display: block; font-size: .9em; color: var(--ink); }
+        span { display: block; font-size: .75em; color: var(--ink-soft); }
+
+        & + &::before {
+            content: "→";
+            position: absolute;
+            left: -1.1em;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--ink-faint);
+        }
+
+        &--in  { border-color: #e85a51; }
+        &--out { border-color: #54c77a; }
+    }
+
+    // Phones: one stage per line, arrows point down.
+    @media (max-width: $phone-max) {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.3em;
+
+        .chain__stage { flex: none; width: 15em; max-width: 100%; }
+        .chain__stage + .chain__stage::before {
+            content: "↓";
+            left: 50%;
+            top: -1.2em;
+            transform: translateX(-50%);
+        }
+    }
 }
 
 // Approved teal re-skin layer — imported LAST so its tokens/overrides win the cascade.

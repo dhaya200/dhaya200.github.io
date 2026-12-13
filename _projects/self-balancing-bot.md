@@ -14,7 +14,7 @@ A two-wheeled self-balancing robot: an inverted pendulum that stays upright by d
 Left alone, a two-wheeled body falls over. Keeping it balanced means sensing the tilt angle fast and correcting it continuously by driving the wheels the right way.
 
 <div class="figure-pair">
-<figure class="figure figure--photo">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/self-balancing-bot/self-balancing-bot-04-topview.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/self-balancing-bot/self-balancing-bot-04-topview.webp" alt="Top view of the robot showing the Arduino Uno, ribbon wiring and two wheels" loading="lazy">
   </a>
@@ -22,7 +22,7 @@ Left alone, a two-wheeled body falls over. Keeping it balanced means sensing the
     <span class="figure__kind">Prototype</span> Top view: Arduino Uno controller and wiring
   </figcaption>
 </figure>
-<figure class="figure figure--photo">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp" alt="Two-wheel self-balancing robot standing upright on a tiled floor" loading="lazy">
   </a>

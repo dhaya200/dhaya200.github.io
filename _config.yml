@@ -79,6 +79,7 @@ exclude:
   - SLIDES-TODO.md
   - docs
   - google_scholar_crawler
+  - tests
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

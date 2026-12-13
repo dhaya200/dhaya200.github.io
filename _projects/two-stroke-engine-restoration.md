@@ -9,7 +9,7 @@ youtube:
 
 Solo project over two days in December 2024: a gearless two-stroke engine pulled from an old TVS XL scooter, taken apart, rebuilt and run on a bench rig.
 
-<div class="ba ba--even">
+<div class="ba">
   <figure class="ba__panel ba__panel--before">
     <div class="ba__frame"><video muted loop playsinline autoplay preload="auto" poster="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-before-short-poster.webp"><source src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-before-short.mp4" type="video/mp4"></video>
       <span class="ba__tag">Before</span></div>
@@ -47,16 +47,16 @@ The engine fired but ran rough. It managed one run of about half a minute, then 
 
 **3 · Rebuild and repaint.** Slid the cylinder back over the ringed piston onto the four studs, on a sealed base, then painted the whole engine black.
 
-<div class="figure-pair figure-pair--fit figure-pair--video">
+<div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown-cut.webp" alt="Engine torn down: carbon-black piston on the studs, rusted cylinder beside it" loading="lazy" style="max-height: 380px">
+    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown-cut.webp" alt="Engine torn down: carbon-black piston on the studs, rusted cylinder beside it" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">1 · Teardown</span> Carbon-black piston on the studs, rusted cylinder beside it
   </figcaption>
 </figure>
-<figure class="figure figure--photo">
+<figure class="figure">
   <div class="figure__frame">
     <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-06-rebuild.gif" alt="Hand sliding the painted cylinder over the cleaned, ringed piston onto the studs and base seal" loading="lazy">
   </div>
@@ -68,10 +68,10 @@ The engine fired but ran rough. It managed one run of about half a minute, then 
 
 **4 · Commission.** Ran it off the frame on a bench rig: a funnel above the engine feeding fuel by gravity through a clear line to the carburettor, an external ignition coil with crimped wiring, and the kick-start.
 
-<div class="figure-pair figure-pair--fit figure-pair--video">
+<div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-09-fuel-rig.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-09-fuel-rig.webp" alt="Repainted engine with a funnel above it feeding fuel through a clear line to the carburettor" loading="lazy" style="max-height: 380px">
+    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-09-fuel-rig.webp" alt="Repainted engine with a funnel above it feeding fuel through a clear line to the carburettor" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">4 · Rig</span> Gravity feed: funnel above, clear line down to the carburettor
@@ -79,7 +79,7 @@ The engine fired but ran rough. It managed one run of about half a minute, then 
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running-cut.webp" alt="Carburettor, fuel line, ignition coil and crimped wiring on the repainted engine" loading="lazy" style="max-height: 380px">
+    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running-cut.webp" alt="Carburettor, fuel line, ignition coil and crimped wiring on the repainted engine" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">4 · Rig</span> Carburettor, ignition coil and crimped wiring

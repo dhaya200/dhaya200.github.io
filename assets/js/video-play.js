@@ -34,10 +34,38 @@
     });
   });
 
+  // 4. Muted autoplay loops inside a popup (not the .ba before/after clips, which
+  //    before-after.js drives): held paused at frame 0 while the popup is closed, and
+  //    restarted from the beginning each time it opens. Otherwise every popup's clips
+  //    play hidden in the background, and the browser may stall or drop them.
+  //    <dialog> has no `open` event, so watch its `open` attribute.
+  var loopsIn = function (dlg) {
+    return Array.prototype.filter.call(dlg.querySelectorAll('video[autoplay]:not([controls])'),
+      function (v) { return !v.closest('.ba'); });
+  };
+  var restart = function (v) {
+    v.loop = true; v.currentTime = 0;
+    var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
+  };
+  var hold = function (v) { v.pause(); v.currentTime = 0; };
+
   document.querySelectorAll('dialog').forEach(function (dlg) {
+    var loops = loopsIn(dlg);
+    if (!dlg.open) loops.forEach(hold);
+
+    // Safety net: if a loop ever ends instead of wrapping, start it again.
+    loops.forEach(function (v) {
+      v.addEventListener('ended', function () { if (dlg.open) restart(v); });
+    });
+
+    new MutationObserver(function () {
+      if (dlg.open) loops.forEach(restart);
+    }).observe(dlg, { attributes: true, attributeFilter: ['open'] });
+
     dlg.addEventListener('close', function () {
-      // Only players with controls (the ones with sound); muted autoplay loops keep looping.
+      // Players with controls (the ones with sound) just pause; loops rewind to frame 0.
       dlg.querySelectorAll('video[controls]').forEach(function (v) { if (!v.paused) v.pause(); });
+      loops.forEach(hold);
     });
   });
 })();

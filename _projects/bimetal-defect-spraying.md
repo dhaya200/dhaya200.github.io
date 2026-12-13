@@ -22,7 +22,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 - Interfaced the inspection cameras with an NVIDIA Jetson Xavier, routing detections via LabVIEW to 4 solenoid spray valves.
 
 <div class="figure-pair">
-<figure class="figure figure--photo">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" alt="Arduino UNO R4 WiFi wired to the relay stage" loading="lazy">
   </a>
@@ -30,7 +30,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
     <span class="figure__kind">Hardware</span> Arduino UNO R4 WiFi wired to the 8-channel relay stage
   </figcaption>
 </figure>
-<figure class="figure figure--photo">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp" alt="Open control enclosure with power supply, relay stage, DIN terminals and Arduino" loading="lazy">
   </a>
@@ -45,8 +45,8 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 - Part of the team that restored a non-working defect-marking system on a bimetal-strip production line.
 - Jetson → LabVIEW → Arduino UNO R4 chain fires four solenoid valves that ink-mark discoloured areas.
 
-<div class="figure-pair">
-<figure class="figure figure--photo">
+<div class="figure-pair" style="--cell: 16 / 9">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-04-line.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-04-line.webp" alt="The bimetal-strip production line with the marking station" loading="lazy">
   </a>
@@ -54,7 +54,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
     <span class="figure__kind">Field</span> The marking station on the bimetal-strip production line, Chennai
   </figcaption>
 </figure>
-<figure class="figure figure--photo">
+<figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-03-relay.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-03-relay.webp" alt="Solid-state relay on a WAGO DIN-rail base" loading="lazy">
   </a>
