@@ -7,7 +7,7 @@ image: images/projects/two-stroke-engine-restoration/two-stroke-engine-restorati
 youtube:
 ---
 
-An independent project (Dec 2024) restoring a rough-running two-stroke gearless engine from an older TVS XL: full teardown to a sustained run.
+Solo project over two days in December 2024: a gearless two-stroke engine pulled from an old TVS XL scooter, taken apart, rebuilt and run on a bench rig.
 
 <div class="ba ba--even">
   <figure class="ba__panel ba__panel--before">
@@ -26,75 +26,82 @@ An independent project (Dec 2024) restoring a rough-running two-stroke gearless 
   </div>
 </div>
 
-## My contributions
-
-- Restored a rough-running, repeatedly stalling gearless TVS XL two-stroke engine through full teardown, top-end rebuild and bench testing.
-- Decarbonised the piston and cylinder, reseated the ringed piston on a sealed base and repainted the entire engine.
-- Commissioned it on an off-frame rig with gravity-fed fuel and ignition wiring, achieving a 30 s+ throttle-responsive run.
-
 ## Problem
 
-The engine would start but ran rough and stalled within seconds, so it couldn't hold a run. Getting it back meant stripping it down, cleaning the top end and rebuilding it correctly.
+The engine fired but ran rough. It managed one run of about half a minute, then kept stalling within a few seconds of every restart. The outside showed its age: rusted cylinder fins and a crankcase caked in grime.
 
-<div class="figure-pair figure-pair--fit figure-pair--video">
-<figure class="figure figure--photo">
-  <div class="figure__frame">
-    <video class="figure__media" controls playsinline preload="none" poster="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before-poster.webp"><source src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before.mp4" type="video/mp4"></video>
-  </div>
-  <figcaption class="figure__caption">
-    <span class="figure__kind">Before</span> Starts but stalls within seconds, again and again (sound on)
-  </figcaption>
-</figure>
-<figure class="figure figure--photo">
-  <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before-engine.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before-engine.webp" alt="Unrestored engine on the test bucket: rusted cylinder fins, grimy crankcase, carburettor and wiring" loading="lazy">
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before-engine-cut.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before-engine-cut.webp" alt="Unrestored engine: rusted cylinder fins, grimy crankcase, ignition coil and wiring" loading="lazy" style="max-height: 320px">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Before</span> Rusted cylinder and grimy crankcase before the rebuild
+    <span class="figure__kind">Before</span> Rusted cylinder and grimy crankcase
   </figcaption>
 </figure>
-</div>
+
+## Approach
+
+**1 · Teardown.** Pulled the cylinder off the studs to expose the piston. The crown and skirt were black with carbon, and the cylinder bore and fins were rusted.
+
+**2 · Clean.** Decarbonised the piston and cylinder back to bare metal and washed the crankcase.
+
+**3 · Rebuild and repaint.** Slid the cylinder back over the ringed piston onto the four studs, on a sealed base, then painted the whole engine black.
 
 <div class="figure-pair figure-pair--fit figure-pair--video">
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown-cut.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown-cut.webp" alt="Engine torn down: carbon-black piston on the studs, rusted cylinder beside it" loading="lazy" style="max-height: 380px">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">1 · Teardown</span> Carbon-black piston on the studs, rusted cylinder beside it
+  </figcaption>
+</figure>
 <figure class="figure figure--photo">
   <div class="figure__frame">
     <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-06-rebuild.gif" alt="Hand sliding the painted cylinder over the cleaned, ringed piston onto the studs and base seal" loading="lazy">
   </div>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Rebuild</span> Cylinder refitted over the cleaned, ringed piston on a sealed base
-  </figcaption>
-</figure>
-<figure class="figure figure--photo">
-  <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown.webp" alt="Engine torn down with cylinder and piston exposed" loading="lazy">
-  </a>
-  <figcaption class="figure__caption">
-    <span class="figure__kind">Teardown</span> Engine stripped down, cylinder and piston exposed for inspection
+    <span class="figure__kind">3 · Rebuild</span> Painted cylinder going back over the now bare-metal piston
   </figcaption>
 </figure>
 </div>
 
+**4 · Commission.** Ran it off the frame on a bench rig: a funnel above the engine feeding fuel by gravity through a clear line to the carburettor, an external ignition coil with crimped wiring, and the kick-start.
+
 <div class="figure-pair figure-pair--fit figure-pair--video">
-<figure class="figure figure--photo">
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-09-fuel-rig.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-09-fuel-rig.webp" alt="Repainted engine with a funnel above it feeding fuel through a clear line to the carburettor" loading="lazy" style="max-height: 380px">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">4 · Rig</span> Gravity feed: funnel above, clear line down to the carburettor
+  </figcaption>
+</figure>
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running-cut.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running-cut.webp" alt="Carburettor, fuel line, ignition coil and crimped wiring on the repainted engine" loading="lazy" style="max-height: 380px">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">4 · Rig</span> Carburettor, ignition coil and crimped wiring
+  </figcaption>
+</figure>
+</div>
+
+## Result
+
+The rebuilt engine held a continuous run of more than 30 seconds, revving up and down cleanly as the throttle was worked.
+
+<figure class="figure figure--fit">
   <div class="figure__frame">
-    <video class="figure__media" controls playsinline preload="none" poster="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-07-after-poster.webp"><source src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-07-after.mp4" type="video/mp4"></video>
+    <video class="figure__media" controls playsinline preload="none" poster="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-07-after-poster.webp" style="max-height: 480px"><source src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-07-after.mp4" type="video/mp4"></video>
   </div>
   <figcaption class="figure__caption">
     <span class="figure__kind">After</span> Runs continuously, revving up and down on the throttle (sound on)
   </figcaption>
 </figure>
-<figure class="figure figure--photo">
-  <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running.webp" alt="Reassembled engine with carburettor and wiring, set up to run" loading="lazy">
-  </a>
-  <figcaption class="figure__caption">
-    <span class="figure__kind">Restored</span> Reassembled engine with carburettor, fuel line and wiring — back in running condition
-  </figcaption>
-</figure>
-</div>
 
 ## Highlights
 
-- Rebuilt a stalling two-stroke engine end to end, solo.
-- Full strip, clean and reassembly of the top-end and fuelling.
-- Returned the engine to a sustained, throttle-responsive run on the bench.
+- Restored a rough-running, repeatedly stalling gearless TVS XL two-stroke engine through full teardown, top-end rebuild and bench testing.
+- Decarbonised the piston and cylinder, reseated the ringed piston on a sealed base and repainted the entire engine.
+- Commissioned it on an off-frame rig with gravity-fed fuel and ignition wiring, achieving a 30 s+ throttle-responsive run.
