@@ -5,7 +5,7 @@ tools: [NVIDIA Jetson Xavier, LabVIEW, Arduino UNO R4, Inspection Cameras, Solen
 order: 2
 image: images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp
 gallery:
-demo: soon
+demo:
 youtube:
 ---
 
