@@ -20,21 +20,22 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 - Built the flight-controller board on perfboard: an ESP32 with GPS and an IMU, with buck converters on the servo supply.
 - A Python time-domain yaw simulation and hand calculations of arm stress backed the design before the build.
 
-<figure class="figure figure--photo">
+<figure class="figure figure--fit">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph.webp" alt="3D-printed morphing quadcopter frame with servos, motors and the flight board" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Prototype</span> 3D-printed frame with a servo at each arm root and ESCs on the arms, posed with the left arms folded toward H. Not yet flown.
+    <span class="figure__kind">Prototype</span> Printed frame, left arms folded toward H. Not yet flown.
   </figcaption>
 </figure>
 
+<div class="figure-pair" style="align-items: start">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board.webp" alt="Flight-controller perfboard with ESP32, GPS module, IMU and buck converters" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Hardware</span> Flight-controller board: ESP32, GPS module, IMU and Mini-360 buck converters for the servo supply
+    <span class="figure__kind">Hardware</span> Board front: ESP32, GPS module, IMU and Mini-360 buck converters for the servo supply
   </figcaption>
 </figure>
 
@@ -43,9 +44,10 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
     <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-09-board-back.webp" alt="Back of the flight-controller perfboard showing hand-routed solder traces" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Hardware</span> Back of the board: hand-routed solder traces
+    <span class="figure__kind">Hardware</span> Board back: hand-routed solder traces
   </figcaption>
 </figure>
+</div>
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-10-width-vs-fold.webp" target="_blank" rel="noopener">

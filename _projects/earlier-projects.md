@@ -19,9 +19,29 @@ ToxiGuard, a team project: a low-cost device that monitors for toxic gases and w
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/earlier-projects/earlier-projects-01-gas-detector.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/earlier-projects/earlier-projects-01-gas-detector.webp" alt="ToxiGuard low-cost gas detector breadboard prototype" loading="lazy">
+    <img class="figure__media" src="/images/projects/earlier-projects/earlier-projects-01-gas-detector.webp" alt="ToxiGuard breadboard prototype with two MQ gas sensors and a lit character LCD, beside the team's perfboards" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Prototype</span> ToxiGuard gas monitor: breadboard prototype with sensor, display and LED warning
+    <span class="figure__kind">Prototype</span> Breadboard build: two MQ sensors, ATmega328P and character LCD, with the team's perfboards alongside
   </figcaption>
 </figure>
+
+<div class="figure-pair">
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/earlier-projects/earlier-projects-03-block-diagram.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/earlier-projects/earlier-projects-03-block-diagram.webp" alt="Hand-drawn block diagram: MQ sensor analog input to ATmega328P, driving an LCD display and indicators" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Diagram</span> MQ sensor → ATmega328P → LCD and indicators
+  </figcaption>
+</figure>
+
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/earlier-projects/earlier-projects-04-circuit-diagram.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/earlier-projects/earlier-projects-04-circuit-diagram.webp" alt="Hand-drawn circuit diagram: 12 V input through a 7805 regulator, ATmega328P with 16 MHz crystal, 16-pin LCD and MQ sensor" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Schematic</span> 12 V → 7805 rail, 16 MHz ATmega328P, 16-pin LCD and MQ sensor
+  </figcaption>
+</figure>
+</div>

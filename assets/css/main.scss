@@ -417,6 +417,54 @@ body:has(dialog[open]) {
 }
 
 /*
+ *  Two photos side by side (stacks on narrow screens). Wrap two .figure--photo blocks.
+ */
+.figure-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2em;
+    align-items: end;
+    margin: 1.6em auto;
+
+    .figure { margin: 0; }
+
+    // Mixed landscape + portrait: columns shrink to each photo's width so the
+    // pair sits together at a shared height instead of floating in half-width cells.
+    &--fit {
+        grid-template-columns: auto auto;
+        justify-content: center;
+    }
+
+    // Portrait video beside a photo: at the 280px photo cap a 9:16 clip is only
+    // ~158px wide, too small to watch. Raise the shared height for these rows.
+    // Top-aligned so a two-line caption or a width-capped photo can't push the
+    // media out of line with the video.
+    &--video {
+        align-items: start;
+        .figure--photo .figure__media { max-height: 380px; }
+    }
+
+    // Three same-aspect photos in one row (e.g. build stages). Each fills its
+    // column instead of the 280px photo cap, which would shrink a 9:16 crop to ~157px.
+    // Stays three-up on phones: equal crops read as one sequence; tap opens the lightbox.
+    &--trio {
+        grid-template-columns: repeat(3, 1fr);
+        align-items: start;
+
+        .figure--photo .figure__frame { width: 100%; }
+        .figure--photo .figure__media { width: 100%; max-height: none; }
+
+        @media (max-width: 640px) {
+            grid-template-columns: repeat(3, 1fr);
+            gap: .5em;
+            .figure__caption { font-size: .75em; }
+        }
+    }
+
+    @media (max-width: 640px) { grid-template-columns: 1fr; }
+}
+
+/*
  *  Inline media figure — one primitive, placed inline in any markdown body.
  *  Renders a real image/video/embed, or a self-documenting "planned" frame.
  */
@@ -434,6 +482,40 @@ body:has(dialog[open]) {
     }
 
     a.figure__frame { cursor: zoom-in; }
+
+    // Big play overlay added by assets/js/video-play.js (native control is tiny).
+    &__frame--player { position: relative; }
+
+    &__play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 72px;
+        height: 72px;
+        margin: -36px 0 0 -36px;
+        border: 0;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, .55);
+        cursor: pointer;
+        transition: transform .15s ease, background .15s ease;
+
+        // play triangle
+        &::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            margin: -14px 0 0 -8px;
+            border-style: solid;
+            border-width: 14px 0 14px 24px;
+            border-color: transparent transparent transparent #fff;
+        }
+
+        &:hover,
+        &:focus-visible { background: rgba(0, 0, 0, .75); transform: scale(1.08); }
+    }
+
+    &__frame--player.is-playing &__play { display: none; }
 
     &__media {
         display: block;
@@ -458,6 +540,17 @@ body:has(dialog[open]) {
             max-width: 100%;
             max-height: 280px;
         }
+    }
+
+    // FIT — frame hugs the media's own aspect (e.g. a 4:3 clip), no side bars.
+    &--fit {
+        .figure__frame {
+            width: fit-content;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+        .figure__media { width: auto; max-width: 100%; }
     }
 
     &__frame--video {
