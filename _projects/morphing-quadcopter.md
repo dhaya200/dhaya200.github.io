@@ -46,6 +46,6 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 
 ## Highlights
 
-- Servo-folded arms narrow the width from 678 mm (O) to 432 mm (H) — −36% (calc).
-- Built for ₹11,400 (≈ US$123).
-- Not flight-tested: simulation only.
+- Engineered a direct-drive servo-morphing quadcopter in SolidWorks, narrowing its width 36% (678 → 432 mm) from X to H layout.
+- Built an ESP32 flight-controller board integrating GPS, an IMU and buck-converter servo rails on a 3D-printed airframe.
+- Simulated a 1.0 s synchronised morph ramp that cut worst-case yaw disturbance 40× (1.6° → 0.04°) under a 50 ms servo lag.
