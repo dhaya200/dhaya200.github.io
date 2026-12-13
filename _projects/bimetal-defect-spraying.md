@@ -1,5 +1,5 @@
 ---
-title: "Camera-Based Defect-Marking Line Restoration"
+title: "Camera-Based System Restoration | Bimetal Manufacturer"
 description: "Industrial team project restoring a non-working defect-marking system on a bimetal-strip line in Chennai: I assembled and wired the inspection sensors and interfaced the cameras with a Jetson Xavier."
 tools: [NVIDIA Jetson Xavier, LabVIEW, Arduino UNO R4, Inspection Cameras, Solenoid Valves]
 order: 2
