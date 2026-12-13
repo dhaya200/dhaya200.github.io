@@ -5,7 +5,6 @@ tools: [NVIDIA Jetson Xavier, LabVIEW, Arduino UNO R4, Inspection Cameras, Solen
 order: 2
 image: images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp
 gallery:
-  - { src: images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team.webp, caption: "The team wiring the marking station on the line" }
 demo: soon
 youtube:
 ---
@@ -64,3 +63,12 @@ The line's camera-based defect-marking system had stopped working, so discoloure
   </figcaption>
 </figure>
 </div>
+
+<figure class="figure figure--photo">
+  <div class="figure__frame">
+    <video class="figure__media" autoplay loop muted playsinline preload="auto" poster="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team.webp"><source src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team-timelapse.webm" type="video/webm"></video>
+  </div>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Team</span> Eight minutes of the team wiring the station, at 10× speed
+  </figcaption>
+</figure>
