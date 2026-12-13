@@ -19,7 +19,7 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD resear
 <span class='anchor' id='news'></span>
 
 # News
-- *2026.07*: &nbsp;Completed the **IIT Madras Summer Fellowship Programme 2026**, Dept. of Electrical Engineering, mentored by Mahesh Kumar.
+- *2026.07*: &nbsp;Completed the **IIT Madras Summer Fellowship Programme 2026**, Dept. of Electrical Engineering, mentored by Dr. Magesh Kumar.
 - *2026.01*: &nbsp;🎉 Patent application **"A System To Safe Corner A Motorcycle On Road Curves"** (No. 202541123666 A) was **published** by the Indian Patent Office.
 - *2026.01*: &nbsp;Presented **"Adaptive Hydraulic Suspension for Uneven Terrain"** at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad.
 

@@ -7,22 +7,48 @@ summary:
   - "Designed a 400 V→48 V, 300 W half-bridge LLC converter (Ln = 7, 33:8, 100 kHz) with synchronous rectification"
   - "Benchmarked it against an RCD-clamped flyback in MATLAB/Simscape: 98.35% vs 94.81% full-load efficiency (sim)"
   - "Built device and magnetics loss models (RDS(on) at 100 °C, switching overlap, iGSE core loss) in Python and MATLAB"
-  - "Held ZVS across 10–100% load and 380–410 V input; swept 14 flyback designs to trace 53% of its loss to the clamp"
+  - "Met the ZVS charge condition at all six loads (10–100%); swept 14 flyback designs and traced 53% of its loss to the RCD clamp"
 tools: [MATLAB/Simscape Electrical, Python, LLC Resonant Converter, Flyback, ZVS, Loss Modelling, EV Charging]
 order: 1
 image:
-gallery:
-  - { src: images/projects/iit-madras-research-intern/iit-madras-research-intern-05-certificate.webp, caption: "Summer Fellowship Programme 2026 certificate, IIT Madras" }
-  - { src: images/projects/iit-madras-research-intern/iit-madras-01-efficiency.webp, caption: "Efficiency vs load, 400 V → 48 V: LLC 98.35% vs flyback 94.81% at full load (sim)" }
-  - { src: images/projects/iit-madras-research-intern/iit-madras-04-loss.webp, caption: "Loss breakdown at 300 W: LLC 5.05 W vs flyback 16.46 W, 8.71 W of it in the RCD clamp (sim)" }
-  - { src: images/projects/iit-madras-research-intern/iit-madras-02-model.webp, caption: "Half-bridge LLC model in MATLAB/Simscape Electrical" }
-  - { src: images/projects/iit-madras-research-intern/iit-madras-03-waveforms.webp, caption: "LLC at 300 W: half-bridge node, tank current with the magnetizing current that gives ZVS, resonant-capacitor voltage, 48 V output (sim)" }
-  - { src: images/projects/iit-madras-research-intern/iit-madras-07-flyback.webp, caption: "Flyback at 300 W: hard-switched node with clamp plateau, primary and secondary currents, 48 V output (sim)" }
-  - { src: images/projects/iit-madras-research-intern/iit-madras-06-flux.webp, caption: "Transformer core flux at 300 W: LLC ±97 mT bipolar vs flyback 61–233 mT DC-biased (sim)" }
 youtube:
 ---
+
+Mentor: **Dr. Magesh Kumar** · <a href="/images/projects/iit-madras-research-intern/iit-madras-research-intern-05-certificate.webp" target="_blank" rel="noopener">Fellowship certificate</a> (name printed as "Mahesh Kumar")
+
+**98.35% vs 94.81%** full-load efficiency · **3.3×** less loss at 300 W · RCD clamp = **53%** of the flyback's loss
 
 - Designed a **400 V→48 V, 300 W half-bridge LLC** converter (**Ln = 7**, 33:8, 100 kHz) with synchronous rectification.
 - Benchmarked it against an **RCD-clamped flyback** in MATLAB/Simscape: **98.35% vs 94.81%** full-load efficiency (sim).
 - Built device and magnetics **loss models** (RDS(on) at 100 °C, switching overlap, **iGSE core loss**) in Python and MATLAB.
-- Held **ZVS across 10–100% load** and 380–410 V input; swept **14 flyback designs** to trace **53%** of its loss to the clamp.
+- Met the **ZVS charge condition at all six loads (10–100%)**; swept **14 flyback designs** and traced **53%** of its loss to the RCD clamp.
+
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/iit-madras-research-intern/iit-madras-01-efficiency.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-01-efficiency.webp" alt="Efficiency vs load from 10 to 100% of 300 W: LLC 92.96 to 98.35%, flyback 82.60 to 94.81%, with Python reference lines and a 96% target" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Simulink</span> Efficiency vs load, 400 V → 48 V
+  </figcaption>
+</figure>
+
+<div class="figure-pair" style="--cell: 19 / 10">
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/iit-madras-research-intern/iit-madras-04-loss.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-09-loss-summary.webp" alt="Loss at 300 W, grouped: LLC 5.05 W in total; flyback 16.46 W, of which 8.71 W in the RCD clamp. Opens the full per-component breakdown" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Simulink</span> Loss at 300 W
+  </figcaption>
+</figure>
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/iit-madras-research-intern/iit-madras-08-gain.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-08-gain.webp" alt="LLC tank voltage gain (first-harmonic approximation) vs normalised frequency at 10, 50 and 100% load, Ln = 7, gain 0.99 at 400 V" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Design</span> LLC gain, Ln = 7
+  </figcaption>
+</figure>
+</div>
+
+*Simulation study: ideal switches with datasheet-based switching and core losses, steady-state operating points (no control loop), no hardware.*
