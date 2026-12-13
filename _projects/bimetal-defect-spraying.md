@@ -69,6 +69,6 @@ The line's camera-based defect-marking system had stopped working, so discoloure
     <video class="figure__media" autoplay loop muted playsinline preload="auto" poster="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team.webp"><source src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team-timelapse.webm" type="video/webm"></video>
   </div>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Team</span> Eight minutes of the team wiring the station, at 10× speed
+    <span class="figure__kind">Team</span> The team wiring the station, at 10× speed
   </figcaption>
 </figure>
