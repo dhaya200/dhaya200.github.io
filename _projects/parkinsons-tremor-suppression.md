@@ -5,7 +5,7 @@ tools: [ESP32-C3, MPU6050, Bluetooth, Voice-Coil Actuator, Simulink, IRF3205 H-B
 order: 1
 image: images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp
 youtube:
-slides: soon
+slides:
 ---
 
 Final-year capstone, team of 3 (guide: Dr. Karunamurthy K), Aug 2026 to present: a wearable glove that senses hand tremor and drives a voice-coil actuator against it. My part is the electronics: the ESP32-C3 Bluetooth link, the voice coil, the drive calculations and the glove's control board.
