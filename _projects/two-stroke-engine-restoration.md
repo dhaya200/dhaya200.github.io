@@ -9,6 +9,29 @@ youtube:
 
 An independent project (Dec 2024) restoring a rough-running two-stroke gearless engine from an older TVS XL: full teardown to a sustained run.
 
+<div class="ba ba--even">
+  <figure class="ba__panel ba__panel--before">
+    <div class="ba__frame"><video muted loop playsinline autoplay preload="auto" poster="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-before-short-poster.webp"><source src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-before-short.mp4" type="video/mp4"></video>
+      <span class="ba__tag">Before</span></div>
+    <figcaption>Before: fires, then stalls</figcaption>
+  </figure>
+  <figure class="ba__panel ba__panel--after">
+    <div class="ba__frame"><video muted loop playsinline autoplay preload="auto" poster="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-after-short-poster.webp"><source src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-after-short.mp4" type="video/mp4"></video>
+      <span class="ba__tag">After</span></div>
+    <figcaption>After: sustained, throttle-responsive run</figcaption>
+  </figure>
+  <div class="ba__bar">
+    <button type="button" class="ba__btn">🔊 Hear the difference</button>
+    <span class="ba__hint">Plays before, then after, with the engine’s sound.</span>
+  </div>
+</div>
+
+## My contributions
+
+- Restored a rough-running, repeatedly stalling gearless TVS XL two-stroke engine through full teardown, top-end rebuild and bench testing.
+- Decarbonised the piston and cylinder, reseated the ringed piston on a sealed base and repainted the entire engine.
+- Commissioned it on an off-frame rig with gravity-fed fuel and ignition wiring, achieving a 30 s+ throttle-responsive run.
+
 ## Problem
 
 The engine would start but ran rough and stalled within seconds, so it couldn't hold a run. Getting it back meant stripping it down, cleaning the top end and rebuilding it correctly.
@@ -31,12 +54,6 @@ The engine would start but ran rough and stalled within seconds, so it couldn't 
   </figcaption>
 </figure>
 </div>
-
-## Approach
-
-- Restored a rough-running, repeatedly stalling gearless TVS XL two-stroke engine through full teardown, top-end rebuild and bench testing.
-- Decarbonised the piston and cylinder, reseated the ringed piston on a sealed base and repainted the entire engine.
-- Commissioned it on an off-frame rig with gravity-fed fuel and ignition wiring, achieving a 30 s+ throttle-responsive run.
 
 <div class="figure-pair figure-pair--fit figure-pair--video">
 <figure class="figure figure--photo">
