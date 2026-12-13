@@ -8,7 +8,6 @@ gallery:
   - { src: images/projects/morphing-quadcopter/morphing-quadcopter-05-top.webp, caption: "Top view in the wide O formation with propeller discs" }
   - { src: images/projects/morphing-quadcopter/morphing-quadcopter-03-arm.webp, caption: "Arm detail — C-bracket root coupled directly to the servo horn" }
   - { src: images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board.webp, caption: "Flight-controller board: ESP32 with GPS and IMU, and buck converters for the servo rails" }
-  - { src: images/projects/morphing-quadcopter/morphing-quadcopter-04-board.webp, caption: "Custom flight-controller and power board" }
   - { src: images/projects/morphing-quadcopter/morphing-quadcopter-06-compact.webp, caption: "Built frame — servo-driven arm joints around the flight board" }
 youtube:
 ---
