@@ -21,13 +21,13 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 - Wired and commissioned a 24 V DIN-rail control panel with an Arduino UNO R4 WiFi, an 8-channel relay/SSR stage and an SMPS.
 - Interfaced the inspection cameras with an NVIDIA Jetson Xavier, routing detections via LabVIEW to 4 solenoid spray valves.
 
-<div class="figure-pair">
+<div class="figure-pair" style="--cell: 11 / 8">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" target="_blank" rel="noopener">
     <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" alt="Arduino UNO R4 WiFi wired to the relay stage" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Hardware</span> Arduino UNO R4 WiFi wired to the 8-channel relay stage
+    <span class="figure__kind">Hardware</span> Arduino UNO R4 WiFi to the relay stage
   </figcaption>
 </figure>
 <figure class="figure">
@@ -35,7 +35,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
     <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp" alt="Open control enclosure with power supply, relay stage, DIN terminals and Arduino" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Control</span> Control enclosure: SMPS, relay stage and Arduino
+    <span class="figure__kind">Control</span> Enclosure: SMPS, relay stage, Arduino
   </figcaption>
 </figure>
 </div>
