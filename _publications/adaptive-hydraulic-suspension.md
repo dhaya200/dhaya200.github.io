@@ -12,7 +12,7 @@ image:
 youtube:
 ---
 
-<a href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-03-certificate.webp" target="_blank" rel="noopener">Presentation certificate</a> · <a href="https://people.iitism.ac.in/~mbc/press%20release/IFP%202026%20Inaugurated%20at%20IIT%20(ISM)%20Dhanbad%20with%20Strong%20Industry%E2%80%93Academia%20Participation.pdf" target="_blank" rel="noopener">Conference press release (IIT ISM)</a>
+<a href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-03-certificate.webp" target="_blank" rel="noopener">Presentation certificate</a> · <a href="https://thejharkhandstory.co.in/iit-ism-dhanbad-signs-two-mous-on-fluid-power-research-as-ifp-2026-begins/" target="_blank" rel="noopener">Conference news coverage</a>
 
 **Presenting author** · Paper ID 77 · **revised after major peer review** · simulation study
 
