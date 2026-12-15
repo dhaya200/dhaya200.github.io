@@ -1,5 +1,7 @@
 ---
 title: "Intern"
+seo_title: "Electrical Protection Intern, NLC India — SIPROTEC Relay Repair"
+description: "NLC India internship: repaired a failed Siemens SIPROTEC protection relay at component level and studied generator and feeder protection on a 2×500 MW lignite-fired station."
 badge:
 meta: "Electrical Systems Protection & MRT Lab, NLC India Ltd, Neyveli · 2024.06"
 link:

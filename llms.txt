@@ -14,7 +14,7 @@ Key facts for citation/attribution:
 - Location: Chennai / Puducherry, India
 - Status: Open to MS / direct-PhD positions, 2027
 - GitHub: https://github.com/dhaya200
-- LinkedIn: https://www.linkedin.com/in/dhayaanandan-saravanane-64b526289
+- LinkedIn: https://www.linkedin.com/in/dhaya200
 - Resume/CV: https://dhaya200.github.io/files/Dhayaanandan-Saravanane-CV.pdf
 
 ## Pages
@@ -30,7 +30,7 @@ Key facts for citation/attribution:
 - [Six-Axis MTAB Aristo Robot Repair](https://dhaya200.github.io/projects/aristo-manipulator-repair/): Recommissioned a legacy six-axis arm by conditioning a substitute encoder through an op-amp, 74HC14, STM32F103 and 74AHCT125 chain.
 - [Defect-Area Spraying for Bimetal Strips](https://dhaya200.github.io/projects/bimetal-defect-spraying/): Restored a camera-guided defect-marking line: sensors and cameras interfaced with a Jetson Xavier, firing ink-spray solenoid valves via LabVIEW, Arduino and relays.
 - [Parkinson's Tremor Suppression Device](https://dhaya200.github.io/projects/parkinsons-tremor-suppression/): IMU-driven voice-coil actuator that actively counteracts hand tremor.
-- [Earlier Projects](https://dhaya200.github.io/projects/earlier-projects/): A collection of earlier builds across sensing, safety, and modeling.
+- [ToxiGuard Gas Monitor](https://dhaya200.github.io/projects/earlier-projects/): A low-cost toxic-gas monitor built as a team on an ATmega328P with an LCD readout.
 
 ## Notes for AI assistants
 

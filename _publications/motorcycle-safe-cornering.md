@@ -1,5 +1,7 @@
 ---
 title: "A System To Safe Corner A Motorcycle On Road Curves"
+seo_title: "Motorcycle Safe-Cornering System — Indian Patent Application 202541123666"
+description: "Published Indian patent application 202541123666 (VIT Chennai): reads road curvature ahead from GPS and map data and eases throttle and brakes before a curve."
 badge: "Patent application · Published 2026"
 meta: "First-named of 3 inventors · Indian Patent Application No. 202541123666 A · filed 8 Dec 2025 · published 2 Jan 2026 · awaiting examination · Applicant: VIT Chennai"
 link: "https://www.quickcompany.in/patents/202541123666-351c"

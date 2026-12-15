@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: ""
+seo_title: "Dhayaanandan Saravanane (dhaya200) — Mechatronics & EV Power Electronics"
+description: "Dhayaanandan Saravanane (dhaya200): B.Tech Mechatronics, VIT Chennai. Power electronics for EV charging, embedded systems and robotics. Open to MS / PhD 2027."
 excerpt: ""
 author_profile: true
 redirect_from: 

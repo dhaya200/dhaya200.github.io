@@ -75,6 +75,15 @@ include:
   - _pages
   - files
 exclude:
+  - DEPLOY.md
+  - README.md
+  - CLAUDE.md
+  - EVIDENCE-CHECKLIST.md
+  - REDESIGN-HANDOFF.md
+  - redesign-preview*.html
+  - build.log
+  - run_server.sh
+  - scripts
   - VISUALS-TODO.md
   - SLIDES-TODO.md
   - docs

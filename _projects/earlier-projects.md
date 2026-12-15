@@ -1,5 +1,6 @@
 ---
 title: "Gas Monitoring Device"
+seo_title: "ToxiGuard — Low-Cost Toxic-Gas Monitor (ATmega328P)"
 description: "ToxiGuard: a low-cost toxic-gas monitor built as a team on an ATmega328P with an LCD readout."
 tools: [ATmega328P, Gas Sensing, LCD, Embedded]
 order: 13

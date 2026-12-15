@@ -1,5 +1,6 @@
 ---
 title: "Adaptive Hydraulic Suspension for Uneven Terrain"
+description: "Paper presented at IFP 2026, IIT (ISM) Dhanbad: a 2-DOF quarter-car electro-hydraulic active suspension in Simulink with adaptive fuzzy-PID and skyhook control."
 badge: "Presented · IFP 2026"
 meta: "Paper presented at the International Conference on Innovations in Fluid Power (IFP 2026), IIT (ISM) Dhanbad · 24–25 Jan 2026"
 link:
