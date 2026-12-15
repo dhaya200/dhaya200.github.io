@@ -30,7 +30,7 @@ R&D team · <a href="/images/projects/evtron-intern/evtron-04-experience-letter.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/evtron-intern/evtron-01-block-diagram.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/evtron-intern/evtron-01-block-diagram.webp" alt="Block diagram of the charger controller: 230 VAC mains through fuse and MOV/TVS protection to isolated AC-DC supplies and an LDO, which power an ESP32 or STM32F407 controller; current (35 A current transformer), op-amp mains voltage and temperature sensing feed the controller, which drives the relays through opto-isolation and runs a buzzer, LED and display header" loading="lazy">
+    <img width="1397" height="642" class="figure__media" src="/images/projects/evtron-intern/evtron-01-block-diagram.webp" alt="Block diagram of the charger controller: 230 VAC mains through fuse and MOV/TVS protection to isolated AC-DC supplies and an LDO, which power an ESP32 or STM32F407 controller; current (35 A current transformer), op-amp mains voltage and temperature sensing feed the controller, which drives the relays through opto-isolation and runs a buzzer, LED and display header" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Diagram</span> Controller architecture, both variants

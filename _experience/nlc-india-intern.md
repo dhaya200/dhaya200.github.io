@@ -28,7 +28,7 @@ Guide: **Mr. P. Murugan**, Chief Manager · <a href="/images/projects/nlc-india-
 <div class="figure-pair" style="--cell: 3 / 4; max-width: 30em">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/nlc-india-intern/nlc-india-intern-06-siprotec-bench.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-06-siprotec-bench.webp" alt="Front of a Siemens SIPROTEC 7SJ66 numerical protection relay on the MRT lab bench" loading="lazy">
+    <img width="750" height="1000" class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-06-siprotec-bench.webp" alt="Front of a Siemens SIPROTEC 7SJ66 numerical protection relay on the MRT lab bench" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Lab</span> SIPROTEC 7SJ66, front
@@ -36,7 +36,7 @@ Guide: **Mr. P. Murugan**, Chief Manager · <a href="/images/projects/nlc-india-
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/nlc-india-intern/nlc-india-intern-09-siprotec-rear.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-09-siprotec-rear.webp" alt="Rear of the same SIPROTEC relay on the MRT lab bench: terminal blocks R, P, J, F, Q, N, K and communication ports" loading="lazy">
+    <img width="750" height="1000" class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-09-siprotec-rear.webp" alt="Rear of the same SIPROTEC relay on the MRT lab bench: terminal blocks R, P, J, F, Q, N, K and communication ports" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Lab</span> SIPROTEC 7SJ66, rear
@@ -46,7 +46,7 @@ Guide: **Mr. P. Murugan**, Chief Manager · <a href="/images/projects/nlc-india-
 
 <figure class="figure" style="max-width: 22em; margin-left: auto; margin-right: auto">
   <a class="figure__frame" href="/images/projects/nlc-india-intern/nlc-india-intern-10-dcs-load.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-10-dcs-load.webp" alt="Control-room DCS header on 7 June 2024: 50.01 Hz, 2996 rpm, Unit 2 load 506 MW, station generation 1007 MW" loading="lazy">
+    <img width="825" height="142" class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-10-dcs-load.webp" alt="Control-room DCS header on 7 June 2024: 50.01 Hz, 2996 rpm, Unit 2 load 506 MW, station generation 1007 MW" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Site</span> Plant control room, 7 Jun 2024

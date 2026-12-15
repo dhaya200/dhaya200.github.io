@@ -23,7 +23,7 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 
 <figure class="figure figure--fit">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph-cut.webp" alt="3D-printed morphing quadcopter frame with servos, motors and the flight board" loading="lazy">
+    <img width="642" height="820" class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-08-frame-morph-cut.webp" alt="3D-printed morphing quadcopter frame with servos, motors and the flight board" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> Printed frame, left arms folded toward H. Not yet flown.
@@ -33,7 +33,7 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 <div class="figure-pair" style="--cell: 5 / 3">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board-cut.webp" alt="Flight-controller perfboard with ESP32, GPS module, IMU and buck converters" loading="lazy">
+    <img width="838" height="483" class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-07-fc-board-cut.webp" alt="Flight-controller perfboard with ESP32, GPS module, IMU and buck converters" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Hardware</span> Board front: ESP32, GPS module, IMU and Mini-360 buck converters for the servo supply
@@ -42,7 +42,7 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-09-board-back-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-09-board-back-cut.webp" alt="Back of the flight-controller perfboard showing hand-routed solder traces" loading="lazy">
+    <img width="1158" height="713" class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-09-board-back-cut.webp" alt="Back of the flight-controller perfboard showing hand-routed solder traces" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Hardware</span> Board back: hand-routed solder traces
@@ -52,7 +52,7 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-10-width-vs-fold.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-10-width-vs-fold.webp" alt="Plot of overall width against servo fold angle, from 678 mm to 432 mm" loading="lazy">
+    <img width="1344" height="684" class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-10-width-vs-fold.webp" alt="Plot of overall width against servo fold angle, from 678 mm to 432 mm" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Team analysis</span> Design geometry: width falls from 678 to 432 mm; propeller discs overlap beyond 30.7°, relying on the 26 mm stagger
@@ -61,7 +61,7 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-11-yaw-sim.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-11-yaw-sim.webp" alt="Simulated body yaw angle for 0.13 s, 0.5 s and 1 s morph ramps" loading="lazy">
+    <img width="1344" height="684" class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-11-yaw-sim.webp" alt="Simulated body yaw angle for 0.13 s, 0.5 s and 1 s morph ramps" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Team simulation</span> With one servo 50 ms late, a 1 s ramp holds yaw to 0.04°, against 1.6° at full servo speed
@@ -70,7 +70,7 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/morphing-quadcopter/morphing-quadcopter-01-render.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-01-render.webp" alt="Isometric CAD render of the morphing quadcopter design" loading="lazy">
+    <img width="1400" height="813" class="figure__media" src="/images/projects/morphing-quadcopter/morphing-quadcopter-01-render.webp" alt="Isometric CAD render of the morphing quadcopter design" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Team CAD</span> SolidWorks design with truss arms; the printed prototype uses flat solid arms

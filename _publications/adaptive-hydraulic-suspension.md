@@ -22,7 +22,7 @@ og_image: images/og/adaptive-hydraulic-suspension.jpg
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-02-presenting.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-02-presenting.webp" alt="Dhayaanandan presenting the paper's problem statement and research objectives at IFP 2026, IIT (ISM) Dhanbad" loading="lazy">
+    <img width="1333" height="1080" class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-02-presenting.webp" alt="Dhayaanandan presenting the paper's problem statement and research objectives at IFP 2026, IIT (ISM) Dhanbad" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Talk</span> Presenting the paper at IFP 2026, IIT (ISM) Dhanbad
@@ -37,7 +37,7 @@ The Simulink model implements adaptive skyhook damping: **u = −(c<sub>sky</sub
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-08-controller.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-08-controller.webp" alt="Simulink controller subsystem: skyhook damping c_sky = 50 + beta|z_s_dot| and velocity-dependent damping c_eq = 100 + alpha|v_rel|, summed and inverted into the control force command u" loading="lazy">
+    <img width="1600" height="619" class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-08-controller.webp" alt="Simulink controller subsystem: skyhook damping c_sky = 50 + beta|z_s_dot| and velocity-dependent damping c_eq = 100 + alpha|v_rel|, summed and inverted into the control force command u" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Simulink</span> Adaptive skyhook damping law, as implemented (click to zoom)
@@ -47,7 +47,7 @@ The Simulink model implements adaptive skyhook damping: **u = −(c<sub>sky</sub
 <div class="figure-pair" style="--cell: 7 / 4">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-06-explaining.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-06-explaining.webp" alt="Explaining the physical system and methodology slide, with the quarter-car equations and Simulink model, at IFP 2026" loading="lazy">
+    <img width="718" height="410" class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-06-explaining.webp" alt="Explaining the physical system and methodology slide, with the quarter-car equations and Simulink model, at IFP 2026" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Talk</span> Explaining the methodology
@@ -55,7 +55,7 @@ The Simulink model implements adaptive skyhook damping: **u = −(c<sub>sky</sub
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-01-award.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-01-award.webp" alt="Receiving the IFP 2026 presentation certificate in the session room" loading="lazy">
+    <img width="1000" height="571" class="figure__media" src="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-01-award.webp" alt="Receiving the IFP 2026 presentation certificate in the session room" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Talk</span> Receiving the certificate

@@ -33,7 +33,7 @@ The engine fired but ran rough. It managed one run of about half a minute, then 
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before-engine-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before-engine-cut.webp" alt="Unrestored engine: rusted cylinder fins, grimy crankcase, ignition coil and wiring" loading="lazy" style="max-height: 320px">
+    <img width="682" height="490" class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-05-before-engine-cut.webp" alt="Unrestored engine: rusted cylinder fins, grimy crankcase, ignition coil and wiring" loading="lazy" style="max-height: 320px">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Before</span> Rusted cylinder and grimy crankcase
@@ -51,7 +51,7 @@ The engine fired but ran rough. It managed one run of about half a minute, then 
 <div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown-cut.webp" alt="Engine torn down: carbon-black piston on the studs, rusted cylinder beside it" loading="lazy">
+    <img width="1243" height="901" class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-01-teardown-cut.webp" alt="Engine torn down: carbon-black piston on the studs, rusted cylinder beside it" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">1 · Teardown</span> Carbon-black piston on the studs, rusted cylinder beside it
@@ -59,7 +59,7 @@ The engine fired but ran rough. It managed one run of about half a minute, then 
 </figure>
 <figure class="figure">
   <div class="figure__frame">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-06-rebuild.gif" alt="Hand sliding the painted cylinder over the cleaned, ringed piston onto the studs and base seal" loading="lazy">
+    <video class="figure__media" autoplay loop muted playsinline preload="none" width="400" height="400" poster="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-06-rebuild-poster.webp" aria-label="Hand sliding the painted cylinder over the cleaned, ringed piston onto the studs and base seal"><source src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-06-rebuild.mp4" type="video/mp4"></video>
   </div>
   <figcaption class="figure__caption">
     <span class="figure__kind">3 · Rebuild</span> Painted cylinder going back over the now bare-metal piston
@@ -72,7 +72,7 @@ The engine fired but ran rough. It managed one run of about half a minute, then 
 <div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-09-fuel-rig.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-09-fuel-rig.webp" alt="Repainted engine with a funnel above it feeding fuel through a clear line to the carburettor" loading="lazy">
+    <img width="1146" height="1335" class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-09-fuel-rig.webp" alt="Repainted engine with a funnel above it feeding fuel through a clear line to the carburettor" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">4 · Rig</span> Gravity feed: funnel above, clear line down to the carburettor
@@ -80,7 +80,7 @@ The engine fired but ran rough. It managed one run of about half a minute, then 
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running-cut.webp" alt="Carburettor, fuel line, ignition coil and crimped wiring on the repainted engine" loading="lazy">
+    <img width="901" height="1012" class="figure__media" src="/images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-04-running-cut.webp" alt="Carburettor, fuel line, ignition coil and crimped wiring on the repainted engine" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">4 · Rig</span> Carburettor, ignition coil and crimped wiring

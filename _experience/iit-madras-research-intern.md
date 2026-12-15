@@ -30,7 +30,7 @@ Mentor: **Dr. Mahesh Kumar** · <a href="/images/projects/iit-madras-research-in
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/iit-madras-research-intern/iit-madras-01-efficiency.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-01-efficiency.webp" alt="Efficiency vs load from 10 to 100% of 300 W: LLC 92.96 to 98.35%, flyback 82.60 to 94.81%, with Python reference lines and a 96% target" loading="lazy">
+    <img width="1448" height="933" class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-01-efficiency.webp" alt="Efficiency vs load from 10 to 100% of 300 W: LLC 92.96 to 98.35%, flyback 82.60 to 94.81%, with Python reference lines and a 96% target" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Simulink</span> Efficiency vs load, 400 V → 48 V
@@ -40,7 +40,7 @@ Mentor: **Dr. Mahesh Kumar** · <a href="/images/projects/iit-madras-research-in
 <div class="figure-pair" style="--cell: 19 / 10">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/iit-madras-research-intern/iit-madras-04-loss.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-09-loss-summary.webp" alt="Loss at 300 W, grouped: LLC 5.05 W in total; flyback 16.46 W, of which 8.71 W in the RCD clamp. Opens the full per-component breakdown" loading="lazy">
+    <img width="1900" height="1000" class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-09-loss-summary.webp" alt="Loss at 300 W, grouped: LLC 5.05 W in total; flyback 16.46 W, of which 8.71 W in the RCD clamp. Opens the full per-component breakdown" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Simulink</span> Loss at 300 W
@@ -48,7 +48,7 @@ Mentor: **Dr. Mahesh Kumar** · <a href="/images/projects/iit-madras-research-in
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/iit-madras-research-intern/iit-madras-08-gain.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-08-gain.webp" alt="LLC tank voltage gain (first-harmonic approximation) vs normalised frequency at 10, 50 and 100% load, Ln = 7, gain 0.99 at 400 V" loading="lazy">
+    <img width="960" height="570" class="figure__media" src="/images/projects/iit-madras-research-intern/iit-madras-08-gain.webp" alt="LLC tank voltage gain (first-harmonic approximation) vs normalised frequency at 10, 50 and 100% load, Ln = 7, gain 0.99 at 400 V" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Design</span> LLC gain, Ln = 7

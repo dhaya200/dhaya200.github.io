@@ -29,7 +29,7 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 <div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp" alt="Tremor-suppression glove worn on the hand, with the actuator housing strapped to the forearm" loading="lazy">
+    <img width="1039" height="964" class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp" alt="Tremor-suppression glove worn on the hand, with the actuator housing strapped to the forearm" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> Worn glove: control board on the back of the hand, actuator housing strapped to the forearm
@@ -38,7 +38,7 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-02-board.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-02-board.webp" alt="Glove control board on perfboard with ESP32-C3, MPU6050, HR4988 driver, ACS712 current sensor and buck converter" loading="lazy">
+    <img width="1200" height="1130" class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-02-board.webp" alt="Glove control board on perfboard with ESP32-C3, MPU6050, HR4988 driver, ACS712 current sensor and buck converter" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Hardware</span> Glove board: ESP32-C3 Super Mini, MPU6050, HR4988 driver module, ACS712 current sensor and Mini-360 buck on perfboard
@@ -59,10 +59,10 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 <figure class="figure">
   <div class="figure__stack">
     <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-transparent.webp" target="_blank" rel="noopener">
-      <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-transparent.webp" alt="SolidWorks actuator housing, transparent view showing the internal coil-and-magnet channel" loading="lazy">
+      <img width="900" height="947" class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-transparent.webp" alt="SolidWorks actuator housing, transparent view showing the internal coil-and-magnet channel" loading="lazy">
     </a>
     <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-solid.webp" target="_blank" rel="noopener">
-      <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-solid.webp" alt="SolidWorks actuator housing, solid view with strap slots" loading="lazy">
+      <img width="900" height="947" class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-03-cad-solid.webp" alt="SolidWorks actuator housing, solid view with strap slots" loading="lazy">
     </a>
   </div>
   <figcaption class="figure__caption">
@@ -73,7 +73,7 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-09-dashboard.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-09-dashboard.webp" alt="Tremor Glove dashboard with live gyro traces, coil drive and spectrum" loading="lazy">
+    <img width="1800" height="1080" class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-09-dashboard.webp" alt="Tremor Glove dashboard with live gyro traces, coil drive and spectrum" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Dashboard</span> Live rotation in the 2.5–14 Hz tremor band, the coil drive signal, and the spectrum of the last 5 s (peak at 3.86 Hz). Shown in manual-drive mode
@@ -88,7 +88,7 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-04-nano-plotter.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-04-nano-plotter.webp" alt="Arduino Nano Serial Plotter traces of imitated tremor, three axes" loading="lazy">
+    <img width="1600" height="472" class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-04-nano-plotter.webp" alt="Arduino Nano Serial Plotter traces of imitated tremor, three axes" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Before</span> First sensing test on an Arduino Nano: imitated tremor shows on one axis (orange), but the plotter has no time base, so frequency and amplitude could not be measured
@@ -101,7 +101,7 @@ An ideal Simulink model of a planned 100 g moving-mass design halves a 5.5 Hz, 1
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-06-suppression.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-06-suppression.webp" alt="Simulated wrist angle with tremor suppression off versus on" loading="lazy">
+    <img width="1600" height="1370" class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-06-suppression.webp" alt="Simulated wrist angle with tremor suppression off versus on" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Simulation</span> Ideal model of the planned 100 g design: 50.6% tremor reduction at 5.5 Hz with the 10° voluntary movement kept. Not the built glove
@@ -110,7 +110,7 @@ An ideal Simulink model of a planned 100 g moving-mass design halves a 5.5 Hz, 1
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-11-force-budget.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-11-force-budget.webp" alt="Bar chart and curve of force needed against force available from the built actuator" loading="lazy">
+    <img width="1600" height="585" class="figure__media" src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-11-force-budget.webp" alt="Bar chart and curve of force needed against force available from the built actuator" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Calculation</span> Why the built actuator can't do that yet: 0.058 N available against 0.78–1.56 N needed at 5.5 Hz, and the gap holds across the tremor band

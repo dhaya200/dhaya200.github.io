@@ -27,7 +27,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 <div class="figure-pair" style="--cell: 11 / 8">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" alt="Arduino UNO R4 WiFi wired to the relay stage" loading="lazy">
+    <img width="1400" height="1011" class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-02-control.webp" alt="Arduino UNO R4 WiFi wired to the relay stage" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Hardware</span> Arduino UNO R4 WiFi to the relay stage
@@ -35,7 +35,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp" alt="Open control enclosure with power supply, relay stage, DIN terminals and Arduino" loading="lazy">
+    <img width="972" height="720" class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp" alt="Open control enclosure with power supply, relay stage, DIN terminals and Arduino" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Control</span> Enclosure: SMPS, relay stage, Arduino
@@ -51,7 +51,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 <div class="figure-pair" style="--cell: 16 / 9">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-04-line.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-04-line.webp" alt="The bimetal-strip production line with the marking station" loading="lazy">
+    <img width="1400" height="694" class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-04-line.webp" alt="The bimetal-strip production line with the marking station" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Field</span> The marking station on the bimetal-strip production line, Chennai
@@ -59,7 +59,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-03-relay.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-03-relay.webp" alt="Solid-state relay on a WAGO DIN-rail base" loading="lazy">
+    <img width="1400" height="881" class="figure__media" src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-03-relay.webp" alt="Solid-state relay on a WAGO DIN-rail base" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Hardware</span> Solid-state relay on a 24 V DC WAGO DIN-rail base

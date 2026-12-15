@@ -18,7 +18,7 @@ A team project for the Agricultural Automation course (Oct 2025): a handheld met
 
 <figure class="figure figure--photo">
   <a class="figure__frame" href="/images/projects/chloro-gauge/chloro-gauge-11-milling-machine.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/chloro-gauge/chloro-gauge-11-milling-machine.webp" alt="Scientech EP-42AUTO PCB prototyping machine in the VIT lab" loading="lazy">
+    <img width="1200" height="1200" class="figure__media" src="/images/projects/chloro-gauge/chloro-gauge-11-milling-machine.webp" alt="Scientech EP-42AUTO PCB prototyping machine in the VIT lab" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Lab</span> EP-42AUTO PCB prototyping machine in the VIT lab, used to mill the board
@@ -28,7 +28,7 @@ A team project for the Agricultural Automation course (Oct 2025): a handheld met
 <div class="figure-pair figure-pair--trio">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/chloro-gauge/chloro-gauge-12-milled-pcb-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/chloro-gauge/chloro-gauge-12-milled-pcb-cut.webp" alt="The milled single-sided ChloroGauge board before soldering" loading="lazy">
+    <img width="900" height="1600" class="figure__media" src="/images/projects/chloro-gauge/chloro-gauge-12-milled-pcb-cut.webp" alt="The milled single-sided ChloroGauge board before soldering" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">PCB</span> Milled, before soldering
@@ -36,7 +36,7 @@ A team project for the Agricultural Automation course (Oct 2025): a handheld met
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/chloro-gauge/chloro-gauge-13-built-board.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/chloro-gauge/chloro-gauge-13-built-board.webp" alt="Assembled board with ESP32-WROOM-32E module and light-sensor breakout" loading="lazy">
+    <img width="900" height="1600" class="figure__media" src="/images/projects/chloro-gauge/chloro-gauge-13-built-board.webp" alt="Assembled board with ESP32-WROOM-32E module and light-sensor breakout" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> Assembled: ESP32 and light sensor
@@ -44,7 +44,7 @@ A team project for the Agricultural Automation course (Oct 2025): a handheld met
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/chloro-gauge/chloro-gauge-14-powered-cut.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/chloro-gauge/chloro-gauge-14-powered-cut.webp" alt="Back of the board powered on with the OLED display lit" loading="lazy">
+    <img width="900" height="1600" class="figure__media" src="/images/projects/chloro-gauge/chloro-gauge-14-powered-cut.webp" alt="Back of the board powered on with the OLED display lit" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> Powered on: OLED lit

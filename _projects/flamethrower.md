@@ -20,7 +20,7 @@ A personal build in two iterations: fuel delivery, manual actuation and electric
 <div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/flamethrower/flamethrower-01-flame.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/flamethrower/flamethrower-01-flame.webp" alt="Handheld device producing a visible flame outdoors" loading="lazy">
+    <img width="990" height="567" class="figure__media" src="/images/projects/flamethrower/flamethrower-01-flame.webp" alt="Handheld device producing a visible flame outdoors" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Demo</span> Version 2 producing a visible flame outdoors
@@ -29,7 +29,7 @@ A personal build in two iterations: fuel delivery, manual actuation and electric
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/flamethrower/flamethrower-02-device.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/flamethrower/flamethrower-02-device.webp" alt="Holding the handheld flame-effect device" loading="lazy">
+    <img width="477" height="1381" class="figure__media" src="/images/projects/flamethrower/flamethrower-02-device.webp" alt="Holding the handheld flame-effect device" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> The handheld gun-shaped build

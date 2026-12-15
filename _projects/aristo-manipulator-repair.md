@@ -35,7 +35,7 @@ Two encoder channels had failed. The original encoder’s glass code disc was da
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-14-encoder-swap.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-14-encoder-swap.webp" alt="Problem, left: original optical encoder with a damaged glass code disc. Replacement, right: substitute encoder fitted to the same axis" loading="lazy">
+    <img width="1200" height="790" class="figure__media" src="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-14-encoder-swap.webp" alt="Problem, left: original optical encoder with a damaged glass code disc. Replacement, right: substitute encoder fitted to the same axis" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Encoder</span> No OEM spare, so a substitute encoder replaced the damaged original
@@ -50,7 +50,7 @@ The arm had two more faults: a gate driver shorted by motor back-current, replac
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-13-signal.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-13-signal.webp" alt="Same handheld oscilloscope, AC-coupled. Problem, left, substitute encoder raw: 469 mVpp, 38.16 kHz, ringing. Target, right, original encoder: 5.48 Vpp, 20.07 kHz, clean; 11.7 times smaller swing on the substitute" loading="lazy">
+    <img width="1200" height="628" class="figure__media" src="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-13-signal.webp" alt="Same handheld oscilloscope, AC-coupled. Problem, left, substitute encoder raw: 469 mVpp, 38.16 kHz, ringing. Target, right, original encoder: 5.48 Vpp, 20.07 kHz, clean; 11.7 times smaller swing on the substitute" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Signal</span> The new encoder’s raw output had to be conditioned to look like the original’s
@@ -72,7 +72,7 @@ The arm had two more faults: a gate driver shorted by motor back-current, replac
 <div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-03-stm32.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-03-stm32.webp" alt="STM32F103 Blue Pill signal-conditioning build on perfboard beside a breadboard" loading="lazy">
+    <img width="901" height="975" class="figure__media" src="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-03-stm32.webp" alt="STM32F103 Blue Pill signal-conditioning build on perfboard beside a breadboard" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Hardware</span> Conditioning build around the STM32F103
@@ -80,7 +80,7 @@ The arm had two more faults: a gate driver shorted by motor back-current, replac
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-05-cabinet.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-05-cabinet.webp" alt="Controller cabinet with six servo drives" loading="lazy">
+    <img width="901" height="1312" class="figure__media" src="/images/projects/aristo-manipulator-repair/aristo-manipulator-repair-05-cabinet.webp" alt="Controller cabinet with six servo drives" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Destination</span> The six servo drives that take the encoder signals

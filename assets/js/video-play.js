@@ -40,7 +40,7 @@
   //    play hidden in the background, and the browser may stall or drop them.
   //    <dialog> has no `open` event, so watch its `open` attribute.
   var loopsIn = function (dlg) {
-    return Array.prototype.filter.call(dlg.querySelectorAll('video[autoplay]:not([controls])'),
+    return Array.prototype.filter.call(dlg.querySelectorAll('video[autoplay]:not([controls]), video[data-autoplay]:not([controls])'),
       function (v) { return !v.closest('.ba'); });
   };
   var restart = function (v) {
@@ -58,8 +58,16 @@
       v.addEventListener('ended', function () { if (dlg.open) restart(v); });
     });
 
+    // Popup copies carry data-autoplay + preload="none" (see project-detail.html), so
+    // nothing downloads until the popup opens; the .ba before/after clips start here too.
+    var baClips = dlg.querySelectorAll('.ba video[data-autoplay]');
     new MutationObserver(function () {
-      if (dlg.open) loops.forEach(restart);
+      if (!dlg.open) return;
+      loops.forEach(restart);
+      baClips.forEach(function (v) {
+        v.muted = true; v.loop = true;
+        var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
+      });
     }).observe(dlg, { attributes: true, attributeFilter: ['open'] });
 
     dlg.addEventListener('close', function () {

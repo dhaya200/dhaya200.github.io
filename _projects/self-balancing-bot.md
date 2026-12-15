@@ -17,7 +17,7 @@ Left alone, a two-wheeled body falls over. Keeping it balanced means sensing the
 <div class="figure-pair">
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/self-balancing-bot/self-balancing-bot-04-topview.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/self-balancing-bot/self-balancing-bot-04-topview.webp" alt="Top view of the robot showing the Arduino Uno, ribbon wiring and two wheels" loading="lazy">
+    <img width="1349" height="1188" class="figure__media" src="/images/projects/self-balancing-bot/self-balancing-bot-04-topview.webp" alt="Top view of the robot showing the Arduino Uno, ribbon wiring and two wheels" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> Top view: Arduino Uno controller and wiring
@@ -25,7 +25,7 @@ Left alone, a two-wheeled body falls over. Keeping it balanced means sensing the
 </figure>
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp" alt="Two-wheel self-balancing robot standing upright on a tiled floor" loading="lazy">
+    <img width="1200" height="1000" class="figure__media" src="/images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp" alt="Two-wheel self-balancing robot standing upright on a tiled floor" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Prototype</span> Balancing upright on its two wheels
@@ -50,7 +50,7 @@ Left alone, a two-wheeled body falls over. Keeping it balanced means sensing the
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/self-balancing-bot/self-balancing-bot-03-loop.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/self-balancing-bot/self-balancing-bot-03-loop.webp" alt="Block diagram of the balancing loop: ADXL345, tilt angle, Arduino Uno with PID, motor driver, two wheels, with feedback" loading="lazy">
+    <img width="1600" height="700" class="figure__media" src="/images/projects/self-balancing-bot/self-balancing-bot-03-loop.webp" alt="Block diagram of the balancing loop: ADXL345, tilt angle, Arduino Uno with PID, motor driver, two wheels, with feedback" loading="lazy">
   </a>
   <figcaption class="figure__caption">
     <span class="figure__kind">Diagram</span> The balancing loop: ADXL345 tilt reading, PID on the Uno, motor driver, two wheels, measured again on every pass
