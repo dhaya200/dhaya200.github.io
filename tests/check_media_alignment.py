@@ -1,4 +1,4 @@
-"""Layout regression check: every side-by-side media group on every project page and homepage popup
+"""Layout regression check: every side-by-side media group on every project and experience page
 (.figure-pair, .ba) must sit in one row with equal boxes and captions on one line,
 at desktop and phone widths, with no horizontal page scroll.
 
@@ -33,8 +33,12 @@ MEASURE_JS = """() => {
 
 
 def project_urls(base_url):
-    """One URL per project, derived from the _projects collection (permalink /projects/:name/)."""
-    return [f"{base_url}/projects/{p.stem}/" for p in sorted((REPO / "_projects").glob("*.md"))]
+    """One URL per project, experience and publication entry, derived from the _projects,
+    _experience and _publications collections (permalinks /<kind>/:name/)."""
+    return [f"{base_url}/{kind}/{p.stem}/"
+            for kind, folder in (("projects", "_projects"), ("experience", "_experience"),
+                                 ("publications", "_publications"))
+            for p in sorted((REPO / folder).glob("*.md"))]
 
 
 def close(a, b):

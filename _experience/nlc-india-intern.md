@@ -4,32 +4,48 @@ badge:
 meta: "Electrical Systems Protection & MRT Lab, NLC India Ltd, Neyveli · 2024.06"
 link:
 summary:
-  - "Restored a failed protection-relay module to service through component-level fault tracing on its 24 VDC relay control circuit"
-  - "Analysed 2×500 MW generator and feeder protection schemes (SIPROTEC 7SJ66 50/51, Alstom MiCOM, 86 lockout) and supported Megger MRCT relay testing"
-  - "Partnered with field engineers to replace ageing switches and MPCBs in motor-control cabinets, verifying wiring and device ID before re-energising"
-tools: [Power-System Protection, Numerical Relays, SIPROTEC, MiCOM, Megger MRCT, Troubleshooting]
+  - "Repaired a failed Siemens SIPROTEC protection relay at component level, tracing the fault to two burnt MOSFETs; bench-verified"
+  - "Studied generator and feeder protection on a 2×500 MW lignite-fired station (SIPROTEC 50/51, Alstom MiCOM, 86 trip lockout); observed Megger MRCT secondary-injection testing"
+  - "Worked with field engineers replacing ageing switches and MPCBs in plant motor-control cabinets"
+tools: [Power-System Protection, Numerical Relays, SIPROTEC, MiCOM, Troubleshooting]
 order: 3
 image:
 gallery:
-  - { src: images/projects/nlc-india-intern/nlc-india-intern-02-scada.webp, caption: "ABB DCS screen — turbine critical parameters at the New Thermal Power Station" }
-  - { src: images/projects/nlc-india-intern/nlc-india-intern-03-relay.webp, caption: "Numerical protection relay on a feeder panel" }
-  - { src: images/projects/nlc-india-intern/nlc-india-intern-04-corridor.webp, caption: "Switchgear hall" }
-  - { src: images/projects/nlc-india-intern/nlc-india-intern-06-siprotec-bench.webp, caption: "Protection-relay module on the bench for repair" }
-  - { src: images/projects/nlc-india-intern/nlc-india-intern-07-mimic-panel.webp, caption: "Switchyard mimic panel in the control room" }
-  - { src: images/projects/nlc-india-intern/nlc-india-intern-05-certificate.webp, caption: "Internship certificate, NLC India Limited" }
-  - { src: images/projects/nlc-india-intern/nlc-india-intern-08-protection-panel.webp, caption: "Generator protection relay panel" }
 youtube:
 ---
 
-- Restored a failed **protection-relay module** to service through component-level fault tracing on its **24 VDC** relay control circuit.
-- Analysed **2×500 MW** generator and feeder **protection schemes** (SIPROTEC **7SJ66** 50/51, Alstom MiCOM, 86 lockout) and supported **Megger MRCT** relay testing.
-- Partnered with field engineers to replace ageing switches and **MPCBs** in motor-control cabinets, verifying wiring and device ID before re-energising.
+Guide: **Mr. P. Murugan**, Chief Manager · <a href="/images/projects/nlc-india-intern/nlc-india-intern-05-certificate.webp" target="_blank" rel="noopener">Internship certificate</a>
 
-<figure class="figure figure--photo">
-  <a class="figure__frame" href="/images/projects/nlc-india-intern/nlc-india-intern-01-testset.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-01-testset.webp" alt="Megger relay test set in the MRT lab" loading="lazy">
+- Repaired a failed **Siemens SIPROTEC** protection relay at component level, tracing the fault to **two burnt MOSFETs**; bench-verified.
+- Studied generator and feeder protection on a **2×500 MW** lignite-fired station (SIPROTEC **50/51**, Alstom **MiCOM**, **86** trip lockout); observed **Megger MRCT** secondary-injection testing.
+- Worked with field engineers replacing ageing switches and **MPCBs** in plant motor-control cabinets.
+
+<div class="figure-pair" style="--cell: 3 / 4; max-width: 30em">
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/nlc-india-intern/nlc-india-intern-06-siprotec-bench.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-06-siprotec-bench.webp" alt="Front of a Siemens SIPROTEC 7SJ66 numerical protection relay on the MRT lab bench" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Field</span> Megger MRCT relay/CT test set in the MRT lab
+    <span class="figure__kind">Lab</span> SIPROTEC 7SJ66, front
   </figcaption>
 </figure>
+<figure class="figure">
+  <a class="figure__frame" href="/images/projects/nlc-india-intern/nlc-india-intern-09-siprotec-rear.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-09-siprotec-rear.webp" alt="Rear of the same SIPROTEC relay on the MRT lab bench: terminal blocks R, P, J, F, Q, N, K and communication ports" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Lab</span> SIPROTEC 7SJ66, rear
+  </figcaption>
+</figure>
+</div>
+
+<figure class="figure" style="max-width: 22em; margin-left: auto; margin-right: auto">
+  <a class="figure__frame" href="/images/projects/nlc-india-intern/nlc-india-intern-10-dcs-load.webp" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/projects/nlc-india-intern/nlc-india-intern-10-dcs-load.webp" alt="Control-room DCS header on 7 June 2024: 50.01 Hz, 2996 rpm, Unit 2 load 506 MW, station generation 1007 MW" loading="lazy">
+  </a>
+  <figcaption class="figure__caption">
+    <span class="figure__kind">Site</span> Plant control room, 7 Jun 2024
+  </figcaption>
+</figure>
+
+*Two-week training. The relay was bench-verified, not returned to service; relay testing was observed under supervision.*

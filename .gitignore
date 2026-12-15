@@ -14,3 +14,4 @@ REDESIGN-HANDOFF.md
 SLIDES-TODO.md
 redesign-preview*.html
 .claude/
+__pycache__/
