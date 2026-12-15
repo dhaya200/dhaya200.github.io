@@ -14,7 +14,7 @@ youtube:
 
 <a href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-03-certificate.webp" target="_blank" rel="noopener">Presentation certificate</a> · <a href="https://thejharkhandstory.co.in/iit-ism-dhanbad-signs-two-mous-on-fluid-power-research-as-ifp-2026-begins/" target="_blank" rel="noopener">Conference news coverage</a>
 
-**Presenting author** · Paper ID 77 · **revised after major peer review** · simulation study
+**Presented in person** · Paper ID 77 · **revised after major peer review** · simulation study
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-02-presenting.webp" target="_blank" rel="noopener">
@@ -27,7 +27,7 @@ youtube:
 
 - Engineered a **2-DOF quarter-car electro-hydraulic suspension model** in Simulink (250/40 kg, τ = 10 ms, ±5 kN actuator).
 - Co-developed **adaptive fuzzy-PID and skyhook controllers** that retune gains online from body and suspension velocity.
-- Presented the paper at **IFP 2026** as presenting author, after **major peer-review revisions**.
+- Presented the paper in person at **IFP 2026**, after **major peer-review revisions**.
 
 The Simulink model implements adaptive skyhook damping: **u = −(c<sub>sky</sub>·ż<sub>s</sub> + c<sub>eq</sub>·v<sub>rel</sub>)**, with c<sub>sky</sub> = 50 + β\|ż<sub>s</sub>\| and c<sub>eq</sub> = 100 + α\|v<sub>rel</sub>\|.
 
