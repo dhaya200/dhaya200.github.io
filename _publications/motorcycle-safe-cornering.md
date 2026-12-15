@@ -1,32 +1,36 @@
 ---
 title: "A System To Safe Corner A Motorcycle On Road Curves"
 badge: "Patent application · Published 2026"
-meta: "Dhayaanandan Saravanane, Annamalai K, Sugumaran V · Indian Patent Application No. 202541123666 A · filed Dec 8, 2025 · published Jan 2, 2026 · awaiting examination · Applicant: VIT Chennai"
+meta: "First-named of 3 inventors · Indian Patent Application No. 202541123666 A · filed 8 Dec 2025 · published 2 Jan 2026 · awaiting examination · Applicant: VIT Chennai"
 link: "https://www.quickcompany.in/patents/202541123666-351c"
 summary:
-  - "Architected a predictive cornering-assist system fusing GPS, IMU and wheel-speed sensing with 20–200 m map-curvature look-ahead"
-  - "Formulated a friction-limited safe-speed model, v = √(μgr), from curve radius, lean angle and tyre–road friction"
-  - "Designed a closed-loop throttle-cut and progressive-braking controller with rider override to decelerate before corner entry"
-tools: [Sensor Fusion, IMU, GPS, Vehicle Safety, Patent]
+  - "First-named inventor as an undergraduate, with faculty co-inventors Prof. Annamalai K and Prof. Sugumaran V"
+  - "Claims a system that reads road curvature 20–200 m ahead from GPS and map data and computes a maximum safe cornering speed"
+  - "The claimed system then eases the throttle and brakes progressively before the turn, with heads-up display alerts and a rider override"
+tools: [Sensor Fusion, IMU, GPS, Vehicle Safety]
 order: 1
-image:
-gallery:
-#  - { src: images/publications/motorcycle-safe-cornering/example.jpg, caption: "Caption here" }
-demo: soon
-youtube:
-#  - dQw4w9WgXcQ
 ---
 
-- Architected a **predictive cornering-assist** system fusing **GPS, IMU and wheel-speed** sensing with **20–200 m map-curvature look-ahead**.
-- Formulated a **friction-limited safe-speed model**, v = √(μgr), from curve radius, lean angle and tyre–road friction.
-- Designed a **closed-loop throttle-cut and progressive-braking** controller with **rider override** to decelerate before corner entry.
-- [**Patent record →**](https://www.quickcompany.in/patents/202541123666-351c)
+Rider aids today still depend on the rider's input in a corner. This system reads the curve ahead and slows the motorcycle **before** the turn.
+
+**My role:** first-named of three inventors, and the only student, alongside two faculty co-inventors.
 
 <figure class="figure">
-  <a class="figure__frame" href="/images/projects/motorcycle-safe-cornering/motorcycle-safe-cornering-01-filing.webp" target="_blank" rel="noopener">
-    <img class="figure__media" src="/images/projects/motorcycle-safe-cornering/motorcycle-safe-cornering-01-filing.webp" alt="Form-1 inventor declaration for the filed patent" loading="lazy">
+  <a class="figure__frame" href="/images/publications/motorcycle-safe-cornering/safe-cornering-lookahead.svg" target="_blank" rel="noopener">
+    <img class="figure__media" src="/images/publications/motorcycle-safe-cornering/safe-cornering-lookahead.svg" alt="A motorcycle approaching a curve: it senses its speed, tilt and acceleration, reads the curve radius 20–200 m ahead from GPS and map data, computes a maximum safe speed, and eases the throttle and brakes before entering the turn" loading="lazy">
   </a>
   <figcaption class="figure__caption">
-    <span class="figure__kind">Patent</span> Form-1 inventor declaration for the filed patent (applicant: VIT Chennai)
+    <span class="figure__kind">Illustration</span> Based on published claims 1, 2 and 9; not a patent drawing
   </figcaption>
 </figure>
+
+**What the application claims**
+
+- Reads upcoming road curvature **20–200 m ahead** using GPS integrated with map data *(claims 1, 9)*.
+- Compares the motorcycle's live **speed, tilt and acceleration** (wheel-speed sensor + IMU) with a **maximum safe cornering speed** computed for the curve ahead *(claims 1, 3)*.
+- **Eases the throttle and brakes progressively** before the turn, with heads-up display alerts and a manual rider override *(claims 2, 5, 6)*.
+
+
+**Open research question:** the safe speed hinges on tyre–road grip, so the hard part is estimating friction in real time, beyond the weather data the application factors in *(claim 7)*.
+
+[**Patent record →**](https://www.quickcompany.in/patents/202541123666-351c) · Published in the IP India Official Journal 01/2026 (2 Jan 2026), p. 1688.

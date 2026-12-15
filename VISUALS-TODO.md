@@ -36,7 +36,7 @@ For a video slot, use `youtube="VIDEO_ID"` or `video="images/.../clip.mp4"` inst
 
 ### Publications & Patents  (`_pages/about.md`)
 
-- [ ] `images/pub/safe-cornering-overview.png` — Motorcycle safe-cornering system — sensing and control overview
+- [x] `images/publications/motorcycle-safe-cornering/safe-cornering-lookahead.svg` — Motorcycle safe-cornering system — illustration drawn only from published claims 1, 2 and 9 (public record only; never the confidential disclosure or the explainer video)
 - [ ] `images/pub/adaptive-suspension-simulink.png` — Adaptive hydraulic suspension — Simulink damping-control model
 
 ### Project: Parkinson's Tremor Suppression  (`_projects/parkinsons-tremor-suppression.md`)

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" role="img" aria-labelledby="t d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">How the claimed safe-cornering system works</title>
+  <desc id="d">Illustration based on published claims 1, 2 and 9, not a patent drawing. A motorcycle approaches a curve. 1: it senses its own speed, tilt and acceleration. 2: it looks 20 to 200 metres ahead, reads the curve radius from GPS and map data, and computes a maximum safe cornering speed. 3: it eases the throttle and brakes progressively before entering the turn.</desc>
+
+  <rect width="1000" height="480" fill="#fbfbfa"/>
+
+  <!-- road: straight, then a 90-degree bend upward -->
+  <path d="M30 330 H620 A170 170 0 0 0 790 160 V20" fill="none" stroke="#e4e2de" stroke-width="76"/>
+  <path d="M30 330 H620 A170 170 0 0 0 790 160 V20" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="22 18"/>
+
+  <!-- step 3 zone: slow down on the straight, ending at curve entry -->
+  <rect x="420" y="292" width="200" height="76" fill="#0f766e" fill-opacity="0.16"/>
+  <path d="M420 292 V368" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M620 292 V368" stroke="#0f766e" stroke-width="3"/>
+
+  <!-- curve radius -->
+  <circle cx="620" cy="160" r="6" fill="#0b5a53"/>
+  <path d="M620 160 L740 280" stroke="#0b5a53" stroke-width="3" stroke-dasharray="8 7"/>
+  <text x="692" y="214" font-size="34" font-style="italic" fill="#0b5a53">r</text>
+
+  <!-- motorcycle, side view -->
+  <g transform="translate(64 298)" stroke="#1c1917" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="36" r="17" fill="none"/>
+    <circle cx="70" cy="36" r="17" fill="none"/>
+    <path d="M0 36 L20 16 M70 36 L58 4 L66 -6 H76" fill="none"/>
+    <path d="M18 18 L24 4 H58 L52 24 H24 Z" fill="#1c1917"/>
+    <path d="M10 8 H30" fill="none"/>
+  </g>
+
+  <!-- step 2: look-ahead bracket -->
+  <path d="M150 262 V248 H600 V262" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <text x="375" y="230" font-size="34" text-anchor="middle" fill="#0b5a53" font-weight="600">20–200 m look-ahead</text>
+
+  <g font-size="30" fill="#1c1917">
+    <!-- step 1 -->
+    <circle cx="46" cy="416" r="19" fill="#0f766e"/>
+    <text x="46" y="425" font-size="24" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+    <text x="76" y="426">Sense speed, tilt</text>
+    <text x="76" y="462">and acceleration</text>
+
+    <!-- step 2 -->
+    <circle cx="250" cy="62" r="19" fill="#0f766e"/>
+    <text x="250" y="71" font-size="24" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+    <text x="280" y="72">Read curve radius (GPS + map),</text>
+    <text x="280" y="108">compute max safe speed</text>
+
+    <!-- step 3 -->
+    <circle cx="452" cy="416" r="19" fill="#0f766e"/>
+    <text x="452" y="425" font-size="24" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+    <text x="482" y="426">Ease throttle + brake</text>
+    <text x="482" y="462">before entering the turn</text>
+  </g>
+  <path d="M452 397 V370" stroke="#0f766e" stroke-width="3"/>
+</svg>
