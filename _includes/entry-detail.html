@@ -15,7 +15,7 @@
   {% assign body = include.entry.content | markdownify %}
   {% comment %} Homepage popup copy: hidden until opened, so its clips must not download
      on page load. video-play.js starts [data-autoplay] clips when the popup opens. {% endcomment %}
-  {% assign body = body | replace: ' autoplay ', ' data-autoplay ' | replace: 'preload="auto"', 'preload="none"' %}
+  {% assign body = body | replace: ' autoplay=""', ' data-autoplay=""' | replace: ' autoplay ', ' data-autoplay ' | replace: 'preload="auto"', 'preload="none"' %}
 {% endif %}
 
 {% assign hl = include.heading_level | default: 2 %}
