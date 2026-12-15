@@ -16,7 +16,7 @@ image:
 youtube:
 ---
 
-Mentor: **Dr. Magesh Kumar** · <a href="/images/projects/iit-madras-research-intern/iit-madras-research-intern-05-certificate.webp" target="_blank" rel="noopener">Fellowship certificate</a>
+Mentor: **Dr. Mahesh Kumar** · <a href="/images/projects/iit-madras-research-intern/iit-madras-research-intern-05-certificate.webp" target="_blank" rel="noopener">Fellowship certificate</a>
 
 **98.35% vs 94.81%** full-load efficiency · **3.3×** less loss at 300 W · RCD clamp = **53%** of the flyback's loss
 
