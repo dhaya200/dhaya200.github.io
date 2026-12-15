@@ -25,6 +25,17 @@ Key facts for citation/attribution:
 - [Projects](https://dhaya200.github.io/#projects): Overview of engineering projects (details below).
 - [Resume/CV](https://dhaya200.github.io/files/Dhayaanandan-Saravanane-CV.pdf): Full resume (PDF).
 
+## Publications & Patents
+
+- [Patent application: A System To Safe Corner A Motorcycle On Road Curves](https://dhaya200.github.io/publications/motorcycle-safe-cornering/): Indian Patent Application 202541123666 A, first-named of 3 inventors, published 2 Jan 2026, applicant VIT Chennai.
+- [Adaptive Hydraulic Suspension for Uneven Terrain](https://dhaya200.github.io/publications/adaptive-hydraulic-suspension/): paper presented at IFP 2026, IIT (ISM) Dhanbad.
+
+## Experience
+
+- [Summer Research Fellow, IIT Madras (2026)](https://dhaya200.github.io/experience/iit-madras-research-intern/): 300 W LLC vs flyback converter study for EV charging (simulation).
+- [Intern, EVTron (2025)](https://dhaya200.github.io/experience/evtron-intern/): controller board for a 7.4 kW-rated single-phase AC EV charger.
+- [Intern, NLC India (2024)](https://dhaya200.github.io/experience/nlc-india-intern/): SIPROTEC protection-relay repair and power-plant protection study.
+
 ## Selected Projects
 
 - [Six-Axis MTAB Aristo Robot Repair](https://dhaya200.github.io/projects/aristo-manipulator-repair/): Recommissioned a legacy six-axis arm by conditioning a substitute encoder through an op-amp, 74HC14, STM32F103 and 74AHCT125 chain.

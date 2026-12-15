@@ -10,6 +10,7 @@ gallery:
   - { src: images/projects/arduino-flower-rover/arduino-flower-rover-05-stage.webp, caption: "The rover with the team on stage at the inauguration" }
   - { src: images/projects/arduino-flower-rover/arduino-flower-rover-firmware.webp, caption: "Drive firmware header and live serial output: RC input, PWM, encoder counts and wheel RPM" }
 youtube:
+og_image: images/og/arduino-flower-rover.jpg
 ---
 
 A team-built, remote-operated rover for a college inauguration: drive, a mechanical blooming flower, a moving logo, lighting and a humidifier effect on one platform.

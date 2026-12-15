@@ -1,7 +1,7 @@
 ---
 title: "Intern"
-seo_title: "Electrical Protection Intern, NLC India — SIPROTEC Relay Repair"
-description: "NLC India internship: repaired a failed Siemens SIPROTEC protection relay at component level and studied generator and feeder protection on a 2×500 MW lignite-fired station."
+seo_title: "NLC India Protection Intern — SIPROTEC Relay Repair"
+description: "NLC India internship: repaired a failed Siemens SIPROTEC protection relay at component level and studied 2×500 MW generator and feeder protection."
 badge:
 meta: "Electrical Systems Protection & MRT Lab, NLC India Ltd, Neyveli · 2024.06"
 link:
@@ -14,6 +14,9 @@ order: 3
 image:
 gallery:
 youtube:
+org_name: "NLC India Ltd"
+org_url: "https://www.nlcindia.in/"
+og_image: images/og/nlc-india-intern.jpg
 ---
 
 Guide: **Mr. P. Murugan**, Chief Manager · <a href="/images/projects/nlc-india-intern/nlc-india-intern-05-certificate.webp" target="_blank" rel="noopener">Internship certificate</a>

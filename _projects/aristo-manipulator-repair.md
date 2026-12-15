@@ -7,6 +7,7 @@ image: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-01-ar
 gallery:
   - { src: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-09-bench.webp, caption: "The debugging bench: oscilloscope, multimeter and encoder motors" }
   - { src: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-12-onsite.webp, caption: "On site with the arm, VIT Mechatronics and Automation Lab" }
+og_image: images/og/aristo-manipulator-repair.jpg
 ---
 
 A VIT lab team project (Dec 2025 – Feb 2026): bringing a legacy six-axis MTAB Aristo arm back to programmed motion when no OEM spares were available.

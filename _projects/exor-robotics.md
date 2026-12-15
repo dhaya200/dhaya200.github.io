@@ -5,6 +5,7 @@ tools: [ArduPilot, Mission Planner, GPS, Drone]
 order: 14
 image: images/projects/exor-robotics/exor-robotics-01-drone.webp
 youtube:
+og_image: images/og/exor-robotics.jpg
 ---
 
 An independent, self-taught project (2017–2018, age 12–13): a GPS quadcopter built from separately sourced parts and flown on autonomous waypoint missions.

@@ -422,6 +422,8 @@ body:has(dialog[open]) {
 
 .project-detail__title {
     margin-top: 0;
+    font-size: $type-size-4;
+    &::before { content: none; }
 }
 
 // Phone layout cutoff, used by every phone rule below.
@@ -648,7 +650,7 @@ $phone-max: 640px;
  */
 .page__content {
 
-    h1 {
+    .section-title {
         position: relative;
         font-size: 1.55em;
         margin-top: 2.2em;

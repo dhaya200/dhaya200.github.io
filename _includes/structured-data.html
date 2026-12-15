@@ -1,0 +1,118 @@
+{% comment %}
+  One schema.org @graph per page. Every value goes through jsonify, so Liquid can never
+  emit broken JSON. Only facts visible on the page belong here.
+  Home: WebSite + ProfilePage + the full Person. Subpages: WebPage + BreadcrumbList +
+  the page's own work node, pointing at the Person by @id (never repeated in full).
+{% endcomment %}
+{% assign sd_base = site.url | append: site.baseurl %}
+{% assign sd_home = sd_base | append: "/" %}
+{% assign sd_person = sd_base | append: "/#person" %}
+{% assign sd_website = sd_base | append: "/#website" %}
+{% assign sd_url = page.url | replace: "index.html", "" | prepend: sd_base %}
+{% assign sd_name = page.seo_title | default: page.title | default: site.title %}
+{% assign sd_desc = page.seo_description | default: page.description | default: site.description %}
+{% assign sd_avatar = sd_base | append: "/" | append: site.author.avatar %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+{% if page.url == "/" %}
+    {
+      "@type": "WebSite",
+      "@id": {{ sd_website | jsonify }},
+      "url": {{ sd_home | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": {{ sd_url | jsonify }},
+      "url": {{ sd_url | jsonify }},
+      "name": {{ sd_name | jsonify }},
+      "description": {{ sd_desc | jsonify }},
+      "isPartOf": { "@id": {{ sd_website | jsonify }} },
+      "mainEntity": { "@id": {{ sd_person | jsonify }} }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ sd_person | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "alternateName": ["Dhaya", "dhaya200"],
+      "url": {{ sd_home | jsonify }},
+      "image": {{ sd_avatar | jsonify }},
+      "description": {{ sd_desc | jsonify }},
+      "knowsAbout": ["EV power electronics", "isolated DC-DC converters", "LLC resonant converter", "embedded systems", "STM32", "mechatronics", "robotics"],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Vellore Institute of Technology, Chennai",
+        "url": "https://chennai.vit.ac.in/"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "IIT Madras",
+        "url": "https://www.iitm.ac.in/"
+      },
+      "sameAs": [
+        "https://github.com/{{ site.author.github }}",
+        "https://www.linkedin.com/in/{{ site.author.linkedin }}"{% comment %}
+        Add the ORCID and Google Scholar profile URLs here once they exist. Never guess them.
+        {% endcomment %}
+      ]
+    }
+{% else %}
+  {% case page.collection %}
+    {% when "projects" %}{% assign sd_sec = "Projects" %}{% assign sd_sec_url = sd_base | append: "/#projects" %}
+    {% when "publications" %}{% assign sd_sec = "Publications & Patents" %}{% assign sd_sec_url = sd_base | append: "/#publications" %}
+    {% when "experience" %}{% assign sd_sec = "Experience" %}{% assign sd_sec_url = sd_base | append: "/#experience" %}
+    {% else %}{% assign sd_sec = nil %}
+  {% endcase %}
+  {% assign sd_work = sd_url | append: "#work" %}
+    {
+      "@type": "WebPage",
+      "@id": {{ sd_url | jsonify }},
+      "url": {{ sd_url | jsonify }},
+      "name": {{ sd_name | jsonify }},
+      "description": {{ sd_desc | jsonify }},
+      "isPartOf": { "@id": {{ sd_website | jsonify }} },
+      "author": { "@id": {{ sd_person | jsonify }} }{% if sd_sec %},
+      "breadcrumb": { "@id": {{ sd_url | append: "#breadcrumb" | jsonify }} }{% endif %}{% if page.collection == "experience" and page.org_name %},
+      "about": {
+        "@type": "Organization",
+        "name": {{ page.org_name | jsonify }}{% if page.org_url %},
+        "url": {{ page.org_url | jsonify }}{% endif %}
+      }{% elsif page.collection == "projects" or page.collection == "publications" %},
+      "mainEntity": { "@id": {{ sd_work | jsonify }} }{% endif %}
+    }{% if sd_sec %},
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ sd_url | append: "#breadcrumb" | jsonify }},
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": {{ sd_home | jsonify }} },
+        { "@type": "ListItem", "position": 2, "name": {{ sd_sec | jsonify }}, "item": {{ sd_sec_url | jsonify }} },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ sd_url | jsonify }} }
+      ]
+    }{% endif %}{% if page.collection == "projects" or page.collection == "publications" %},
+    {
+      "@type": {% if page.schema_type == "article" %}"ScholarlyArticle"{% else %}"CreativeWork"{% endif %},
+      "@id": {{ sd_work | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ sd_desc | jsonify }},
+      "url": {{ sd_url | jsonify }}{% if page.image %},
+      "image": {{ sd_base | append: "/" | append: page.image | jsonify }}{% endif %}{% if page.schema_type == "patent" %},
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Indian Patent Application No.",
+        "value": {{ page.patent_number | jsonify }}
+      },
+      "datePublished": {{ page.date_published | jsonify }},
+      "creator": [
+        { "@id": {{ sd_person | jsonify }} }{% for inv in page.co_inventors %},
+        { "@type": "Person", "name": {{ inv.name | jsonify }}{% if inv.url %}, "url": {{ inv.url | jsonify }}{% endif %} }{% endfor %}
+      ]{% if page.link %},
+      "sameAs": [{{ page.link | jsonify }}]{% endif %}{% else %},
+      "author": { "@id": {{ sd_person | jsonify }} }{% endif %}
+    }{% endif %}
+{% endif %}
+  ]
+}
+</script>

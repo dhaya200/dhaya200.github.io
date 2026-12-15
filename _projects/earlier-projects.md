@@ -1,5 +1,6 @@
 ---
 title: "Gas Monitoring Device"
+seo_description: "ToxiGuard: a low-cost toxic-gas leak monitor built as a team on an ATmega328P, reading dual MQ gas sensors and showing hazard status on an LCD."
 seo_title: "ToxiGuard — Low-Cost Toxic-Gas Monitor (ATmega328P)"
 description: "ToxiGuard: a low-cost toxic-gas monitor built as a team on an ATmega328P with an LCD readout."
 tools: [ATmega328P, Gas Sensing, LCD, Embedded]
@@ -8,6 +9,7 @@ image: images/projects/earlier-projects/earlier-projects-02-gas-poster.webp
 gallery:
   - { src: images/projects/earlier-projects/earlier-projects-02-gas-poster.webp, caption: "ToxiGuard gas-monitoring project poster" }
 youtube:
+og_image: images/og/earlier-projects.jpg
 ---
 
 ToxiGuard, a team project: a low-cost device that monitors for toxic gases and warns on a display and LED.

@@ -5,6 +5,7 @@ tools: [IC Engines, Mechanical, Carburettor, Restoration]
 order: 10
 image: images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-08-card.webp
 youtube:
+og_image: images/og/two-stroke-engine-restoration.jpg
 ---
 
 Solo project over two days in December 2024: a gearless two-stroke engine pulled from an old TVS XL scooter, taken apart, rebuilt and run on a bench rig.

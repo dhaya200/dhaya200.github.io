@@ -122,6 +122,7 @@
 
 .author__name {
   margin: 0;
+  &::before { content: none; } // theme adds a scroll-offset pseudo to every h1
 
   @include breakpoint($large) {
     margin-top: 10px;

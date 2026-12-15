@@ -5,6 +5,7 @@ tools: [Arduino Uno, ADXL345, I²C, PID Control, PWM]
 order: 11
 image: images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp
 youtube:
+og_image: images/og/self-balancing-bot.jpg
 ---
 
 A two-wheeled self-balancing robot: an inverted pendulum that stays upright by driving its wheels against the measured tilt.

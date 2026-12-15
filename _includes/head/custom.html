@@ -3,40 +3,23 @@
 <link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">
 <link rel="manifest" href="{{ '/images/site.webmanifest' | relative_url }}">
 
-<meta name="msapplication-TileColor" content="#000000">
-<meta name="msapplication-TileImage" content="images/mstile-144x144.png?v=M44lzPylqQ">
-<meta name="msapplication-config" content="images/browserconfig.xml?v=M44lzPylqQ">
 <meta name="theme-color" content="#ffffff">
 
-<!-- Social share preview (Open Graph + Twitter) — the theme's seo.html omits an
-     image, so links shared to LinkedIn/Twitter/Slack render with no thumbnail.
-     Points at the profile photo as an absolute URL (requires site.url in _config). -->
-{% assign og_image = site.url | append: site.baseurl | append: "/" | append: site.author.avatar %}
+<!-- Social share preview (Open Graph + Twitter). og_image front matter points at a
+     1200x630 card; pages without one fall back to the default card. -->
+{% assign og_path = page.og_image | default: "images/og/og-default.jpg" %}
+{% assign og_image = site.url | append: site.baseurl | append: "/" | append: og_path %}
+{% assign og_alt = page.seo_title | default: page.title | default: site.title %}
 <meta property="og:image" content="{{ og_image }}">
-<meta property="og:type" content="profile">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ og_alt | strip_html | escape }}">
+{% if page.url == "/" %}<meta property="og:type" content="profile">{% else %}<meta property="og:type" content="article">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ og_image }}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 
-<!-- Explicit Person schema (schema.org JSON-LD) for a single, authoritative
-     definition of this entity, reused site-wide — helps search/AI attribution. -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "{{ site.author.name }}",
-  "alternateName": ["Dhaya", "dhaya200"],
-  "url": "{{ site.url }}{{ site.baseurl }}/",
-  "image": "{{ og_image }}",
-  "jobTitle": "Mechatronics Engineer",
-  "description": {{ site.description | jsonify }},
-  "alumniOf": "Vellore Institute of Technology, Chennai",
-  "sameAs": [
-    "https://github.com/dhaya200",
-    "https://www.linkedin.com/in/{{ site.author.linkedin }}"
-  ]
-}
-</script>
+{% include structured-data.html %}
 
 <link rel="stylesheet" href="{{ '/assets/css/academicons.css' | relative_url }}"/>
 

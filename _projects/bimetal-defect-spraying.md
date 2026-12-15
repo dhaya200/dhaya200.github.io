@@ -1,5 +1,7 @@
 ---
 title: "Camera-Based System Restoration | Bimetal Manufacturer"
+seo_description: "Industrial team project restoring a camera-based defect-marking line in Chennai: I assembled the inspection sensors and interfaced the cameras with a Jetson Xavier."
+seo_title: "Defect-Marking Line Restoration · Dhayaanandan Saravanane"
 description: "Industrial team project restoring a non-working defect-marking system on a bimetal-strip line in Chennai: I assembled and wired the inspection sensors and interfaced the cameras with a Jetson Xavier."
 tools: [NVIDIA Jetson Xavier, LabVIEW, Arduino UNO R4, Inspection Cameras, Solenoid Valves]
 order: 2
@@ -7,6 +9,7 @@ image: images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclos
 gallery:
 demo:
 youtube:
+og_image: images/og/bimetal-defect-spraying.jpg
 ---
 
 An industrial team project (Feb 2026) at a bimetal-strip manufacturer in Chennai: restoring a non-working camera-based defect-marking system on the production line. My part was assembling and wiring the inspection sensors and interfacing the inspection cameras with an NVIDIA Jetson Xavier; I did not build the detection model.

@@ -1,5 +1,6 @@
 ---
 title: "Adaptive Hydraulic Suspension for Uneven Terrain"
+seo_title: "Adaptive Hydraulic Suspension — IFP 2026 Paper"
 description: "Paper presented at IFP 2026, IIT (ISM) Dhanbad: a 2-DOF quarter-car electro-hydraulic active suspension in Simulink with adaptive fuzzy-PID and skyhook control."
 badge: "Presented · IFP 2026"
 meta: "Paper presented at the International Conference on Innovations in Fluid Power (IFP 2026), IIT (ISM) Dhanbad · 24–25 Jan 2026"
@@ -11,6 +12,8 @@ tools: [Hydraulics, Fuzzy-PID Control, Skyhook Control, MATLAB/Simulink, Active 
 order: 2
 image:
 youtube:
+schema_type: article
+og_image: images/og/adaptive-hydraulic-suspension.jpg
 ---
 
 <a href="/images/projects/adaptive-hydraulic-suspension/adaptive-hydraulic-suspension-03-certificate.webp" target="_blank" rel="noopener">Presentation certificate</a> · <a href="https://thejharkhandstory.co.in/iit-ism-dhanbad-signs-two-mous-on-fluid-power-research-as-ifp-2026-begins/" target="_blank" rel="noopener">Conference news coverage</a>

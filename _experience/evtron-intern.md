@@ -1,7 +1,7 @@
 ---
 title: "Intern"
 seo_title: "EV Charger Controller Design Intern, EVTron Chennai"
-description: "EVTron internship: designed and prototyped the controller board for a 7.4 kW single-phase AC EV charger, with ESP32 and STM32F407 variants and 230 VAC sensing and protection."
+description: "EVTron internship: designed and prototyped the controller board for a 7.4 kW-rated AC EV charger, with ESP32 and STM32F407 variants and 230 VAC protection."
 badge:
 meta: "EVTron, Chennai · 2025.06 – 2025.07"
 link:
@@ -15,6 +15,8 @@ order: 2
 image:
 gallery:
 youtube:
+org_name: "EVTron"
+og_image: images/og/evtron-intern.jpg
 ---
 
 R&D team · <a href="/images/projects/evtron-intern/evtron-04-experience-letter.webp" target="_blank" rel="noopener">Experience letter</a>

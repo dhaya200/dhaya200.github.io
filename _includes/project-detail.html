@@ -18,7 +18,8 @@
   {% assign body = include.project.content | markdownify %}
 {% endif %}
 
-<h2 class="project-detail__title">{{ include.project.title }}</h2>
+{% assign hl = include.heading_level | default: 2 %}
+<h{{ hl }} class="project-detail__title">{{ include.project.title }}</h{{ hl }}>
 
 {% if include.project.tools %}
 <div class="project-tools">

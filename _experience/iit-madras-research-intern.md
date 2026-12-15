@@ -1,7 +1,7 @@
 ---
 title: "Summer Research Fellow"
-seo_title: "Summer Research Fellow, IIT Madras — LLC vs Flyback Converter for EV Charging"
-description: "IIT Madras summer research: designed a 400 V→48 V, 300 W half-bridge LLC converter and benchmarked it against an RCD-clamped flyback in MATLAB/Simscape (98.35% vs 94.81% sim efficiency)."
+seo_title: "IIT Madras Summer Fellow — LLC vs Flyback Converter"
+description: "IIT Madras summer fellowship: a 400 V→48 V, 300 W half-bridge LLC converter benchmarked against an RCD-clamped flyback in MATLAB/Simscape, 98.35% vs 94.81% (sim)."
 badge:
 meta: "Dept. of Electrical Engineering, IIT Madras, Chennai · 2026.05 – 2026.07"
 link:
@@ -14,6 +14,9 @@ tools: [MATLAB/Simscape Electrical, Python, LLC Resonant Converter, Flyback, ZVS
 order: 1
 image:
 youtube:
+org_name: "IIT Madras"
+org_url: "https://www.iitm.ac.in/"
+og_image: images/og/iit-madras-research-intern.jpg
 ---
 
 Mentor: **Dr. Mahesh Kumar** · <a href="/images/projects/iit-madras-research-intern/iit-madras-research-intern-05-certificate.webp" target="_blank" rel="noopener">Fellowship certificate</a>

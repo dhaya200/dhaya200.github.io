@@ -1,5 +1,7 @@
 ---
 title: "Parkinson's Tremor-Suppression Glove"
+seo_description: "Final-year capstone: an ESP32-C3 streams MPU6050 gyro data over Bluetooth at 190 samples/s to a live dashboard that drives a hand-wound voice coil."
+seo_title: "Parkinson's Tremor-Suppression Glove — ESP32-C3 Capstone"
 description: "Final-year capstone: an ESP32-C3 streams MPU6050 gyro data over Bluetooth (190 samples/s, 0 lost packets) to a live dashboard that sets the drive of a hand-wound moving-magnet voice coil."
 tools: [ESP32-C3, MPU6050, Bluetooth, Voice-Coil Actuator, Simulink, IRF3205 H-Bridge]
 order: 1
@@ -7,6 +9,7 @@ image: images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppressi
 image_fit: contain
 youtube:
 slides:
+og_image: images/og/parkinsons-tremor-suppression.jpg
 ---
 
 Final-year capstone, team of 3 (guide: Dr. Karunamurthy K), Aug 2026 to present: a wearable glove that senses hand tremor and drives a voice-coil actuator against it. My part is the electronics: the ESP32-C3 Bluetooth link, the voice coil, the drive calculations and the glove's control board.

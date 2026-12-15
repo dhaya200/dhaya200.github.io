@@ -1,11 +1,13 @@
 ---
 title: "Handheld Flame-Effect Device"
+seo_description: "A two-stage personal build of a handheld flame-effect device, integrating butane fuel delivery, actuation and hot-wire electrical ignition."
 description: "A two-stage personal build integrating butane fuel delivery, actuation and hot-wire electrical ignition."
 tools: [Fuel Systems, Nichrome Ignition, Fabrication]
 order: 12
 image: images/projects/flamethrower/flamethrower-01-flame.webp
 gallery:
 youtube:
+og_image: images/og/flamethrower.jpg
 ---
 
 A personal build in two iterations: fuel delivery, manual actuation and electrical ignition integrated into one compact handheld device that produces a visible flame.

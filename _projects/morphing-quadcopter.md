@@ -5,6 +5,7 @@ tools: [SolidWorks, 3D Printing, ESP32, GPS, IMU, Servos, Buck Converters]
 order: 8
 image: images/projects/morphing-quadcopter/morphing-quadcopter-10-card-cut.webp
 youtube:
+og_image: images/og/morphing-quadcopter.jpg
 ---
 
 A "Team Alpha" design project: a servo-morphing quadcopter whose four arms rotate in the horizontal plane to switch between a wide X formation and a narrow H formation from two transmitter switches. I modelled it in SolidWorks, printed the frame and built the flight-controller board. Flight behaviour has been tested in simulation only; it has not flown.

@@ -15,7 +15,8 @@
   {% assign body = include.entry.content | markdownify %}
 {% endif %}
 
-<h2 class="project-detail__title">{{ include.entry.title }}{% if include.entry.badge %} <span class="entry-card__badge">{{ include.entry.badge }}</span>{% endif %}</h2>
+{% assign hl = include.heading_level | default: 2 %}
+<h{{ hl }} class="project-detail__title">{{ include.entry.title }}{% if include.entry.badge %} <span class="entry-card__badge">{{ include.entry.badge }}</span>{% endif %}</h{{ hl }}>
 
 {% if include.entry.meta %}
 <p class="entry-card__meta">{{ include.entry.meta }}</p>

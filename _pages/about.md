@@ -20,14 +20,16 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD resear
 
 <span class='anchor' id='news'></span>
 
-# News
+## News
+{: .section-title}
 - *2026.07*: &nbsp;Completed the **IIT Madras Summer Fellowship Programme 2026**, Dept. of Electrical Engineering, mentored by Dr. Mahesh Kumar.
 - *2026.01*: &nbsp;🎉 Patent application **"A System To Safe Corner A Motorcycle On Road Curves"** (No. 202541123666 A) was **published** by the Indian Patent Office.
 - *2026.01*: &nbsp;Presented **"Adaptive Hydraulic Suspension for Uneven Terrain"** at the **International Conference on Innovations in Fluid Power (IFP 2026)**, IIT (ISM) Dhanbad.
 
 <span class='anchor' id='publications'></span>
 
-# Publications & Patents
+## Publications & Patents
+{: .section-title}
 
 <div class="entry-list">
 {% assign publications = site.publications | sort: "order" %}
@@ -50,7 +52,8 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD resear
 
 <span class='anchor' id='experience'></span>
 
-# Experience
+## Experience
+{: .section-title}
 
 <div class="entry-list">
 {% assign experience = site.experience | sort: "order" %}
@@ -73,7 +76,8 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD resear
 
 <span class='anchor' id='projects'></span>
 
-# Projects
+## Projects
+{: .section-title}
 
 <div class="project-grid">
 {% assign projects = site.projects | sort: "order" %}
@@ -176,13 +180,15 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD resear
 
 <span class='anchor' id='education'></span>
 
-# Education
+## Education
+{: .section-title}
 - *2023 - May 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai. CGPA: 7.6 / 10.
   - Courses: Power Electronics, Control Systems, Embedded Systems, Sensors & Instrumentation, Robotics, Hydraulics & Pneumatics.
 
 <span class='anchor' id='skills'></span>
 
-# Skills
+## Skills
+{: .section-title}
 - **Power & analog**: LLC/flyback design and loss modelling; H-bridge gate drive; signal conditioning; PCB bring-up and repair.
 - **Embedded & code**: C/C++, Python, MATLAB/Simulink, Simscape; STM32F103, ESP32-C3, Arduino; NVIDIA Jetson Xavier, LabVIEW.
 - **PCB & CAD**: Altium Designer, KiCad, EasyEDA; PCB milling and hand soldering; SolidWorks, 3D printing.

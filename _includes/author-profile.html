@@ -2,14 +2,14 @@
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
 
-<div itemscope itemtype="http://schema.org/Person" class="profile_box">
+<div class="profile_box">
 
   <div class="author__avatar">
     <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    {% if page.url == "/" %}<h1 class="author__name">{{ author.name }}</h1>{% else %}<h3 class="author__name">{{ author.name }}</h3>{% endif %}
     <p class="author__handle">Dhaya · @dhaya200</p>
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
     {% if author.status %}<p class="author__status"><span class="author__status-dot"></span>{{ author.status }}</p>{% endif %}

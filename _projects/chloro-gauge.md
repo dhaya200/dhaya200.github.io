@@ -1,9 +1,11 @@
 ---
 title: "ChloroGauge — Handheld Leaf Chlorophyll Meter"
+seo_title: "ChloroGauge Leaf Chlorophyll Meter · Dhayaanandan Saravanane"
 description: "Team course project: a handheld leaf chlorophyll meter. I designed, soldered and checked its ESP32 sensor board, milled in the VIT lab."
 tools: [ESP32, TSL2561, PCB Milling, Soldering, Optical Sensing]
 order: 7
 image: images/projects/chloro-gauge/chloro-gauge-15-card-cut.webp
+og_image: images/og/chloro-gauge.jpg
 ---
 
 A team project for the Agricultural Automation course (Oct 2025): a handheld meter that estimates a leaf's chlorophyll content from how much light passes through it.
