@@ -56,10 +56,10 @@ For a video slot, use `youtube="VIDEO_ID"` or `video="images/.../clip.mp4"` inst
 - [ ] `images/projects/aristo-manipulator-repair/encoder-signal-waveform.png` — Noisy encoder feedback against the reconstructed square-wave output
 - [ ] `images/projects/aristo-manipulator-repair/stm32-filtering-schematic.png` — STM32 signal-filtering and square-wave regeneration stage
 
-### Project: Earlier Projects  (`_projects/earlier-projects.md`)
+### Project: Earlier Projects  (`_projects/toxiguard-gas-monitor.md`)
 
-- [ ] `images/projects/earlier-projects/gas-detector-prototype.png` — Low-cost toxic gas detector — sensor board and enclosure
-- [ ] `images/projects/earlier-projects/skid-prevention-schematic.png` — Bike skid-prevention system — sensing and braking-control layout
-- [ ] `images/projects/earlier-projects/gaussian-plume-plot.png` — Gaussian-plume model — predicted downwind concentration contours
+- [ ] `images/projects/toxiguard-gas-monitor/gas-detector-prototype.png` — Low-cost toxic gas detector — sensor board and enclosure
+- [ ] `images/projects/toxiguard-gas-monitor/skid-prevention-schematic.png` — Bike skid-prevention system — sensing and braking-control layout
+- [ ] `images/projects/toxiguard-gas-monitor/gaussian-plume-plot.png` — Gaussian-plume model — predicted downwind concentration contours
 
 **Total planned figures: 18**  (Experience 5, Publications 2, Parkinson's 3, Bimetal 3, Aristo 2, Earlier 3)
