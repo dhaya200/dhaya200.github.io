@@ -2,13 +2,14 @@
 title: "Morphing Quadcopter"
 description: "A team-designed servo-morphing quadcopter, modelled in SolidWorks and 3D-printed, with an ESP32 + GPS + IMU flight board. Simulation only, not flight-tested."
 tools: [SolidWorks, 3D Printing, ESP32, GPS, IMU, Servos, Buck Converters]
+keyword: robotics
 order: 8
 image: images/projects/morphing-quadcopter/morphing-quadcopter-10-card-cut.webp
 youtube:
 og_image: images/og/morphing-quadcopter.jpg
 ---
 
-A "Team Alpha" design project: a servo-morphing quadcopter whose four arms rotate in the horizontal plane to switch between a wide X formation and a narrow H formation from two transmitter switches. I modelled it in SolidWorks, printed the frame and built the flight-controller board. Flight behaviour has been tested in simulation only; it has not flown.
+A "Team Alpha" design project: a servo-morphing quadcopter whose four arms rotate in the horizontal plane to switch between a wide X formation and a narrow H formation from two transmitter switches. I co-designed it in SolidWorks, printed the frame and built the flight-controller board. Flight behaviour has been tested in simulation only; it has not flown.
 
 ## Problem
 
@@ -79,6 +80,6 @@ A fixed-geometry quadcopter trades stability against size: a wide frame is stabl
 
 ## Highlights
 
-- Engineered a direct-drive servo-morphing quadcopter in SolidWorks, narrowing its width 36% (678 → 432 mm) from X to H layout.
-- Built an ESP32 flight-controller board integrating GPS, an IMU and buck-converter servo rails on a 3D-printed airframe.
-- Simulated a 1.0 s synchronised morph ramp that cut worst-case yaw disturbance 40× (1.6° → 0.04°) under a 50 ms servo lag.
+- Co-designed a direct-drive servo-morphing quadcopter in **SolidWorks**, cutting width 36% (678 → 432 mm), X to H layout.
+- Assembled an ESP32 flight-controller board integrating GPS, an IMU and buck-converter servo rails on a 3D-printed airframe.
+- Predicted a 40× cut in worst-case yaw disturbance (1.6° → 0.04°) by simulating a 1.0 s morph ramp under 50 ms servo lag.

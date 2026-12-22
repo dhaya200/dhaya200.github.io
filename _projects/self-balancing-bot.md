@@ -2,6 +2,7 @@
 title: "Self-Balancing Robot"
 description: "A two-wheel inverted-pendulum robot on an Arduino Uno: ADXL345 tilt sensing over I²C and a PID loop driving two DC gear motors to hold it upright."
 tools: [Arduino Uno, ADXL345, I²C, PID Control, PWM]
+keyword: robotics
 order: 11
 image: images/projects/self-balancing-bot/self-balancing-bot-01-bot.webp
 youtube:
@@ -35,13 +36,13 @@ Left alone, a two-wheeled body falls over. Keeping it balanced means sensing the
 
 ## Highlights
 
-- Built a two-wheel inverted-pendulum robot on a 16 MHz ATmega328P (Arduino Uno), driving two DC gear motors to hold itself upright.
-- Derived body tilt from a 3-axis ADXL345 accelerometer over I²C and closed the loop with a PID controller commanding motor direction and PWM.
+- Built a two-wheel inverted-pendulum robot on a 16 MHz ATmega328P (Arduino Uno) driving two DC gear motors to balance.
+- Derived body tilt from a 3-axis ADXL345 accelerometer over I²C to close a PID loop on motor direction and PWM.
 - Hand-tuned Kp, Ki and Kd on the physical chassis until the robot balanced unassisted and recovered from tilt while driving.
 
 <figure class="figure figure--fit">
   <div class="figure__frame">
-    <video class="figure__media" autoplay loop muted playsinline preload="auto"><source src="/images/projects/self-balancing-bot/self-balancing-bot-02-demo.mp4" type="video/mp4"></video>
+    <video class="figure__media" autoplay loop muted playsinline preload="auto" width="720" height="540" poster="/images/projects/self-balancing-bot/self-balancing-bot-02-demo-poster.webp"><source src="/images/projects/self-balancing-bot/self-balancing-bot-02-demo.mp4" type="video/mp4"></video>
   </div>
   <figcaption class="figure__caption">
     <span class="figure__kind">Demo</span> Unassisted run: rocking and correcting its tilt while driving

@@ -4,6 +4,7 @@ seo_description: "Final-year capstone: an ESP32-C3 streams MPU6050 gyro data ove
 seo_title: "Parkinson's Tremor-Suppression Glove — ESP32-C3 Capstone"
 description: "Final-year capstone: an ESP32-C3 streams MPU6050 gyro data over Bluetooth (190 samples/s, 0 lost packets) to a live dashboard that sets the drive of a hand-wound moving-magnet voice coil."
 tools: [ESP32-C3, MPU6050, Bluetooth, Voice-Coil Actuator, Simulink, IRF3205 H-Bridge]
+keyword: embedded
 order: 1
 image: images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-01-glove.webp
 image_fit: contain
@@ -20,9 +21,9 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 
 ## Approach
 
-- Engineered an ESP32-C3 tremor glove streaming MPU6050 gyro data over Bluetooth (190 samples/s, 0 lost packets) to a live dashboard.
-- Designed and hand-wound a moving-magnet voice-coil actuator (7.5 g N45 stack, ±6.5 mm stroke) that switches in 0.35 ms at 11.1 V.
-- Simulated 50.6% tremor reduction in a Simulink closed-loop wrist model while leaving voluntary hand motion untouched.
+- Built an ESP32-C3 tremor glove streaming MPU6050 gyro data via **Bluetooth** to a live dashboard (190 samples/s, 0 packet loss).
+- Prototyped a hand-wound moving-magnet **voice-coil actuator** (7.5 g N45 stack, ±6.5 mm stroke): 0.35 ms switching at 11.1 V.
+- Simulated **50.6% tremor reduction** in a Simulink closed-loop wrist model while leaving voluntary hand motion untouched.
 
 ## What works
 
@@ -49,7 +50,7 @@ Parkinsonian tremor degrades fine motor control. The goal is a compact glove tha
 <div class="figure-pair figure-pair--stack">
 <figure class="figure figure--fit">
   <div class="figure__frame">
-    <video class="figure__media" autoplay loop muted playsinline preload="auto"><source src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-10-demo-loop.mp4" type="video/mp4"></video>
+    <video class="figure__media" autoplay loop muted playsinline preload="auto" width="478" height="850" poster="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-10-demo-loop-poster.webp"><source src="/images/projects/parkinsons-tremor-suppression/parkinsons-tremor-suppression-10-demo-loop.mp4" type="video/mp4"></video>
   </div>
   <figcaption class="figure__caption">
     <span class="figure__kind">Demo</span> Bench run: the glove board streams live gyro traces and the coil drive signal to the dashboard

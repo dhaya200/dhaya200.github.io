@@ -3,6 +3,7 @@ title: "Handheld Flame-Effect Device"
 seo_description: "A two-stage personal build of a handheld flame-effect device, integrating butane fuel delivery, actuation and hot-wire electrical ignition."
 description: "A two-stage personal build integrating butane fuel delivery, actuation and hot-wire electrical ignition."
 tools: [Fuel Systems, Nichrome Ignition, Fabrication]
+keyword: mechanical
 order: 12
 image: images/projects/flamethrower/flamethrower-01-flame.webp
 gallery:
@@ -40,7 +41,7 @@ A personal build in two iterations: fuel delivery, manual actuation and electric
 ## Highlights
 
 - Engineered a handheld flame projector over two iterations, turning a proof of concept into a compact gun-shaped prototype.
-- Integrated a hand-operated butane fuel line with an electrically heated nichrome hot-wire igniter that lights the gas by resistive heating, not a spark.
+- Integrated a hand-operated butane fuel line with a nichrome hot-wire igniter lighting the gas by resistive heating, not a spark.
 - Built and demonstrated both prototypes producing a visible flame, with an estimated reach of 2–3 m.
 
 > A deliberately dangerous device built as a one-off experiment — not a guide, and not intended for operation.

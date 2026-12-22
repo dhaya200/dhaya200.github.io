@@ -34,9 +34,16 @@
 @import "archive";
 @import "sidebar";
 
-@import "vendor/font-awesome/fontawesome";
-@import "vendor/font-awesome/solid";
-@import "vendor/font-awesome/brands";
+// Font Awesome icon fonts removed: the five icons in use are inline SVG
+// (_includes/icon.html). .icon reproduces FA's fixed-width (fa-fw) box.
+.icon {
+  display: inline-block;
+  width: 1.25em;
+  height: 1em;
+  vertical-align: -.125em;
+  fill: currentColor;
+  overflow: visible;
+}
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
@@ -111,6 +118,49 @@ h1:before, .anchor:before {
 /*
  *  Projects feature — cards, detail page, gallery, video embed
  */
+
+// Single-select keyword filter above the grid ("All" + one chip per keyword).
+.project-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5em;
+    margin: 1em 0 0;
+
+    &[hidden] { display: none; }
+}
+
+.project-filter__chip {
+    font: inherit;
+    font-size: .8em;
+    line-height: 1.6;
+    cursor: pointer;
+    border-radius: 1em;
+    padding: .25em .85em;
+}
+
+.project-filter__chip {
+    color: var(--chip-ink);
+    background-color: var(--chip-bg);
+    border: 1px solid var(--ink-faint); // visible edge so unselected chips read as buttons
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+
+    &:hover { border-color: var(--accent); }
+    &:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    &[aria-pressed="true"] {
+        color: #fff;
+        background-color: var(--accent);
+        border-color: var(--accent);
+    }
+}
+
+.project-filter__count {
+    font-weight: 700; // full-strength ink: the counts are the at-a-glance summary
+    margin-left: .25em;
+}
+
+.page__content a.project-card[hidden] { display: none; }
 
 .project-grid {
     display: grid;

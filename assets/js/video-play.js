@@ -61,8 +61,12 @@
     // Popup copies carry data-autoplay + preload="none" (see project-detail.html), so
     // nothing downloads until the popup opens; the .ba before/after clips start here too.
     var baClips = dlg.querySelectorAll('.ba video[data-autoplay]');
+    // Posters are held as data-poster in popup copies (a <video poster> downloads on page
+    // load even with preload="none"); attach them the first time the popup opens.
+    var posters = dlg.querySelectorAll('video[data-poster]');
     new MutationObserver(function () {
       if (!dlg.open) return;
+      posters.forEach(function (v) { if (!v.getAttribute('poster')) v.setAttribute('poster', v.dataset.poster); });
       loops.forEach(restart);
       baClips.forEach(function (v) {
         v.muted = true; v.loop = true;
@@ -76,4 +80,25 @@
       loops.forEach(hold);
     });
   });
+
+  // 5. Standalone pages: muted loops also arrive as data-autoplay + preload="none"
+  //    (project-detail.html), so none download with the page. Each one starts when it
+  //    comes within ~300px of the viewport, then loops as before. The .ba clips started
+  //    here are the same ones before-after.js drives on click.
+  var startLoop = function (v) {
+    v.muted = true; v.loop = true; v.preload = 'auto';
+    var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
+  };
+  var lazyLoops = Array.prototype.filter.call(document.querySelectorAll('video[data-autoplay]'),
+    function (v) { return !v.closest('dialog'); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { io.unobserve(e.target); startLoop(e.target); }
+      });
+    }, { rootMargin: '300px 0px' });
+    lazyLoops.forEach(function (v) { io.observe(v); });
+  } else {
+    lazyLoops.forEach(startLoop);
+  }
 })();

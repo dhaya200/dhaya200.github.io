@@ -4,6 +4,7 @@ seo_description: "ToxiGuard: a low-cost toxic-gas leak monitor built as a team o
 seo_title: "ToxiGuard — Low-Cost Toxic-Gas Monitor (ATmega328P)"
 description: "ToxiGuard: a low-cost toxic-gas monitor built as a team on an ATmega328P with an LCD readout."
 tools: [ATmega328P, Gas Sensing, LCD, Embedded]
+keyword: embedded
 order: 13
 image: images/projects/toxiguard-gas-monitor/toxiguard-02-gas-poster.webp
 gallery:

@@ -8,8 +8,8 @@ link:
 summary:
   - "Designed a 400 V→48 V, 300 W half-bridge LLC converter (Ln = 7, 33:8, 100 kHz) with synchronous rectification"
   - "Benchmarked it against an RCD-clamped flyback in MATLAB/Simscape: 98.35% vs 94.81% full-load efficiency (sim)"
-  - "Built device and magnetics loss models (RDS(on) at 100 °C, switching overlap, iGSE core loss) in Python and MATLAB"
-  - "Met the ZVS charge condition at all six loads (10–100%); swept 14 flyback designs and traced 53% of its loss to the RCD clamp"
+  - "Quantified device and magnetics losses (RDS(on) at 100 °C, switching overlap, iGSE core loss) in Python and MATLAB"
+  - "Verified the ZVS charge condition at all six loads (10–100%); swept 14 flyback designs, tracing 53% of loss to the clamp"
 tools: [MATLAB/Simscape Electrical, Python, LLC Resonant Converter, Flyback, ZVS, Loss Modelling, EV Charging]
 order: 1
 image:
@@ -23,10 +23,10 @@ Mentor: **Dr. Mahesh Kumar** · <a href="/images/projects/iit-madras-research-in
 
 **98.35% vs 94.81%** full-load efficiency · **3.3×** less loss at 300 W · RCD clamp = **53%** of the flyback's loss
 
-- Designed a **400 V→48 V, 300 W half-bridge LLC** converter (**Ln = 7**, 33:8, 100 kHz) with synchronous rectification.
-- Benchmarked it against an **RCD-clamped flyback** in MATLAB/Simscape: **98.35% vs 94.81%** full-load efficiency (sim).
-- Built device and magnetics **loss models** (RDS(on) at 100 °C, switching overlap, **iGSE core loss**) in Python and MATLAB.
-- Met the **ZVS charge condition at all six loads (10–100%)**; swept **14 flyback designs** and traced **53%** of its loss to the RCD clamp.
+- Designed a 400 V→48 V, 300 W **half-bridge LLC converter** (Ln = 7, 33:8, 100 kHz) with synchronous rectification.
+- Benchmarked it against an RCD-clamped flyback in MATLAB/Simscape: **98.35% vs 94.81%** full-load efficiency (sim).
+- Quantified device and magnetics losses (RDS(on) at 100 °C, switching overlap, iGSE core loss) in Python and MATLAB.
+- Verified the **ZVS** charge condition at all six loads (10–100%); swept 14 flyback designs, tracing 53% of loss to the clamp.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/iit-madras-research-intern/iit-madras-01-efficiency.webp" target="_blank" rel="noopener">

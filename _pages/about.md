@@ -79,8 +79,10 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD resear
 ## Projects
 {: .section-title}
 
-<div class="project-grid">
 {% assign projects = site.projects | sort: "order" %}
+{% include project-filter.html projects=projects %}
+
+<div class="project-grid">
 {% for project in projects %}
   {% include project-card.html project=project %}
 {% endfor %}
@@ -100,6 +102,39 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD resear
 
 <script>
 (function () {
+  // Projects keyword filter: single-select. "All" (data-keyword="") is the default;
+  // clicking the active keyword again returns to All. Chips stay hidden without JS.
+  var filter = document.querySelector('.project-filter');
+  if (filter) {
+    var chips = filter.querySelectorAll('.project-filter__chip');
+    var cards = document.querySelectorAll('.project-grid .project-card');
+    var status = filter.querySelector('.project-filter__status');
+    var select = function (keyword) {
+      var label = '';
+      chips.forEach(function (c) {
+        var on = c.getAttribute('data-keyword') === keyword;
+        c.setAttribute('aria-pressed', String(on));
+        if (on && keyword !== '') label = c.firstChild.textContent.trim();
+      });
+      var shown = 0;
+      cards.forEach(function (card) {
+        card.hidden = keyword !== '' && card.getAttribute('data-keyword') !== keyword;
+        if (!card.hidden) shown++;
+      });
+      // Announce the change for screen readers (grid updates silently otherwise).
+      status.textContent = keyword === ''
+        ? 'Showing all ' + shown + ' projects'
+        : 'Showing ' + shown + ' ' + label + ' project' + (shown === 1 ? '' : 's');
+    };
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var active = c.getAttribute('aria-pressed') === 'true';
+        select(active ? '' : c.getAttribute('data-keyword'));
+      });
+    });
+    filter.hidden = false;
+  }
+
   // Open a project's detail in a modal instead of navigating away.
   // Progressive enhancement: with JS off, the card's href still opens the page.
   document.querySelectorAll('[data-dialog]').forEach(function (card) {

@@ -1,0 +1,19 @@
+{% comment %}
+  Single-select keyword filter for the Projects grid. "All" is selected by default.
+  Chips + counts come from _data/project_keywords.yml and each project's single
+  `keyword:` front matter.
+  include.projects — the project list rendered in the grid.
+  Hidden until JS runs (progressive enhancement: no JS = all projects shown).
+{% endcomment %}
+<div class="project-filter" role="group" aria-label="Filter projects by keyword" hidden>
+  <button type="button" class="project-filter__chip" data-keyword="" aria-pressed="true">
+    All <span class="project-filter__count">{{ include.projects | size }}</span>
+  </button>
+  {% for kw in site.data.project_keywords %}
+  {% assign kw_count = include.projects | where: "keyword", kw.id | size %}
+  <button type="button" class="project-filter__chip" data-keyword="{{ kw.id }}" aria-pressed="false">
+    {{ kw.label }} <span class="project-filter__count">{{ kw_count }}</span>
+  </button>
+  {% endfor %}
+  <span class="project-filter__status screen-reader-text" role="status" aria-live="polite"></span>
+</div>

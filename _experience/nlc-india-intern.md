@@ -6,9 +6,8 @@ badge:
 meta: "Electrical Systems Protection & MRT Lab, NLC India Ltd, Neyveli · 2024.06"
 link:
 summary:
-  - "Repaired a failed Siemens SIPROTEC protection relay at component level, tracing the fault to two burnt MOSFETs; bench-verified"
-  - "Studied generator and feeder protection on a 2×500 MW lignite-fired station (SIPROTEC 50/51, Alstom MiCOM, 86 trip lockout); observed Megger MRCT secondary-injection testing"
-  - "Worked with field engineers replacing ageing switches and MPCBs in plant motor-control cabinets"
+  - "Repaired a failed Siemens SIPROTEC protection relay at component level, tracing it to two burnt MOSFETs; bench-verified"
+  - "Studied 2×500 MW lignite-plant protection (SIPROTEC 50/51, MiCOM, 86 lockout); observed Megger MRCT injection tests"
 tools: [Power-System Protection, Numerical Relays, SIPROTEC, MiCOM, Troubleshooting]
 order: 3
 image:
@@ -21,9 +20,8 @@ og_image: images/og/nlc-india-intern.jpg
 
 Guide: **Mr. P. Murugan**, Chief Manager · <a href="/images/projects/nlc-india-intern/nlc-india-intern-05-certificate.webp" target="_blank" rel="noopener">Internship certificate</a>
 
-- Repaired a failed **Siemens SIPROTEC** protection relay at component level, tracing the fault to **two burnt MOSFETs**; bench-verified.
-- Studied generator and feeder protection on a **2×500 MW** lignite-fired station (SIPROTEC **50/51**, Alstom **MiCOM**, **86** trip lockout); observed **Megger MRCT** secondary-injection testing.
-- Worked with field engineers replacing ageing switches and **MPCBs** in plant motor-control cabinets.
+- Repaired a failed **Siemens SIPROTEC protection relay** at component level, tracing it to two burnt MOSFETs; bench-verified.
+- Studied 2×500 MW lignite-plant protection (SIPROTEC 50/51, MiCOM, 86 lockout); observed Megger MRCT injection tests.
 
 <div class="figure-pair" style="--cell: 3 / 4; max-width: 30em">
 <figure class="figure">

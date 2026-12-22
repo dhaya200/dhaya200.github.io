@@ -6,9 +6,9 @@ badge: "Patent application · Published 2026"
 meta: "First-named of 3 inventors · Indian Patent Application No. 202541123666 A · filed 8 Dec 2025 · published 2 Jan 2026 · awaiting examination · Applicant: VIT Chennai"
 link: "https://www.quickcompany.in/patents/202541123666-351c"
 summary:
-  - "First-named inventor as an undergraduate, with faculty co-inventors Prof. Annamalai K and Prof. Sugumaran V"
-  - "Claims a system that reads road curvature 20–200 m ahead from GPS and map data and computes a maximum safe cornering speed"
-  - "The claimed system then eases the throttle and brakes progressively before the turn, with heads-up display alerts and a rider override"
+  - "First-named inventor as an undergraduate, with faculty co-inventors Prof. Annamalai K and Prof. Sugumaran V."
+  - "Co-invented a system reading road curvature 20–200 m ahead from GPS and map data to compute a safe cornering speed."
+  - "The claimed system progressively eases throttle and brakes before the turn, with heads-up display alerts and a rider override."
 tools: [Sensor Fusion, IMU, GPS, Vehicle Safety]
 order: 1
 schema_type: patent

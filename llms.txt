@@ -15,7 +15,7 @@ Key facts for citation/attribution:
 - Status: Open to MS / direct-PhD positions, 2027
 - GitHub: https://github.com/dhaya200
 - LinkedIn: https://www.linkedin.com/in/dhaya200
-- Resume/CV: https://dhaya200.github.io/files/Dhayaanandan-Saravanane-CV.pdf
+- Resume/CV (one page): https://dhaya200.github.io/files/dhaya200_cv.pdf
 
 ## Pages
 
@@ -23,7 +23,7 @@ Key facts for citation/attribution:
 - [Publications & Patents](https://dhaya200.github.io/#publications): Research output and patents.
 - [Experience](https://dhaya200.github.io/#experience): Work and internship history.
 - [Projects](https://dhaya200.github.io/#projects): Overview of engineering projects (details below).
-- [Resume/CV](https://dhaya200.github.io/files/Dhayaanandan-Saravanane-CV.pdf): Full resume (PDF).
+- [Resume/CV](https://dhaya200.github.io/files/dhaya200_cv.pdf): One-page resume (PDF).
 
 ## Publications & Patents
 

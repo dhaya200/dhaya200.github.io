@@ -2,6 +2,7 @@
 title: "Two-Stroke Engine Restoration"
 description: "Independent project bringing a rough-running, repeatedly stalling two-stroke TVS XL engine back to a sustained run: full teardown, top-end rebuild and bench testing."
 tools: [IC Engines, Mechanical, Carburettor, Restoration]
+keyword: mechanical
 order: 10
 image: images/projects/two-stroke-engine-restoration/two-stroke-engine-restoration-08-card.webp
 youtube:
@@ -103,6 +104,6 @@ The rebuilt engine held a continuous run of more than 30 seconds, revving up and
 
 ## Highlights
 
-- Restored a rough-running, repeatedly stalling gearless TVS XL two-stroke engine through full teardown, top-end rebuild and bench testing.
+- Restored a rough-running, repeatedly stalling gearless TVS XL two-stroke engine: full teardown, top-end rebuild, bench testing.
 - Decarbonised the piston and cylinder, reseated the ringed piston on a sealed base and repainted the entire engine.
 - Commissioned it on an off-frame rig with gravity-fed fuel and ignition wiring, achieving a 30 s+ throttle-responsive run.

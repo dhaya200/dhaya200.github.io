@@ -2,6 +2,7 @@
 title: "Six-Axis MTAB Aristo Robot Repair"
 description: "Recommissioned a legacy six-axis MTAB Aristo arm without OEM spares, conditioning a substitute encoder through an op-amp → 74HC14 → STM32F103 → 74AHCT125 chain."
 tools: [STM32F103, Op-Amp Conditioning, 74HC14 Schmitt Trigger, 74AHCT125, Encoders, Servo Drives, Oscilloscope]
+keyword: robotics
 order: 3
 image: images/projects/aristo-manipulator-repair/aristo-manipulator-repair-01-arm.webp
 gallery:
@@ -94,6 +95,6 @@ All six axes ran their programmed motions again, as the after clip at the top sh
 
 ## Highlights
 
-- **Recommissioned** a legacy **six-axis** MTAB Aristo arm without OEM spares, restoring programmed motion on **all 6 axes**.
-- **Diagnosed** two failed encoder channels and benchmarked a substitute on an oscilloscope (**469 mVpp at 38 kHz** vs **5 Vpp at 20 kHz**).
-- **Engineered** an **op-amp → 74HC14 → STM32F103 → 74AHCT125** conditioning chain to feed clean **5 V** encoder signals to the servo drives.
+- Recommissioned a legacy six-axis MTAB Aristo arm without OEM spares, restoring programmed motion on **all 6 axes**.
+- Diagnosed two faulty encoder channels; oscilloscope-tested a substitute (469 mVpp at 38 kHz vs 5 Vpp at 20 kHz).
+- Conditioned 5 V servo-drive encoder signals through an op-amp → 74HC14 → STM32F103 → 74AHCT125 chain.

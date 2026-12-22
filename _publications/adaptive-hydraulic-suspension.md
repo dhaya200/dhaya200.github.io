@@ -6,8 +6,9 @@ badge: "Presented · IFP 2026"
 meta: "Paper presented at the International Conference on Innovations in Fluid Power (IFP 2026), IIT (ISM) Dhanbad · 24–25 Jan 2026"
 link:
 summary:
-  - "Engineered a 2-DOF quarter-car electro-hydraulic suspension model in Simulink (250/40 kg, ±5 kN actuator)"
-  - "Co-developed adaptive fuzzy-PID and skyhook controllers; presented the paper at IFP 2026 after peer review"
+  - "Modelled a 2-DOF quarter-car electro-hydraulic suspension in Simulink (250/40 kg, τ = 10 ms, ±5 kN actuator)"
+  - "Co-developed adaptive fuzzy-PID and skyhook controllers that retune gains online from body and suspension velocity"
+  - "Presented the paper in person at IFP 2026, after major peer-review revisions"
 tools: [Hydraulics, Fuzzy-PID Control, Skyhook Control, MATLAB/Simulink, Active Suspension]
 order: 2
 image:
@@ -29,9 +30,9 @@ og_image: images/og/adaptive-hydraulic-suspension.jpg
   </figcaption>
 </figure>
 
-- Engineered a **2-DOF quarter-car electro-hydraulic suspension model** in Simulink (250/40 kg, τ = 10 ms, ±5 kN actuator).
-- Co-developed **adaptive fuzzy-PID and skyhook controllers** that retune gains online from body and suspension velocity.
-- Presented the paper in person at **IFP 2026**, after **major peer-review revisions**.
+- Modelled a 2-DOF quarter-car electro-hydraulic suspension in Simulink (250/40 kg, τ = 10 ms, ±5 kN actuator).
+- Co-developed adaptive **fuzzy-PID and skyhook controllers** that retune gains online from body and suspension velocity.
+- Presented the paper in person at IFP 2026, after major peer-review revisions.
 
 The Simulink model implements adaptive skyhook damping: **u = −(c<sub>sky</sub>·ż<sub>s</sub> + c<sub>eq</sub>·v<sub>rel</sub>)**, with c<sub>sky</sub> = 50 + β\|ż<sub>s</sub>\| and c<sub>eq</sub> = 100 + α\|v<sub>rel</sub>\|.
 

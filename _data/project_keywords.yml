@@ -1,0 +1,9 @@
+# Single source of truth for the Projects filter chips (homepage).
+# Each project declares exactly ONE `keyword:` whose value is an `id` below.
+# List order = chip order. Enforced by tests/check_project_keywords.py.
+- id: embedded
+  label: Embedded
+- id: robotics
+  label: Robotics
+- id: mechanical
+  label: Mechanical

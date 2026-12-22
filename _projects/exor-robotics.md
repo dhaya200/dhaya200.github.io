@@ -2,6 +2,7 @@
 title: "Self-Built GPS Quadcopter"
 description: "Independent, self-taught project (2017–2018, age 12–13): a GPS quadcopter built from separately sourced parts that flew autonomous waypoint missions."
 tools: [ArduPilot, Mission Planner, GPS, Drone]
+keyword: robotics
 order: 14
 image: images/projects/exor-robotics/exor-robotics-01-drone.webp
 youtube:
@@ -13,7 +14,7 @@ An independent, self-taught project (2017–2018, age 12–13): a GPS quadcopter
 ## Highlights
 
 - Built a GPS quadcopter from separately sourced parts: frame, brushless motors, ESCs, ArduPilot flight controller and mast GPS.
-- Calibrated the sensors and radio, then planned and previewed A-to-B waypoint missions in Mission Planner that the quad flew autonomously.
+- Calibrated sensors and radio, then planned and previewed A-to-B waypoint missions in Mission Planner, flown autonomously.
 - Upgraded it several times, diagnosing and fixing battery cut-outs and flight-controller faults without outside help.
 
 <div class="figure-pair" style="--cell: 5 / 3">

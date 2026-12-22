@@ -22,9 +22,9 @@ R&D team · <a href="/images/projects/evtron-intern/evtron-04-experience-letter.
 
 **7.4 kW-rated (32 A)** AC charger · **2** controller variants (ESP32, STM32F407) · **35 A** CT sensing
 
-- Designed a **7.4 kW-rated (32 A)** single-phase AC EV charger controller: **ESP32** and **STM32F407** schematics in EasyEDA Pro.
-- Engineered **230 VAC sensing** (**35 A CT** current, op-amp voltage, temperature) and **MOV/TVS** surge suppression.
-- Hand-wired the **ESP32 bench prototype** with **opto-isolated relay drive**, an on-board AC-DC supply and fault buzzer/LED alerts.
+- Designed a 7.4 kW-rated (32 A) single-phase **AC EV charger controller**: ESP32 and STM32F407 schematics in EasyEDA Pro.
+- Engineered **230 VAC sensing** (35 A CT current, op-amp voltage, temperature) and MOV/TVS surge suppression.
+- Hand-wired the ESP32 bench prototype with opto-isolated relay drive, an on-board AC-DC supply and fault buzzer/LED alerts.
 
 <figure class="figure">
   <a class="figure__frame" href="/images/projects/evtron-intern/evtron-01-block-diagram.webp" target="_blank" rel="noopener">

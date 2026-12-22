@@ -4,6 +4,7 @@ seo_description: "Industrial team project restoring a camera-based defect-markin
 seo_title: "Defect-Marking Line Restoration · Dhayaanandan Saravanane"
 description: "Industrial team project restoring a non-working defect-marking system on a bimetal-strip line in Chennai: I assembled and wired the inspection sensors and interfaced the cameras with a Jetson Xavier."
 tools: [NVIDIA Jetson Xavier, LabVIEW, Arduino UNO R4, Inspection Cameras, Solenoid Valves]
+keyword: embedded
 order: 2
 image: images/projects/bimetal-defect-spraying/bimetal-defect-spraying-01-enclosure.webp
 gallery:
@@ -20,8 +21,8 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 
 ## Approach
 
-- Restored a failed camera-guided ink defect-marking station on a live aluminium-tin bimetal strip production line.
-- Wired and commissioned a 24 V DIN-rail control panel with an Arduino UNO R4 WiFi, an 8-channel relay/SSR stage and an SMPS.
+- Restored a non-working camera-guided ink defect-marking station on a live aluminium-tin bimetal strip production line.
+- Wired and commissioned a 24 V DIN-rail control panel with an Arduino UNO R4 WiFi, 8-channel relay/SSR stage and SMPS.
 - Interfaced the inspection cameras with an NVIDIA Jetson Xavier, routing detections via LabVIEW to 4 solenoid spray valves.
 
 <div class="figure-pair" style="--cell: 11 / 8">
@@ -69,7 +70,7 @@ The line's camera-based defect-marking system had stopped working, so discoloure
 
 <figure class="figure figure--photo">
   <div class="figure__frame">
-    <video class="figure__media" autoplay loop muted playsinline preload="auto" poster="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team.webp"><source src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team-timelapse.webm" type="video/webm"></video>
+    <video class="figure__media" autoplay loop muted playsinline preload="auto" poster="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team.webp"><source src="/images/projects/bimetal-defect-spraying/bimetal-defect-spraying-05-team-timelapse.mp4" type="video/mp4"></video>
   </div>
   <figcaption class="figure__caption">
     <span class="figure__kind">Team</span> The team wiring the station, at 10× speed

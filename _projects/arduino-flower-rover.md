@@ -2,6 +2,7 @@
 title: "Arduino Flower Rover"
 description: "Team build for a college inauguration: an Arduino Mega 2560 rover with encoder feedback, BTS7960 drive and a stepper-actuated blooming flower, run over a FlySky RC link."
 tools: [Arduino Mega 2560, BTS7960, Quadrature Encoders, Stepper, FlySky RC, 3D Printing]
+keyword: robotics
 order: 9
 image: images/projects/arduino-flower-rover/arduino-flower-rover-bloom-poster.webp
 gallery:
@@ -21,7 +22,7 @@ The inauguration needed a rover an operator could drive and cue live, with a flo
 
 <figure class="figure figure--fit">
   <div class="figure__frame">
-    <video class="figure__media" autoplay loop muted playsinline preload="auto"><source src="/images/projects/arduino-flower-rover/arduino-flower-rover-bench.mp4" type="video/mp4"></video>
+    <video class="figure__media" autoplay loop muted playsinline preload="auto" width="960" height="540" poster="/images/projects/arduino-flower-rover/arduino-flower-rover-bench-poster.webp"><source src="/images/projects/arduino-flower-rover/arduino-flower-rover-bench.mp4" type="video/mp4"></video>
   </div>
   <figcaption class="figure__caption">
     <span class="figure__kind">Bench test</span> Drive bench test: RC stick → BTS7960 driver → motor → encoder → live RPM on the serial monitor
@@ -31,8 +32,8 @@ The inauguration needed a rover an operator could drive and cue live, with a flo
 ## Highlights
 
 - Developed Arduino Mega 2560 firmware mapping 2 FlySky RC channels to differential drive via dual BTS7960 drivers.
-- Added quadrature-encoder feedback to measure live wheel RPM over serial; bench-verified at ~38 RPM.
-- Built a stepper-actuated, 3D-printed blooming flower with RGB and mist effects; ran it live at a VIT inauguration.
+- Instrumented the drive with **quadrature encoders**, logging wheel RPM over serial; verified at ~38 RPM.
+- Fabricated a stepper-actuated, 3D-printed blooming flower with RGB and mist effects; debuted it at a VIT inauguration.
 
 ## Result
 

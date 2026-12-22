@@ -13,10 +13,14 @@
   {% assign body = include.content %}
 {% else %}
   {% assign body = include.entry.content | markdownify %}
-  {% comment %} Homepage popup copy: hidden until opened, so its clips must not download
-     on page load. video-play.js starts [data-autoplay] clips when the popup opens. {% endcomment %}
-  {% assign body = body | replace: ' autoplay=""', ' data-autoplay=""' | replace: ' autoplay ', ' data-autoplay ' | replace: 'preload="auto"', 'preload="none"' %}
+  {% comment %} Homepage popup copy is hidden until opened, and browsers fetch a <video poster>
+     even with preload="none", so hold posters as data-poster; video-play.js sets them on open. {% endcomment %}
+  {% assign body = body | replace: ' poster="', ' data-poster="' %}
 {% endif %}
+{% comment %} Both copies: clips must not download with the page (autoplay starts the fetch at
+   parse time, before any script runs). video-play.js starts [data-autoplay] clips when the
+   popup opens, or on a standalone page when the clip scrolls near the viewport. {% endcomment %}
+{% assign body = body | replace: ' autoplay=""', ' data-autoplay=""' | replace: ' autoplay ', ' data-autoplay ' | replace: 'preload="auto"', 'preload="none"' %}
 
 {% assign hl = include.heading_level | default: 2 %}
 <h{{ hl }} class="project-detail__title">{{ include.entry.title }}{% if include.entry.badge %} <span class="entry-card__badge">{{ include.entry.badge }}</span>{% endif %}</h{{ hl }}>

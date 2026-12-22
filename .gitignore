@@ -6,6 +6,7 @@ EVIDENCE-CHECKLIST.md
 .jekyll-metadata
 Gemfile.lock.bak
 CLAUDE.md
+CLAUDE.local.md
 build.log
 scripts/dev.ps1
 
@@ -13,5 +14,6 @@ scripts/dev.ps1
 REDESIGN-HANDOFF.md
 SLIDES-TODO.md
 redesign-preview*.html
+files/whole_portfolio.pdf
 .claude/
 __pycache__/
