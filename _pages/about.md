@@ -217,7 +217,7 @@ Final-year **B.Tech Mechatronics** at **VIT Chennai**, seeking **MS / PhD resear
 
 ## Education
 {: .section-title}
-- *2023 - May 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai. CGPA: 7.6 / 10.
+- *2023 - May 2027 (expected)*, **B.Tech, Mechatronics**, Vellore Institute of Technology, Chennai.
   - Courses: Power Electronics, Control Systems, Embedded Systems, Sensors & Instrumentation, Robotics, Hydraulics & Pneumatics.
 
 <span class='anchor' id='skills'></span>
