@@ -42,10 +42,4 @@ Rider aids today still depend on the rider's input in a corner. This system read
 
 **Open research question:** the safe speed hinges on tyre–road grip, so the hard part is estimating friction in real time, beyond the weather data the application factors in *(claim 7)*.
 
-[**Patent record →**](https://www.quickcompany.in/patents/202541123666-351c) · Published in the IP India Official Journal 01/2026 (2 Jan 2026), p. 1688.
-
-**Public records of this application**
-
-- [QuickCompany patent record for application 202541123666](https://www.quickcompany.in/patents/202541123666-351c): inventors, filing date, publication and status.
-- [VIT Chennai Patents Portfolio](https://chennai.vit.ac.in/patents-portfolio/): lists the application (filed 8 Dec 2025) as a published patent of the institute.
-- [Prof. Sugumaran V's VIT faculty profile](https://directorycc.vit.ac.in/faculty/50151-dr-sugumaran-v): the Patents tab lists application 202541123666.
+Indian Patent Application **202541123666** · Published in the [IP India Official Journal](https://search.ipindia.gov.in/IPOJournal/Journal/Patent) 01/2026 (2 Jan 2026), p. 1688 · [Verify on IP India Public Search →](https://iprsearch.ipindia.gov.in/PublicSearch/) (search by application number) · [Readable copy on QuickCompany (third-party) →](https://www.quickcompany.in/patents/202541123666-351c)
