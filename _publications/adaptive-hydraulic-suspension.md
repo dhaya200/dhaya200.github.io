@@ -64,9 +64,9 @@ The Simulink model implements adaptive skyhook damping: **u = −(c<sub>sky</sub
 </figure>
 </div>
 
-<figure class="figure figure--planned">
-  <div class="figure__frame figure__frame--empty">
-    <span class="figure__note">visual coming</span>
+<figure class="figure">
+  <div class="figure__frame figure__frame--video">
+    <iframe src="https://www.youtube.com/embed/GmWH4hSwQq4?start=9" title="Clip from the talk at IFP 2026, IIT (ISM) Dhanbad" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
   </div>
   <figcaption class="figure__caption">
     <span class="figure__kind">Talk</span> Clip from the talk at IFP 2026
